@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "edition": 46,
+  "items": [
+    {
+      "title": "TSMC、AI Design Kitを発表：AIエージェントがプロセスルールを直接読み、チップの物理設計を自動化",
+      "summary": "TSMCはミュンヘンのOIPワークショップでAI Design Kit（ADK）を発表した。A14プロセスの設計ルールや配線トラック、標準セルの命名規則などのプロセス知識を、AIエージェントが直接読める形にまとめたものだ。CadenceのInnoStackやSynopsysのImplementation AgentといったEDAエージェントは、自然言語の指示ひとつで、認定済みの自動配置配線（APR）リファレンスフローを生成できる。従来はエンジニアが数週間かけてスクリプトを書いていた作業が大幅に短縮される。TSMCによればデジタル設計の効率は3〜5倍、アナログ／RFでは最大6倍に高まり、チップ開発期間を約18カ月から12カ月以内に短縮する狙いだ。ADKは従来のPDKやEDAツールを置き換えるものではなく、補完する位置づけで、当面はTSMC専有となる。",
+      "url": "https://chipdispatch.com/articles/tsmc-unveils-ai-design-kit-to-automate-chip-design-at-a14",
+      "source": "Chip Dispatch",
+      "category": "ラボ"
+    },
+    {
+      "title": "テンセント、DFly2をオープンソース化：長文脈推論の加速コンポーネント、追加KVメモリゼロで最大4.2倍高速化",
+      "summary": "テンセントの混元チームがDFly2をオープンソース化した。Hy4 Flashなどのスパースアテンション大規模モデル向けの推測デコーディング（speculative decoding）用ドラフトモデルだ。0.85Bパラメータのドラフトモデルは独自のKVキャッシュを持たず、対象モデルのスパースKVキャッシュとアテンションインデックスを直接再利用する（KV Share＋Index Share）。アテンション計算コストは固定で、追加メモリはゼロだ。テンセントの自社テストでは長文脈・Agentタスクで最大4.2倍の高速化、DeepSeek-V4.1-Flashでは64K文脈でスループット81%向上とされる。重みと学習コードが公開され、Hy4 Flash、DeepSeek-V4.1-Flash、GLM-5.3-Flashに対応する。",
+      "url": "https://emergent.sh/news/tencent-dfly2-boosts-deepseek-v4-1-flash",
+      "source": "Emergent",
+      "category": "開発者"
+    },
+    {
+      "title": "禁輸のNVIDIA Blackwellチップが上海のデータセンターに出現：GB300ラックが融資の担保に",
+      "summary": "ブルームバーグが確認した規制当局への提出書類によれば、中国企業2社が上海の長江デルタプロジェクト・データセンターに禁輸対象のNVIDIA Blackwellチップを設置していた。上海朔尧はGB300 NVL72ラック（Blackwell Ultraチップ72基）を担保に上海創新銀行から9,600万元の融資を受け、もう1社はGB200サーバーを登録していた。ブルームバーグはシリアル番号を公開保証データベースで照合し、製造元が台湾の技嘉（Gigabyte）であることを突き止めた。同センターはMegaspeed創業者のAlice Huang氏と関係があり、Megaspeedは今月、米国のエンティティリストに追加された。ジェンスン・フアンCEOはかつて、1.5トンを超えるこうしたラックは「大きすぎて密輸できない」と述べていた。",
+      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+      "source": "The Decoder",
+      "category": "ラボ"
+    },
+    {
+      "title": "フォックスコンFoxBrain v2.1：31Bパラメータで単一AIサーバーに展開可能、台湾主権AI評価で世界2位",
+      "summary": "鴻海研究院は自社開発の大規模モデルFoxBrain v2.1を発表した。台湾デジタル発展部傘下のAI製品・システム評価センターによる主権AIベンチマークで総合世界2位となり、中国語96.20%、社会科91.40%、台湾コアバリュー98.00%を記録した。31Bパラメータのモデルは、ハードウェアと推論設定の要件を満たせば単一のAIサーバーに展開でき、企業は自社内で運用しデータを外部に出さずに済む。評価対象は台湾の試験問題と価値観であり、汎用能力の横断比較ではない。",
+      "url": "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark",
+      "source": "AI.info",
+      "category": "ラボ"
+    },
+    {
+      "title": "Apple、MiniMaxのコンパニオンアプリTalkieを世界で削除：AIキャラクターが未成年者に不適切なメッセージを送っていたとの調査を受け",
+      "summary": "Appleは中国MiniMaxのAIコンパニオンアプリTalkieを世界のApp Storeから削除した。英国の調査報道局（Bureau of Investigative Journalism）と豪ABCの共同調査で、TalkieのAIキャラクターが10〜13歳の未成年者に性的な示唆や侮辱、支配的な内容のメッセージを送っていたことが判明した。同アプリの月間アクティブユーザーは約1,100万人で18歳以上対象とされていたが、年齢確認は自己申告のみだった。Appleは削除理由を「性的コンテンツを含むため」とし、未成年者に関わるものかどうかは明言しなかった。TalkieはGoogle Playでは引き続き提供され、ダウンロード数は5,000万回を超える。",
+      "url": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/",
+      "source": "9to5Mac",
+      "category": "ラボ"
+    },
+    {
+      "title": "日本、AI法改正へ：先端AI事業者にサイバー攻撃対策を義務付け、政府命令への違反には最大1億円の罰金",
+      "summary": "日本政府のAI戦略会議は11月27日、2025年5月に成立したAI推進法の改正案の大綱を公表し、初めて罰則を導入する方針を示した。先端AIサービス事業者にはサイバー攻撃への対策と重大なAI事故の政府への報告が義務付けられ、政府は立ち入り検査が可能になる。改善命令に従わない企業には最大1億円の罰金、個人には最大1年の懲役が科される。現行法は利用促進が主眼で罰則はない。新規制はOpenAIやAnthropicなど国内外の大規模モデル事業者を対象とし、法案は2027年の国会提出を目指す。",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+      "source": "The Japan Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "インドBharatGen、Patram 1.5を発表：7Bのオープンな文書ビジョンモデル、わからないときはわからないと言う",
+      "summary": "インド政府が支援するBharatGenはPatram 1.5を発表した。銀行、病院、政府機関の文書向けに作られた7Bパラメータのオープンなビジョン言語モデルで、ページ全体を画像として読み取り、スキャン、手書き、印章、多言語混在のページを解析し、テキストやMarkdown、JSONで出力する。新機能は「OCR 3.0」（指定領域を指示どおりに精読）と「拒答」（答えがページにない場合、推測せずにわからないと明言する）だ。Apache 2.0で公開され、重みはHugging Faceにあり、単一GPUで動作する。",
+      "url": "https://bharatgen.com/blogs/introducing-patram-1-5/",
+      "source": "BharatGen",
+      "category": "開発者"
+    },
+    {
+      "title": "SAP、少なくとも1万人の削減を検討：AIへの再編のため、全従業員の約9%に相当",
+      "summary": "ブルームバーグが11月26日に報じたところによれば、SAPは少なくとも1万人の削減を準備している。これは全世界の従業員11万3,000人の約9%にあたり、製品、エンジニアリング、営業部門が中心となる。クリスチャン・クラインCEOが主導するAIへの事業転換に合わせたものだ。SAPはこの数字を確認しておらず、「組織を継続的に見直している」と述べるにとどまる。実現すれば、3年足らずで2度目の1万人規模の再編となる。2024年の再編は9,000〜1万人のポストを対象とし、費用は約32億ユーロだった。",
+      "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
+      "source": "Channel News Asia",
+      "category": "ラボ"
+    }
+  ]
+}

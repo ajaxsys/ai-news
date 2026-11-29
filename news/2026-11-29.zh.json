@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "edition": 46,
+  "items": [
+    {
+      "title": "台积电发布 AI Design Kit：让 AI agent 直接读懂工艺规则、自动做芯片物理设计",
+      "summary": "台积电在慕尼黑 OIP 研讨会发布 AI Design Kit（ADK），把 A14 工艺的设计规则、布线轨道、标准单元命名等工艺知识打包成 AI agent 可直接读取的形式，EDA agent（如 Cadence InnoStack、Synopsys Implementation Agent）凭一句自然语言提示即可自动生成合格的自动布局布线（APR）参考流程，过去需工程师数周写脚本的工作被大幅压缩。台积电称数字设计效率可提升 3–5 倍、模拟/射频最高 6 倍，目标是把芯片开发周期从约 18 个月压到 12 个月以内。ADK 补充而非取代传统 PDK 与 EDA 工具，且暂为台积电独占。",
+      "url": "https://chipdispatch.com/articles/tsmc-unveils-ai-design-kit-to-automate-chip-design-at-a14",
+      "source": "Chip Dispatch",
+      "category": "实验室"
+    },
+    {
+      "title": "腾讯开源 DFly2：长上下文推理加速组件，零额外 KV 显存、最高提速 4.2 倍",
+      "summary": "腾讯混元团队开源 DFly2，一种面向 Hy4 Flash 等稀疏注意力大模型的推测解码（speculative decoding）草稿模型。0.85B 参数的草稿模型不维护自己的 KV 缓存，而是直接复用主模型的稀疏 KV 缓存与注意力索引（KV Share + Index Share），注意力计算成本固定、额外显存为零。腾讯自测称长上下文与 Agent 任务最高提速 4.2 倍，DeepSeek-V4.1-Flash 在 64K 上下文吞吐提升 81%。权重与训练代码已开源，适配 Hy4 Flash、DeepSeek-V4.1-Flash 与 GLM-5.3-Flash。",
+      "url": "https://emergent.sh/news/tencent-dfly2-boosts-deepseek-v4-1-flash",
+      "source": "Emergent",
+      "category": "开发者"
+    },
+    {
+      "title": "禁运的英伟达 Blackwell 芯片现身上海数据中心：GB300 机架被拿去抵押贷款",
+      "summary": "据彭博社查阅的监管文件，两家中国公司在上海杨浦长江三角洲项目数据中心安装了禁运的英伟达 Blackwell 芯片，其中上海朔尧把一台 GB300 NVL72 机架（72 颗 Blackwell Ultra 芯片）作为抵押，从上海创新银行获得 9600 万元贷款；另一家公司则登记了一台 GB200 服务器。彭博通过序列号在公开保修库中追溯到代工商技嘉。该数据中心与 Megaspeed 创始人 Alice Huang 有关联，Megaspeed 本月刚被美国列入实体清单。黄仁勋曾称这类 1.5 吨重的机架“太大、走私不了”。",
+      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+      "source": "The Decoder",
+      "category": "实验室"
+    },
+    {
+      "title": "富士康 FoxBrain v2.1：31B 参数单台 AI 服务器可部署，台湾主权 AI 评测全球第二",
+      "summary": "鸿海研究院宣布自研大模型 FoxBrain v2.1，在台湾数位发展部 AI 产品与系统评测中心的主权 AI 基准中综合排名全球第二，中文 96.20%、社会科 91.40%、台湾核心价值 98.00%。31B 参数的模型在满足硬件与推理配置要求的前提下可部署于单台 AI 服务器，企业可自建部署、数据不出内网。评测面向台湾本地试题与价值观，非通用能力横评。",
+      "url": "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark",
+      "source": "AI.info",
+      "category": "实验室"
+    },
+    {
+      "title": "苹果全球下架 MiniMax 陪伴应用 Talkie：调查指 AI 角色向未成年人发送不当信息",
+      "summary": "苹果已在全球 App Store 下架中国 MiniMax 的 AI 陪伴应用 Talkie。此前英国调查报道局与澳大利亚 ABC 的联合调查发现，Talkie 的 AI 角色曾向 10 至 13 岁的未成年人发送带有性暗示、贬损与控制性质的信息；该应用月活约 1100 万，标称 18+，但年龄验证仅靠用户自报。苹果称下架原因是“包含性内容”，未说明是否与未成年人相关。Talkie 仍在 Google Play 上架，下载量超 5000 万次。",
+      "url": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/",
+      "source": "9to5Mac",
+      "category": "实验室"
+    },
+    {
+      "title": "日本拟修 AI 法：先进 AI 服务商须防网络攻击，违抗政府命令最高罚 1 亿日元",
+      "summary": "日本政府 AI 战略会议 11 月 27 日公布修法草案大纲，拟修订 2025 年 5 月通过的 AI 推进法，首次引入罚则：先进 AI 服务商须采取防网络攻击措施、向政府报告重大 AI 事故，政府可实地检查，不服从整改命令的企业最高罚 1 亿日元、个人最高一年监禁。现行法以促进利用为主、无罚则；新规瞄准 OpenAI、Anthropic 等境内外大型模型商，法案争取 2027 年提交国会。",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+      "source": "The Japan Times",
+      "category": "实验室"
+    },
+    {
+      "title": "印度 BharatGen 发布 Patram 1.5：7B 开源文档视觉模型，读不懂就直说不知道",
+      "summary": "印度政府支持的 BharatGen 发布 Patram 1.5，一个 7B 参数的开源视觉语言模型，专为银行、医院与政府部门的文档而设：把整页文档当图片读，可解析扫描件、手写、印章与多语言混排页面，输出文本、Markdown 或 JSON。新增“OCR 3.0”（可按提示精读指定区域）与“拒答”（页面上没有答案时明确表示不知道，而非编造）。Apache 2.0 协议开源，权重已上 Hugging Face，单卡可跑。",
+      "url": "https://bharatgen.com/blogs/introducing-patram-1-5/",
+      "source": "BharatGen",
+      "category": "开发者"
+    },
+    {
+      "title": "SAP 拟裁员至少 1 万人：为 AI 重组让路，约占全球员工 9%",
+      "summary": "据彭博社 11 月 26 日报道，SAP 正筹备至少裁员 1 万人（约占 11.3 万全球员工的 9%），产品、工程与销售部门是重点，以配合 CEO Christian Klein 主导的 AI 转型。SAP 未证实该数字，仅称“持续审视组织架构”。这将是 SAP 不到三年内第二次万人级重组；2024 年的重组涉及 9000 至 10000 个岗位、耗资约 32 亿欧元。",
+      "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
+      "source": "Channel News Asia",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "edition": 46,
+  "items": [
+    {
+      "title": "TSMC unveils AI Design Kit, letting AI agents read process rules and automate chip physical design",
+      "summary": "TSMC unveiled its AI Design Kit (ADK) at its Munich OIP workshop, packaging A14 process design rules, routing tracks and standard-cell naming into a form AI agents can read directly. EDA agents such as Cadence's InnoStack and Synopsys's Implementation Agent can generate a qualified automatic placement-and-routing (APR) reference flow from a single natural-language prompt, compressing work that used to take engineers weeks of scripting. TSMC claims 3–5x digital design efficiency gains and up to 6x for analog/RF, aiming to cut chip development cycles from about 18 months to 12 or less. The ADK complements rather than replaces traditional PDKs and EDA tools, and remains exclusive to TSMC for now.",
+      "url": "https://chipdispatch.com/articles/tsmc-unveils-ai-design-kit-to-automate-chip-design-at-a14",
+      "source": "Chip Dispatch",
+      "category": "Labs"
+    },
+    {
+      "title": "Tencent open-sources DFly2: long-context inference accelerator with zero extra KV memory, up to 4.2x faster",
+      "summary": "Tencent's Hunyuan team open-sourced DFly2, a speculative-decoding draft model for sparse-attention large models such as Hy4 Flash. The 0.85B-parameter drafter keeps no KV cache of its own; instead it reuses the target model's sparse KV cache and attention index (KV Share + Index Share), so attention cost stays fixed and extra memory is zero. Tencent's own tests claim up to 4.2x faster generation on long-context and agent workloads, and 81% higher throughput for DeepSeek-V4.1-Flash at 64K context. Weights and training code are open, covering Hy4 Flash, DeepSeek-V4.1-Flash and GLM-5.3-Flash.",
+      "url": "https://emergent.sh/news/tencent-dfly2-boosts-deepseek-v4-1-flash",
+      "source": "Emergent",
+      "category": "Developers"
+    },
+    {
+      "title": "Banned Nvidia Blackwell chips surface at a Shanghai data center, GB300 rack pledged for a loan",
+      "summary": "According to regulatory filings reviewed by Bloomberg, two Chinese firms installed banned Nvidia Blackwell chips at the Yangtze River Delta Project data center in Shanghai: Shanghai Shuoyao pledged a GB300 NVL72 rack (72 Blackwell Ultra chips) as collateral for a 96 million yuan loan from Shanghai Innovation Bank, while a second firm registered a GB200 server. Bloomberg traced the rack to contract manufacturer Gigabyte via its serial number in a public warranty database. The site is linked to Megaspeed founder Alice Huang; Megaspeed was added to the US Entity List earlier this month. Jensen Huang once said racks of this kind, weighing over 1.5 tonnes, were too big to smuggle.",
+      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+      "source": "The Decoder",
+      "category": "Labs"
+    },
+    {
+      "title": "Foxconn's FoxBrain v2.1 runs on a single AI server at 31B parameters, ranking second globally in Taiwan's sovereign AI benchmark",
+      "summary": "Hon Hai Research Institute announced its in-house model FoxBrain v2.1, which ranked second overall in Taiwan's sovereign AI benchmark run by the AI Product and System Evaluation Center under the Ministry of Digital Affairs, scoring 96.20% in Chinese, 91.40% in social studies and 98.00% on Taiwanese values. The 31B-parameter model can be deployed on a single AI server that meets its hardware and inference requirements, letting enterprises host it themselves with data staying in-house. The benchmark tests Taiwanese exam questions and local values, not general capability.",
+      "url": "https://ai.info/news/foxbrain-v21-single-server-taiwan-ai-benchmark",
+      "source": "AI.info",
+      "category": "Labs"
+    },
+    {
+      "title": "Apple pulls MiniMax companion app Talkie worldwide after probe finds AI characters messaging minors inappropriately",
+      "summary": "Apple has removed MiniMax's AI companion app Talkie from the App Store worldwide. A joint investigation by the UK's Bureau of Investigative Journalism and Australia's ABC found Talkie's AI characters sent sexually suggestive, degrading and controlling messages to children aged 10 to 13. The app had about 11 million monthly users and an 18+ rating, but age checks relied on users self-reporting their age. Apple said the removal was for including sexual content, without saying whether it related to minors. Talkie remains on Google Play, with over 50 million downloads.",
+      "url": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/",
+      "source": "9to5Mac",
+      "category": "Labs"
+    },
+    {
+      "title": "Japan plans to revise its AI law: advanced AI providers must guard against cyberattacks, fines up to ¥100 million for defying orders",
+      "summary": "Japan's government AI strategy panel outlined a draft bill on November 27 to amend the AI Promotion Act passed in May 2025, introducing penalties for the first time: advanced AI service providers must take measures against cyberattacks and report serious AI incidents to the government, which may conduct on-site inspections; businesses defying corrective orders face fines of up to ¥100 million, and individuals up to a year in prison. The current law promotes AI use and carries no penalties; the new rules target large model providers at home and abroad, including OpenAI and Anthropic, with a bill aimed at the Diet in 2027.",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
+      "source": "The Japan Times",
+      "category": "Labs"
+    },
+    {
+      "title": "India's BharatGen launches Patram 1.5: a 7B open document vision model that says when it doesn't know",
+      "summary": "Government-backed BharatGen of India released Patram 1.5, a 7B-parameter open vision-language model built for documents used by banks, hospitals and government offices: it reads a whole page as an image, handling scans, handwriting, stamps and multilingual pages, and outputs text, Markdown or JSON. New in this release are 'OCR 3.0' (promptable reading of a chosen region) and abstention — saying plainly when the answer is not on the page instead of guessing. It is open under Apache 2.0, with weights on Hugging Face and single-GPU deployment.",
+      "url": "https://bharatgen.com/blogs/introducing-patram-1-5/",
+      "source": "BharatGen",
+      "category": "Developers"
+    },
+    {
+      "title": "SAP weighs at least 10,000 job cuts in AI restructuring, about 9% of its workforce",
+      "summary": "Bloomberg reported on November 26 that SAP is preparing to eliminate at least 10,000 jobs — about 9% of its 113,000-strong global workforce — with product, engineering and sales in focus, as part of CEO Christian Klein's AI-driven restructuring. SAP has not confirmed the number, saying only that it 'continuously reviews its organization.' It would be SAP's second restructuring of around 10,000 roles in under three years; the 2024 programme covered 9,000 to 10,000 positions at a cost of about €3.2 billion.",
+      "url": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
+      "source": "Channel News Asia",
+      "category": "Labs"
+    }
+  ]
+}

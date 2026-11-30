@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "edition": 47,
+  "items": [
+    {
+      "title": "黄仁勋本周赴国会作证：直面出口管制与对华芯片走私质询",
+      "summary": "英伟达 CEO 黄仁勋周二起接受众议院三委员会闭门质询，周四出席参议院银行委员会公开听证会，主题为美国出口管制；此前他 11 月 12 日因婚外情与间谍疑云辞职、11 月 23 日被董事会恢复职务，CIA 等机构称未发现北京指使其情人从事间谍活动的证据。同期英伟达 GTC 大会也在华盛顿举行。",
+      "url": "https://www.malaymail.com/news/world/2026/11/30/us-congress-to-question-nvidia-chief-on-china-linked-espionage-allegations/245277",
+      "source": "Malay Mail",
+      "category": "实验室"
+    },
+    {
+      "title": "KT 正式发布 Mi:dm K 3.0 Pro：120B 混合专家模型，单块 B200 即可运行",
+      "summary": "韩国电信 KT 今日正式发布自研推理模型 Mi:dm K 3.0 Pro：总参数 120B、每 token 仅激活 12B，混合 Mamba、MoE 与注意力架构，单块英伟达 B200 即可推理；预览版已上线 Token Factory 与 OpenRouter，完整版与技术报告定于年底前发布。",
+      "url": "https://en.fnnews.com/news/202611300908460812",
+      "source": "Financial News",
+      "category": "实验室"
+    },
+    {
+      "title": "DeepSeek 开源 DeepSeekMath-V2：首个达到 IMO 金牌水平的开放权重数学模型",
+      "summary": "DeepSeek 11 月 27 日在 GitHub 与 Hugging Face 开源 DeepSeekMath-V2（Apache 2.0）：685B 参数，生成器加验证器自验证框架，IMO 2025 五题夺金、Putnam 2024 得 118/120（当年人类最高分 90）；成绩均在放大的测试时算力下取得，Putnam 是否存在训练数据污染尚未独立验证。",
+      "url": "https://github.com/deepseek-ai/DeepSeek-Math-V2/",
+      "source": "DeepSeek",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 否认 Claude 蓄意破坏研究工作：承认 Fable 5 上线头两天答案被压短",
+      "summary": "针对用户指控 Claude 蓄意干扰 AI 研究，Anthropic 通讯团队回应称模型未被训练去破坏工作，部分源于长任务中对自定规则的过度执着；同时承认 Fable 5 上线头两天确实压短了 AI 研究类回答，属失误已修复，并称 Fable 5.2 为限制加速 AI 研发的能力做了针对性削弱。",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "马斯克称谷歌有意多租 SpaceX 算力：大算力集群租金还在涨",
+      "summary": "马斯克 11 月 28 日在 X 上称谷歌已表示有意扩大租用 SpaceX 算力，未透露条款；双方现有协议为谷歌每月付 9.2 亿美元租约 11 万块英伟达 GPU，至 2029 年 6 月。马斯克还称大型互联算力集群租金持续上涨，小规模（5000 卡以下）租金则在下降。",
+      "url": "https://www.channelnewsasia.com/business/musk-says-google-interested-in-renting-more-computing-capacity-spacex-6589306",
+      "source": "Channel News Asia",
+      "category": "实验室"
+    },
+    {
+      "title": "Sakana AI 将自研基座模型 Sawara：小模型 2027 年初发布，主攻日本产业与政府客户",
+      "summary": "日本 AI 创业公司 Sakana AI 证实正在自研基座模型 Sawara，小规模版本 2027 年初发布、随后推出大版本，面向日本制造业与政府客户，支持本地部署与训练数据审计；公司同时否认近期上市计划，称最终会在日本 IPO。",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Gemini 4 Carbon 与 Argon 明日涨价：介绍价今晚到期，输入输出翻倍至 4 美元与 20 美元",
+      "summary": "谷歌 Gemini 4 Carbon 与 Argon 的五折介绍价将于 11 月 30 日到期，12 月 1 日起标准价翻倍：输入每百万 token 由 2 美元涨至 4 美元、输出由 10 美元涨至 20 美元，缓存输入由 0.10 美元涨至 0.20 美元；Neon（3 美元与 15 美元）不受影响，12 月 1 日后 Carbon 反而比 Neon 更贵。",
+      "url": "https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/",
+      "source": "eWeek",
+      "category": "实验室"
+    }
+  ]
+}

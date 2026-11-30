@@ -1,0 +1,115 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Claude-BugHunter",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "summary": "Claude Code 向け脆弱性探索スキル集。85 のスキルと 16 のスラッシュコマンドで、24 種の脆弱性クラスと 681 件の公開レポートパターンをカバーする。",
+   "stars_week": 11133,
+   "stars_total": 28662,
+   "category": "セキュリティ監査",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "AutoClip",
+   "repo": "zhouxiaoka/autoclip",
+   "summary": "OpusClip のオープンソース代替。ローカル優先の AI 動画クリッピングデスクトップアプリで、長尺動画から短尺動画を自動生成し、字幕・カバーも付ける。MCP サーバー付き。",
+   "stars_week": 5298,
+   "stars_total": 18693,
+   "category": "AIアプリ",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "Last 30 Days Skill",
+   "repo": "mvanhorn/last30days-skill",
+   "summary": "Reddit、X、YouTube、HN、Polymarket、Web を横断してテーマを調査し、根拠のある要約にまとめる AI エージェント用スキル。",
+   "stars_week": 4898,
+   "stars_total": 77516,
+   "category": "エージェントツール",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "MiniMind",
+   "repo": "jingyaogong/minimind",
+   "summary": "2 時間で 64M パラメータの LLM をゼロから学習する、実践型の入門プロジェクト。",
+   "stars_week": 4471,
+   "stars_total": 73015,
+   "category": "ローカルモデル",
+   "url": "https://github.com/jingyaogong/minimind",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "ECC",
+   "repo": "affaan-m/ECC",
+   "summary": "エージェントハーネスの性能最適化システム。スキル、記憶、セキュリティを軸に、コーディングエージェントの実行基盤を磨き上げる。",
+   "stars_week": 4277,
+   "stars_total": 313035,
+   "category": "エージェントツール",
+   "url": "https://github.com/affaan-m/ECC",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Anthropic Skills",
+   "repo": "anthropics/skills",
+   "summary": "Anthropic 公式の Agent Skills 公開リポジトリ。オープンな Agent Skills 標準に沿ったスキル集で、Claude などのエージェントが読み込んで使える。",
+   "stars_week": 3478,
+   "stars_total": 202358,
+   "category": "エージェントツール",
+   "url": "https://github.com/anthropics/skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "FFmpeg Skill",
+   "repo": "kajisho5/ffmpeg-skill",
+   "summary": "コーディングエージェント向けのローカル動画編集。42 の FFmpeg ツールと MCP サーバーでカット・字幕・リフレーム・ラウドネス・各プラットフォーム向け書き出しに対応し、クラウドも API キーも不要。",
+   "stars_week": 3016,
+   "stars_total": 12680,
+   "category": "エージェントツール",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "Stitch Skills",
+   "repo": "google-labs-code/stitch-skills",
+   "summary": "Google Labs の Agent Skills ライブラリ。Stitch MCP サーバー向けで、オープン標準に沿い、Antigravity、Gemini CLI、Claude Code、Cursor などのコーディングエージェントに対応する。",
+   "stars_week": 2387,
+   "stars_total": 14330,
+   "category": "エージェントツール",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "OpenMausBot",
+   "repo": "milind-soni/OpenMausBot",
+   "summary": "Grok Bot のオープンソース代替。ボットが操作できる仮想マシンを備え、エージェントがコンピュータ上のタスクを実行する。",
+   "stars_week": 2355,
+   "stars_total": 29094,
+   "category": "コンピュータ操作",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "nod",
+   "repo": "n8n-io/nod",
+   "summary": "自前のコンピュータを持つオープンソースのパーソナルエージェント。実サイトで請求書の督促、電話会議の準備、トライアル解約を行い、行動前に確認し、自分のマシン上で動く。",
+   "stars_week": 2065,
+   "stars_total": 5267,
+   "category": "パーソナルエージェント",
+   "url": "https://github.com/n8n-io/nod",
+   "source": "GitHub"
+  }
+ ]
+}

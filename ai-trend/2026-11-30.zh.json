@@ -1,0 +1,115 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Claude-BugHunter",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "summary": "给 Claude Code 的漏洞挖掘技能包：85 个技能与 16 条命令，覆盖 24 类漏洞模式与 681 个公开披露报告模式。",
+   "stars_week": 11133,
+   "stars_total": 28662,
+   "category": "安全审计",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "AutoClip",
+   "repo": "zhouxiaoka/autoclip",
+   "summary": "开源的 OpusClip 替代品：本地优先的 AI 视频剪辑桌面工具，把长视频自动剪成短视频，带字幕与封面，还提供 MCP 服务器。",
+   "stars_week": 5298,
+   "stars_total": 18693,
+   "category": "AI 应用",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "Last 30 Days Skill",
+   "repo": "mvanhorn/last30days-skill",
+   "summary": "Agent 调研技能：横跨 Reddit、X、YouTube、HN 与全网搜集信息，再综合成一份有据可查的主题摘要。",
+   "stars_week": 4898,
+   "stars_total": 77516,
+   "category": "Agent 工具",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "MiniMind",
+   "repo": "jingyaogong/minimind",
+   "summary": "两小时从零训出一个 64M 参数的大模型：从头训练的完整教学项目。",
+   "stars_week": 4471,
+   "stars_total": 73015,
+   "category": "本地模型",
+   "url": "https://github.com/jingyaogong/minimind",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "ECC",
+   "repo": "affaan-m/ECC",
+   "summary": "Agent Harness 性能优化系统：围绕技能、记忆与安全，把编程 Agent 的运行框架调到更高效的状态。",
+   "stars_week": 4277,
+   "stars_total": 313035,
+   "category": "Agent 工具",
+   "url": "https://github.com/affaan-m/ECC",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Anthropic Skills",
+   "repo": "anthropics/skills",
+   "summary": "Anthropic 官方的 Agent Skills 公开仓库：按开放标准编写的技能集，供 Claude 等 Agent 直接加载使用。",
+   "stars_week": 3478,
+   "stars_total": 202358,
+   "category": "Agent 工具",
+   "url": "https://github.com/anthropics/skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "FFmpeg Skill",
+   "repo": "kajisho5/ffmpeg-skill",
+   "summary": "给编程 Agent 的本地视频编辑器：42 个 FFmpeg 工具加 MCP 服务器，剪辑、字幕、响度一应俱全，全程本地、无需云端与 API 密钥。",
+   "stars_week": 3016,
+   "stars_total": 12680,
+   "category": "Agent 工具",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "Stitch Skills",
+   "repo": "google-labs-code/stitch-skills",
+   "summary": "Google Labs 的 Agent Skills 库：配合 Stitch MCP 服务器使用，遵循开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程 Agent。",
+   "stars_week": 2387,
+   "stars_total": 14330,
+   "category": "Agent 工具",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "OpenMausBot",
+   "repo": "milind-soni/OpenMausBot",
+   "summary": "开源的 Grok Bot 替代品：给机器人配一台能操作的虚拟机，让 Agent 在里面完成电脑任务。",
+   "stars_week": 2355,
+   "stars_total": 29094,
+   "category": "电脑操作",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "nod",
+   "repo": "n8n-io/nod",
+   "summary": "开源个人 Agent，自带一台电脑：在真实网站上追发票、准备电话会议、取消试用，行动前先请示，全程跑在自己的机器上。",
+   "stars_week": 2065,
+   "stars_total": 5267,
+   "category": "个人 Agent",
+   "url": "https://github.com/n8n-io/nod",
+   "source": "GitHub"
+  }
+ ]
+}

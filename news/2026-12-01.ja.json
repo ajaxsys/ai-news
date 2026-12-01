@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "edition": 48,
+  "items": [
+    {
+      "title": "Anthropic、次世代モデルの事前学習を延期：アモデイCEO、フロンティアAIへの法的な「速度制限」を提言",
+      "summary": "Anthropicは次世代フロンティアモデルの事前学習を少なくとも6週間延期し、11月から来年1月にずらすと発表した。重みのセキュリティとアライメント強化が目的で、100人以上の技術者が安全対策チームに異動する。ダリオ・アモデイCEOは同日「We Must Pace the Frontier, Part 2」を発表し、フロンティアAI立法の5原則を提言した。リスク評価、強制的なテストと監査、組み込み評価者、再帰的自己改善に対する60〜90日の待機期間、そして機関が定める能力しきい値である。",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Dario Amodei",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAIも同日提言：超知能に上限を、「制御を失うくらいなら作らない」",
+      "summary": "ChatGPT公開4周年を迎え、OpenAIのサム・アルトマン氏とグレッグ・ブロックマン氏は「People must remain in control of the future」を連名で発表した。超知能の人間に対する知能に動的な上限を設けること、各能力しきい値を超える前に十分な安全対策があることを証明すること、という2つの共有原則を提言し、しきい値の尺度としてパープレキシティ（perplexity）を提案した。具体的なしきい値の数値や執行の仕組みは示されていない。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、OpenRouterの日次支出で初めてAnthropicを上回る：Gemini 4 Neonが牽引",
+      "summary": "OpenRouterは11月29日、同プラットフォームのユーザーがGoogleのモデルに費やした金額が、2026年で初めてAnthropicを上回ったと発表した。Googleは同日、プラットフォーム全体でも支出額トップのモデルメーカーとなった。1週間前にはOpenAIも上回っていた。7週間で4モデル（Argon、Carbon、Hydrogen、Neon）を連続投入したGemini 4の攻勢が主な要因だ。データはOpenRouter自体のトラフィックのみで、金額は非公開。",
+      "url": "https://aifrontierpost.com/articles/google-tops-anthropic-openrouter-spend-first-time-2026/",
+      "source": "AI Frontier Post",
+      "category": "ラボ"
+    },
+    {
+      "title": "フアンCEOの議会証言前夜、NVIDIAが輸出管理を強化：海外クラウドにFleet Intelligenceによるチップ追跡を義務化",
+      "summary": "ジェンスン・フアンCEOが12月1日に議会証言を控える前夜、NVIDIAは輸出管理と国家安全保障コンプライアンスの強化を発表した。米国外の新興クラウド事業者（neocloud）に対し、チップの身元と位置を検証できるFleet Intelligenceツールの使用を義務付け、米商務省の監査に備える。最高コンプライアンス責任者、最高セキュリティ責任者、グローバルインテリジェンス担当副社長の3つの上級職を新設し、商務省の新しいリモートアクセス規則を世界的に適用する。",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Apple、Siri AI向けに20社超の報道機関と契約：回答に原記事へのリンクを付与",
+      "summary": "AppleはAP通信、BBC、CNN、ワシントン・ポスト、Axios、ガーディアンなど20社超の報道機関との商業提携を発表した。過去とリアルタイムの報道がSiri AIの「広範な世界知識」の回答に組み込まれ、回答には参照した報道へのリンクが付く。支払い条件は非公開だが、報道によれば1億ドルの固定資金から引用量に応じて分配されるという。",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Mistral、Clipstralをオープンソース化：1.24Bパラメータ、画像・動画・多言語テキストを同一のベクトル空間に",
+      "summary": "MistralはMistral Multimodal Embed（コードネームClipstral）を発表した。1.24Bパラメータのオープンウェイトのマルチモーダル埋め込みモデルで、画像、短い動画クリップ、多言語テキストを同一の1024次元ベクトル空間に写像し、検索やゼロショット分類に使う。H100/H200 1基で動作し、重みと推論コードはApache 2.0でHugging Faceに公開されている。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "category": "ラボ"
+    },
+    {
+      "title": "Ai2、Olmicroを公開：275M〜2.7Bの全開放ハイブリッド小型モデル、1707個の学習チェックポイント付き",
+      "summary": "アレン人工知能研究所（Ai2）はOlmicroを発表した。275Mから2.7Bパラメータの5つの全開放ベースモデルで、80%の再帰型Gated DeltaNet層と20%の全アテンション層を組み合わせたハイブリッド構造を採用し、最大64Kトークンのコンテキストに対応する。重み、訓練データ、コード、評価結果、1707個の中間チェックポイントをすべて公開。2.7B版はSmolLM3 3Bと同等のベンチマーク成績を、半分以下の訓練トークンで達成した。",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "OpenAI・Anthropic・Googleが同日に旧モデルを廃止：Agent Builder、Claude Sonnet 4.5などが終了",
+      "summary": "大手3社が11月30日に同日、旧世代の製品を廃止した。OpenAIはAgent Builderと関連API機能2つを終了し、GPT Image 1.5とgpt-image-1-miniも12月1日に停止する。AnthropicはAPIからClaude Sonnet 4.5を廃止し、Sonnet 5.5への移行を推奨。GoogleはAntigravityの無料プランからGemini 4 Argon、Gemini 3.8 Flashなど5モデルを削除した。",
+      "url": "https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/",
+      "source": "GPTOnline",
+      "category": "開発者"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "edition": 48,
+  "items": [
+    {
+      "title": "Anthropic 推迟下一代模型预训练：Amodei 呼吁给前沿 AI 立法「限速」",
+      "summary": "Anthropic 宣布下一代前沿模型的预训练至少推迟六周，从 11 月延至明年 1 月，以补齐权重安全与对齐工作；100 多名技术人员转岗安全。CEO Dario Amodei 同日发表《We Must Pace the Frontier, Part 2》，提出前沿 AI 立法五原则：风险评估、强制测试审计、嵌入式评估员、60–90 天递归自我改进等待期，以及由机构设定能力阈值。",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Dario Amodei",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 同日发文：超级智能应设上限，「宁可不建也不失控」",
+      "summary": "ChatGPT 上线四周年之际，OpenAI 的 Sam Altman 与 Greg Brockman 联名发表《People must remain in control of the future》，提出两条共享原则：超级智能相对人类的智能应设动态上限，跨越每个能力阈值前须先证明保障措施到位；并提议以困惑度（perplexity）作为衡量阈值的标尺。文章未给出具体阈值数字与执行机制。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "实验室"
+    },
+    {
+      "title": "谷歌 OpenRouter 日支出首超 Anthropic：Gemini 4 Neon 领跑",
+      "summary": "OpenRouter 称 11 月 29 日其平台用户在谷歌模型上的支出首次在 2026 年超过 Anthropic，谷歌当日也成为平台总支出最高的模型厂商；此前一周谷歌已在支出上超过 OpenAI。七周内连发四款 Gemini 4 模型（Argon、Carbon、Hydrogen、Neon）是主要推手。数据仅覆盖 OpenRouter 自身流量，未公布金额。",
+      "url": "https://aifrontierpost.com/articles/google-tops-anthropic-openrouter-spend-first-time-2026/",
+      "source": "AI Frontier Post",
+      "category": "实验室"
+    },
+    {
+      "title": "英伟达作证前夜收紧出口管制：海外云商须用 Fleet Intelligence 追踪芯片",
+      "summary": "黄仁勋 12 月 1 日赴国会作证前夜，英伟达宣布扩大出口管制与国家安全合规：要求美国境外的新云服务商（neocloud）使用 Fleet Intelligence 工具以便核查芯片身份与位置、供美国商务部审计；新增首席合规官、首席安全官与全球情报副总裁三个高管职位；并在全球适用商务部新的远程访问规则。",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "苹果为 Siri AI 签下 20 余家新闻机构：回答将附原始报道链接",
+      "summary": "苹果宣布与美联社、BBC、CNN、《华盛顿邮报》、Axios、《卫报》等 20 余家新闻机构达成商业合作，过去与实时的报道将融入 Siri AI 的「广义世界知识」回答，回答会附上所用报道的来源链接。付款条款未披露，据报道费用来自 1 亿美元固定资金池、按引用量分配。",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Mistral 开源 Clipstral：1.24B 参数，图、视频、多语文本共用一个向量空间",
+      "summary": "Mistral 发布 Mistral Multimodal Embed（代号 Clipstral），1.24B 参数的开源权重多模态嵌入模型，把图片、短视频片段与多语文本映射进同一个 1024 维向量空间，用于检索与零样本分类；单块 H100/H200 即可部署，权重与推理代码按 Apache 2.0 协议在 Hugging Face 开放。",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "category": "实验室"
+    },
+    {
+      "title": "Ai2 发布 Olmicro：275M–2.7B 全开放混合架构小模型，1707 个训练检查点",
+      "summary": "艾伦人工智能研究所发布 Olmicro，5 款 275M 至 2.7B 参数的全开放基础模型，采用 80% 循环 Gated DeltaNet 层 + 20% 全注意力层的混合架构，支持 64K 上下文；权重、训练数据、代码、评测与 1707 个中间检查点全部公开。2.7B 版用不到一半训练 token 达到与 SmolLM3 3B 相当的基准成绩。",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "OpenAI、Anthropic、谷歌同日退役旧模型：Agent Builder、Claude Sonnet 4.5 等下线",
+      "summary": "三家大厂 11 月 30 日同日退役上一代产品：OpenAI 下线 Agent Builder 及两项相关 API 功能，GPT Image 1.5 与 gpt-image-1-mini 亦于 12 月 1 日停用；Anthropic 从 API 退役 Claude Sonnet 4.5（建议改用 Sonnet 5.5）；谷歌从 Antigravity 免费版移除 Gemini 4 Argon、Gemini 3.8 Flash 等 5 个模型。",
+      "url": "https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/",
+      "source": "GPTOnline",
+      "category": "开发者"
+    }
+  ]
+}

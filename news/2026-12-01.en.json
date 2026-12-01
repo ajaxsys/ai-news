@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-01",
+  "edition": 48,
+  "items": [
+    {
+      "title": "Anthropic delays its next model's pretraining as Amodei calls for a legal speed limit on frontier AI",
+      "summary": "Anthropic has delayed pretraining of its next frontier model by at least six weeks, from November to January, to shore up weight security and alignment work, moving more than 100 technical staff to safety teams. CEO Dario Amodei published 'We Must Pace the Frontier, Part 2' the same day, proposing five principles for frontier AI legislation: risk assessments, mandatory testing and auditing, embedded evaluators, a 60-to-90-day waiting period on recursive self-improvement, and capability thresholds set by an agency.",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Dario Amodei",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI publishes its own call for superintelligence limits on the same day: 'rather never build it than lose control'",
+      "summary": "On ChatGPT's fourth anniversary, OpenAI's Sam Altman and Greg Brockman published 'People must remain in control of the future', proposing two shared principles: evolving limits on how smart superintelligence becomes relative to people, and proof of adequate safeguards before crossing each capability threshold. They suggest perplexity as the yardstick for those thresholds. The post names no specific threshold numbers or enforcement mechanism.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "Labs"
+    },
+    {
+      "title": "Google passes Anthropic in OpenRouter daily spend for the first time in 2026, led by Gemini 4 Neon",
+      "summary": "OpenRouter said users spent more on Google models than on Anthropic's on November 29, the first time in 2026, and Google was also the platform's top model maker by total spend that day; Google had already passed OpenAI on spend a week earlier. Four Gemini 4 releases in seven weeks (Argon, Carbon, Hydrogen, Neon) drove the shift. The figures cover only OpenRouter's own traffic, with no dollar amounts disclosed.",
+      "url": "https://aifrontierpost.com/articles/google-tops-anthropic-openrouter-spend-first-time-2026/",
+      "source": "AI Frontier Post",
+      "category": "Labs"
+    },
+    {
+      "title": "Nvidia tightens export controls on the eve of Huang's testimony, requiring overseas clouds to track chips with Fleet Intelligence",
+      "summary": "On the eve of Jensen Huang's December 1 congressional testimony, Nvidia announced expanded export control and national security compliance: non-US neocloud providers must use its Fleet Intelligence tool so chip identity and location can be verified for US Commerce Department audits. The company is adding three senior roles — chief compliance officer, chief security officer, and vice president of global intelligence and national security — and will apply the Commerce Department's new remote-access rules worldwide.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Apple signs 20-plus news publishers for Siri AI, with answers linking back to original reporting",
+      "summary": "Apple announced commercial partnerships with more than 20 news publishers, including the Associated Press, BBC, CNN, The Washington Post, Axios and The Guardian: past and real-time reporting will feed Siri AI's broad world-knowledge answers, which will link back to the reporting used. Payment terms were not disclosed; reports say fees come from a $100 million pool allocated by usage.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Mistral open-sources Clipstral, a 1.24B-parameter model sharing one embedding space for images, video and multilingual text",
+      "summary": "Mistral released Mistral Multimodal Embed, codenamed Clipstral: a 1.24-billion-parameter open-weight multimodal embedding model that maps images, short video clips and multilingual text into a single 1,024-dimensional vector space for retrieval and zero-shot classification. It runs on a single H100 or H200 GPU, with weights and inference code on Hugging Face under Apache 2.0.",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "category": "Labs"
+    },
+    {
+      "title": "Ai2 releases Olmicro, five fully open hybrid models from 275M to 2.7B parameters with 1,707 training checkpoints",
+      "summary": "The Allen Institute for AI released Olmicro, five fully open base models from 275 million to 2.7 billion parameters, built on a hybrid of 80% recurrent Gated DeltaNet layers and 20% full-attention layers with up to 64K context. Weights, training data, code, evaluations and 1,707 intermediate checkpoints are all public. The 2.7B model roughly matches SmolLM3 3B on benchmarks while training on less than half the tokens.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face",
+      "category": "Research"
+    },
+    {
+      "title": "OpenAI, Anthropic and Google retire older models on the same day: Agent Builder, Claude Sonnet 4.5 and more go offline",
+      "summary": "Three major labs retired older products on November 30: OpenAI shut down Agent Builder and two related API features, with GPT Image 1.5 and gpt-image-1-mini also switching off on December 1; Anthropic retired Claude Sonnet 4.5 from its API, pointing users to Sonnet 5.5; Google removed five models, including Gemini 4 Argon and Gemini 3.8 Flash, from the free tier of Antigravity.",
+      "url": "https://gptonline.ai/openai-anthropic-google-retire-ai-tools-november-30/",
+      "source": "GPTOnline",
+      "category": "Developers"
+    }
+  ]
+}

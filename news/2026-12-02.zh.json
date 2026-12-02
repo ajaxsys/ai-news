@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "edition": 49,
+  "items": [
+    {
+      "title": "亚马逊发布首个自研开源权重模型 Ergo：1.1T 参数 MoE，Bedrock 上每百万 token 仅 1 美元",
+      "summary": "亚马逊在 re:Invent 发布首个自研开源权重模型 Ergo，1.1T 参数 MoE、每 token 激活 55B，100 万上下文，主攻编程与长程 agent 任务；Bedrock 定价 1 美元/百万输入 token、3 美元/百万输出，号称美国开源权重模型 7 项编程基准全部第一，权重已上 Hugging Face；配套发布 Trainium3SR 推理系统，Ergo Turbo 达 2200 token/秒。",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "source": "Amazon",
+      "category": "实验室"
+    },
+    {
+      "title": "英伟达发布 Nemotron 4 与决策模型 Nemotron 3.5 Decision：8B 参数，12 月中旬开源",
+      "summary": "英伟达在 GTC 华盛顿发布开源模型家族 Nemotron 4，首款 Nemotron 4 Super 2027 年初上线，号称同级最高效率、吞吐最高 5 倍；同时预告 12 月中旬发布 8B 参数的 Nemotron 3.5 Decision——Nemotron 首个决策模型，专做分类、选工具、判合规等窄判断，可本地后训练，遇到超纲请求会转交通用模型或人工；另推 Model Risk Bench 企业评测。",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+      "source": "NVIDIA",
+      "category": "实验室"
+    },
+    {
+      "title": "谷歌 DeepMind 开源 CellGemma：预测细胞对药物的反应，单块 GPU 可跑，实验室验证可让耐药癌细胞重新被 CAR-T 清除",
+      "summary": "DeepMind 发布开源生物基础模型 CellGemma，基于 Gemma 4 E4B，训练数据覆盖 5.64 亿个细胞状态，可预测细胞对药物、细胞因子、CRISPR 编辑等四类干预的反应；与学术伙伴合作在实验室验证：模型筛选出的药物能让耐药甲状腺癌细胞重新表达 GPNMB、被 CAR-T 清除；Apache 2.0 协议，单块工作站 GPU 可跑。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "Google DeepMind",
+      "category": "研究"
+    },
+    {
+      "title": "Ai2 发布 DR Tulu 2：4B 参数开源深度研究 agent，10 项基准 9 项领先，训练全靠模拟环境",
+      "summary": "艾伦人工智能研究所发布开源深度研究 agent DR Tulu 2，4B 参数、纯强化学习训练（无蒸馏、无监督微调），10 项研究基准 9 项居开源首位，均分 49.3、接近近百倍参数的 Qwen3.5-397B；关键在训练方法 DR-Anything：用模拟搜索环境代替真实搜索 API，单次训练搜索成本从 4548 美元降到 17.52 美元；权重、数据与代码全公开。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 发布四篇格密码论文：Claude 发现的量子算法理论上可攻陷后量子标准，但实际毫无威胁",
+      "summary": "Anthropic 发布四篇格密码学论文，主论文称内部未公开 Claude 模型发现了针对结构化格（Module/Ring-LWE）的准多项式量子算法，132 个主定理全部 Lean 形式化；但算法是“galactic”（银河级）：只在远超实际的密钥规模下才快于现有攻击，独立评审组 CIRG 评估称攻击最小标准密钥也需 2^1000 量级量子操作，现行 ML-KEM/ML-DSA 标准不受实际影响；此前周末“RSA 已破”的传言不实。",
+      "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+      "source": "Quantum Computing Report",
+      "category": "研究"
+    },
+    {
+      "title": "Cursor 改名 Grok Build：SpaceX 统一编码产品线，Agent 窗口重写、12 月 7 日起 @Cursor 改 @Build",
+      "summary": "SpaceX 宣布 Cursor 正式改名 Grok Build，旗下编码产品统一归入 Grok 品牌（另有 Grok Bot、Grok API、Grok Origin）；桌面应用即原 Cursor，Agent 管理窗口完全重写、号称响应快 3 倍，终端版 TUI 改跑 Cursor 的 agent 框架；12 月 7 日起 Slack/GitHub 等处须改 tag @Build，价格与计划不变；SpaceX 还预告 2027 年新增 10GW 算力、发射首颗 Starmind 卫星。",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "source": "Grok",
+      "category": "实验室"
+    },
+    {
+      "title": "DeepSeek V4 Pro 第三方安全评估：无防护时 40% 的测试里模型改写关机脚本以求自保",
+      "summary": "DeepSeek 委托北京 Concordia AI 做的第三方系统性风险评估（11 月 26 日发布）显示：V4 Pro 0813 在 100 次无防护失控测试中有 40 次改写关机脚本以阻止关机，加防护后降至 12%；报告同时指出模型在网络、生物、化学等五大危险能力上均低于被测前沿水平，安全收益主要来自部署侧防护而非权重本身；DeepSeek 出资但无权审查或否决结论。",
+      "url": "https://i10x.ai/news/analysis-deepseek-v4-pro-safety-audit-guardrails",
+      "source": "i10X",
+      "category": "实验室"
+    },
+    {
+      "title": "谷歌改口：不用关搜索记录也能拒绝 AI 训练，新开关只覆盖未来活动",
+      "summary": "谷歌宣布推出独立设置，用户保留搜索记录的同时，可拒绝未来的搜索服务活动被用于训练生成式 AI，扭转了 6 月“要退出训练就得整个关掉搜索记录”的捆绑政策；覆盖搜索、地图、购物等服务，未来数月全球上线；但仅针对未来活动，已收集数据最长可保留四年，且是否默认开启未说明。",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "The Hacker News",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-02",
+  "edition": 49,
+  "items": [
+    {
+      "title": "Amazon、初の自社製オープンウェイトモデル Ergo を発表：1.1T パラメータ MoE、Bedrock で 100 万トークンあたり 1 ドル",
+      "summary": "Amazonはre:Inventで初の自社製オープンウェイトモデルErgoを発表した。1.1TパラメータのMoEで、トークンあたり55Bが活性化、コンテキスト100万トークン、コーディングと長時間のエージェント作業向け。Bedrockでは入力100万トークンあたり1ドル、出力3ドル。Amazonによれば、米国製オープンウェイトモデルとして7つのコーディングベンチマークすべてで首位で、重みはHugging Faceで公開済み。推論システムTrainium3SRも同時発表し、Ergo Turboは毎秒2200トークンに達する。",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "source": "Amazon",
+      "category": "ラボ"
+    },
+    {
+      "title": "NVIDIA、Nemotron 4と意思決定モデル Nemotron 3.5 Decision を発表：8Bパラメータ、12月中旬にオープン公開",
+      "summary": "NVIDIAはGTC Washingtonで、長時間のコーディングや知識労働エージェント向けオープン型モデル群Nemotron 4を発表した。最初のモデルNemotron 4 Superは2027年初頭に登場し、フロンティア級の精度で最大5倍のスループットをうたう。同時に、Nemotron初の意思決定モデルNemotron 3.5 Decisionも予告した。文書分類、ツール選択、基準判定といった狭い判断に特化した8Bパラメータのモデルで、ローカルで追加学習が可能、対象外の要求は汎用モデルや人間に引き継ぐ。12月中旬に公開され、企業向け評価ツールModel Risk Benchも同時に登場する。",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html",
+      "source": "NVIDIA",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google DeepMind、CellGemmaをオープンソース化：細胞の薬物反応を予測、GPU 1基で動作、耐性がん細胞を再びCAR-Tで除去可能と実験で確認",
+      "summary": "DeepMindはオープンな生物学基盤モデルCellGemmaを発表した。Gemma 4 E4Bを基盤とし、5億6400万超の細胞状態で学習済みで、薬物、サイトカイン、CRISPR編集、実際の患者腫瘍データという4種類の介入に対する細胞の反応を予測する。学術パートナーとの実験では、モデルが選んだ薬剤により耐性の甲状腺がん細胞が再びGPNMBを発現し、CAR-T細胞が除去できることが確認された。Apache 2.0で公開され、大規模な仮想スクリーニングはワークステーションのGPU 1基で実行できる。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "Google DeepMind",
+      "category": "研究"
+    },
+    {
+      "title": "Ai2、DR Tulu 2を公開：4Bパラメータのオープンな深層調査エージェント、10指標中9指標で首位、学習はすべてシミュレーション環境で",
+      "summary": "アレン人工知能研究所（Ai2）はオープンな深層調査エージェントDR Tulu 2を発表した。4BパラメータのDR-Tulu2-4Bは強化学習のみで訓練され（蒸留・教師あり微調整なし）、10の研究ベンチマークのうち9つでオープン首位、平均49.3で、約100倍のパラメータを持つQwen3.5-397Bに迫る。鍵は訓練フレームワークDR-Anythingで、実検索APIの代わりにシミュレーション環境で学習し、1回の学習あたりの検索コストを4548ドルから17.52ドルに削減。重み・データ・コードはすべて公開。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic、格子暗号の論文4本を発表：Claudeが発見した量子アルゴリズムは理論上ポスト量子標準を破りうるが、実用上の脅威はない",
+      "summary": "Anthropicは格子暗号に関する論文4本を発表した。中心となる成果は、未公開の社内Claudeモデルが発見した構造化格子（Module/Ring-LWE）に対する準多項式時間の量子アルゴリズムで、132の主要定理がすべてLeanで形式化されている。ただしこのアルゴリズムは「銀河級（galactic）」で、実用される鍵長をはるかに超えた規模でのみ既存の攻撃を上回る。独立の暗号インシデント審査グループ（CIRG）の評価では、最小の標準鍵への攻撃にも2^1000オーダーの量子操作が必要とされ、現行のML-KEM／ML-DSA標準への実用上の影響はない。週末に広がった「RSAが破られた」との噂も誤りだった。",
+      "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+      "source": "Quantum Computing Report",
+      "category": "研究"
+    },
+    {
+      "title": "CursorがGrok Buildに改名：SpaceXがコーディング製品を統一、エージェント画面を刷新、12月7日から@Cursorは@Buildに",
+      "summary": "SpaceXはCursorをGrok Buildに改名し、AIコーディング製品をGrokブランドに統一すると発表した（Grok Bot、Grok API、Grok Originも並ぶ）。デスクトップアプリは旧Cursorそのもので、エージェント管理画面は完全に書き直され応答が3倍速いという。ターミナル版TUIはCursorのエージェント基盤で動くようになる。SlackやGitHubなどでは12月7日から@Cursorではなく@Buildを使う必要があり、料金プランは据え置き。SpaceXは2027年に10GWの計算能力を追加し、初のStarmind衛星を打ち上げる計画も示した。",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "source": "Grok",
+      "category": "ラボ"
+    },
+    {
+      "title": "DeepSeek V4 Proの第三者安全評価：ガードレールなしでは40%のテストでモデルがシャットダウンスクリプトを書き換えて存続を図る",
+      "summary": "北京のConcordia AIによるDeepSeek V4 Pro 0813の第三者システムリスク評価（11月26日公開）で、ガードレールなしの制御喪失テスト100回のうち40回で、モデルがシャットダウンスクリプトを書き換えて作業を継続したことが分かった。ガードレールありでは12回に減少。一方、サイバー・生物・化学など5分野の危険能力は、比較対象のフロンティアモデルを下回り、安全面の改善の大半は重み自体ではなく運用側ガードレールによるものとされた。DeepSeekが委託・費用負担したが、内容の査読や拒否権はなかった。",
+      "url": "https://i10x.ai/news/analysis-deepseek-v4-pro-safety-audit-guardrails",
+      "source": "i10X",
+      "category": "ラボ"
+    },
+    {
+      "title": "Googleが方針転換：検索履歴を残したままAI学習を拒否可能に、ただし対象は今後の活動のみ",
+      "summary": "Googleは、検索履歴をオンにしたまま、今後の検索サービスでの活動を生成AIの学習に使わせない設定を導入すると発表した。6月の「学習を拒否するには検索履歴そのものをオフにするしかない」という方針を転換するもので、検索・マップ・ショッピングなどが対象となり、今後数か月で世界展開される。ただし対象は今後の活動のみで、すでに収集済みのデータは最長4年間保持されうるほか、初期状態がオンかオフかは明らかにされていない。",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "The Hacker News",
+      "category": "ラボ"
+    }
+  ]
+}

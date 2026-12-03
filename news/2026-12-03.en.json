@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "edition": 50,
+  "items": [
+    {
+      "title": "Google launches Gemini 4 Live and Live Translate: first-audio latency down to 0.39s, live translation across 70+ languages",
+      "summary": "Google launched two real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. Time to first audio drops from over a second to 0.39 seconds — more than 3x faster than Gemini 3.8 Live — and live translation startup falls from 3.2s to 1.83s across 70+ languages. The models offer 2,000+ voices, an optional high-thinking mode and proactive video, and are live in the Gemini app, Translate and AI Studio, coming to Google's smart glasses on December 10.",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "source": "VentureBeat",
+      "category": "Labs"
+    },
+    {
+      "title": "Nvidia and SpaceX unveil Kyber Galaxy: 72 Rubin GPUs head to orbit, space data centers to launch in 2027",
+      "summary": "At GTC Washington, Nvidia announced Space Computing, built around Kyber Galaxy — co-designed with SpaceX. It packs 72 Rubin GPUs and 36 Vera CPUs from the Vera Rubin NVL72 rack into a space-qualified design about a third the size of the terrestrial version, with radiation tolerance and recovery from single-event upsets caused by cosmic rays. It will fly on SpaceX's Starmind orbital data-center satellites, with the first launches in 2027.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI brings Dots agent to ChatGPT Plus: $20 tier gets always-on agents, Europe opens up too",
+      "summary": "OpenAI is bringing its always-on agent Dots from the $100 Pro tier down to the $20 ChatGPT Plus plan, worldwide, with the European Economic Area, the UK and Switzerland opening up at the same time. Each Dot runs on its own cloud computer, connects to 10,000+ plugins, can sign into websites via 1Password, and lets US Plus users check out through ChatGPT Wallet. A new activity view tracks and stops running tasks.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI unveils GPT-6.2 Cyber with $25M in AWS credits for critical-infrastructure security teams",
+      "summary": "At re:Invent, OpenAI announced GPT-6.2 Cyber, a cybersecurity model it says is stronger on cyber tasks and more token-efficient — but with no benchmarks, price or release date published. The AWS partnership also widens: GPT-6 Cyber reaches Bedrock through the Daybreak program, and OpenAI is funding up to $25 million in AWS credits, $50,000 per eligible essential-services organization, valid through March 31, 2027.",
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+      "source": "Cyber Security News",
+      "category": "Labs"
+    },
+    {
+      "title": "Huang shifts in closed-door testimony, admitting some Nvidia chips reached China",
+      "summary": "Two US lawmakers said Jensen Huang acknowledged during an 11-hour closed-door interview on December 1 that some Nvidia chips had been diverted to China, contradicting his prepared remarks that Nvidia had not sold restricted chips to customers it believed would divert them. Secretary of State Marco Rubio said Nvidia has pledged full cooperation with any diversion investigation; Huang is due at a public Senate Banking Committee hearing on December 3.",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "source": "CNBC",
+      "category": "Labs"
+    },
+    {
+      "title": "Apple raises OpenAI trade-secret count to 481, calls it 'the tip of the iceberg'",
+      "summary": "Apple filed an amended complaint on November 30 in San Jose federal court, raising the number of trade secrets it alleges OpenAI stole from 104 in August to at least 481, calling the figure 'the tip of the iceberg'. The filing centers on Tang Yew Tan, OpenAI's chief hardware officer and a former Apple VP, who Apple says cloned his work MacBook with Migration Assistant before leaving in 2024, moving tens of thousands of confidential files and his entire work email account, then used the material in OpenAI presentations. A jury trial is set for July 19, 2027.",
+      "url": "https://www.straitstimes.com/world/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+      "source": "The Straits Times",
+      "category": "Labs"
+    },
+    {
+      "title": "Google reportedly plans to turn Search into a personal AI agent in 2027: emails, shopping, phone calls",
+      "summary": "Business Insider, citing an internal Google strategy paper shared by Search head Liz Reid, reports that from 2027 Search will act for users rather than just answer them — giving advice, making plans, sending emails, shopping and calling businesses, with Discover using AI to recommend content. Google declined to comment and has not confirmed the plan, which would need Search, Gemini, Chrome, Android and Workspace to work closely together.",
+      "url": "https://pulse.adyog.com/briefs/google-reportedly-plans-to-turn-search-into-a-personal-ai-ag",
+      "source": "Business Insider",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic study: Claude's agentic code review rediscovered 11 of 21 historical logic bugs with no hints, fuzzing found none",
+      "summary": "Anthropic published research showing that Claude, running a standard agentic code review, rediscovered 11 of 21 historical open-source logic bugs with no hints, while LLM-assisted fuzzing and symbolic execution found none in the same setting. The work also uncovered previously unknown flaws in Caliptra, macOS, eBPF and the Rust compiler, including the patched macOS privilege-escalation flaw CVE-2026-43783. Anthropic's advice to defenders: start with simple agentic review before investing in specialized tooling.",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "Anthropic",
+      "category": "Research"
+    },
+    {
+      "title": "DeepSeek open-sources DeepInfer inference code for Huawei Ascend, discloses V4.1 Flash production numbers",
+      "summary": "DeepSeek announced on the evening of December 1 that it has open-sourced DeepInfer, production-grade inference code for Huawei's Ascend platform, and disclosed production data for DeepSeek V4.1 Flash on Ascend 950DT systems: 277 ms P50 time-to-first-token and 138 tokens per second single-stream output under heavy inference load — another public validation of the domestic compute stack's inference capability.",
+      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexm2616172.shtml",
+      "source": "DeepSeek",
+      "category": "Developers"
+    }
+  ]
+}

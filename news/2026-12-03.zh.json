@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "edition": 50,
+  "items": [
+    {
+      "title": "谷歌发布 Gemini 4 Live 与 Live Translate：实时语音首音延迟 0.39 秒，70 多种语言同传提速近半",
+      "summary": "谷歌推出两款实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，首音延迟从 1 秒以上降至 0.39 秒、比前代快 3 倍以上，同传启动时间从 3.2 秒降至 1.83 秒，覆盖 70 多种语言；提供 2000 多种声音、可选高思考档位与主动视频能力，已上 Gemini 应用、翻译与 AI Studio，12 月 10 日登陆谷歌智能眼镜。",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "source": "VentureBeat",
+      "category": "实验室"
+    },
+    {
+      "title": "英伟达联手 SpaceX 发布 Kyber Galaxy：72 颗 Rubin GPU 上天，太空数据中心 2027 年首飞",
+      "summary": "英伟达在 GTC 华盛顿发布 Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy：72 颗 Rubin GPU 与 36 颗 Vera CPU 的 Vera Rubin NVL72 机架太空版，体积约为地面版三分之一，抗辐射、可从宇宙射线引发的单粒子翻转中恢复，将搭载于 SpaceX 的 Starmind 轨道数据中心卫星，首批 2027 年发射。",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 把 Dots agent 下放到 ChatGPT Plus：20 美元档可用，欧洲同步开放",
+      "summary": "OpenAI 宣布常驻 agent Dots 从 100 美元的 Pro 档下放到 20 美元的 ChatGPT Plus，全球 Plus 用户可用，欧洲经济区、英国与瑞士同步开放；Dots 各自拥有云端虚拟电脑，可接 1 万多个插件、经 1Password 代登录网站，美国 Plus 用户还可用 ChatGPT Wallet 代下单；新增活动视图可监控与叫停任务。",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 发布 GPT-6.2 Cyber：配 AWS 2500 万美元额度，关键基础设施安全团队可申领",
+      "summary": "OpenAI 在 re:Invent 宣布网络安全模型 GPT-6.2 Cyber，称网络任务更强、token 更省，但未公布基准、价格与上线日期；同时扩大与 AWS 的合作：GPT-6 Cyber 经 Daybreak 计划登陆 Bedrock，OpenAI 出资最高 2500 万美元 AWS 额度、每家关键基础设施机构最高 5 万美元，2027 年 3 月 31 日前有效。",
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+      "source": "Cyber Security News",
+      "category": "实验室"
+    },
+    {
+      "title": "黄仁勋闭门作证改口：承认部分英伟达芯片流入中国，与准备好的证词相左",
+      "summary": "两名美国众议员称，黄仁勋在 12 月 1 日长达 11 小时的闭门质询中承认部分英伟达芯片被转运至中国，与其书面证词中「未向已知会转运的客户出售受限芯片」的说法不同；国务卿鲁比奥称英伟达已承诺全面配合转运调查；黄仁勋定于 12 月 3 日出席参议院银行委员会公开听证。",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "source": "CNBC",
+      "category": "实验室"
+    },
+    {
+      "title": "苹果诉 OpenAI 商业秘密增至 481 项：称只是「冰山一角」，硬件主管被指克隆工作电脑",
+      "summary": "苹果 11 月 30 日向圣何塞联邦法院提交修正诉状，指控 OpenAI 窃取的商业秘密从 8 月的 104 项增至至少 481 项，称只是「冰山一角」；焦点是 OpenAI 硬件主管、前苹果副总裁唐毅，苹果称其离职前用迁移助手克隆工作 MacBook、转移数万份机密文件与全部工作邮箱，并在 OpenAI 内部演示中使用；陪审团审判定于 2027 年 7 月 19 日。",
+      "url": "https://www.straitstimes.com/world/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+      "source": "The Straits Times",
+      "category": "实验室"
+    },
+    {
+      "title": "谷歌被曝 2027 年把搜索变成个人 AI agent：可发邮件、购物、打电话",
+      "summary": "Business Insider 援引谷歌内部战略文件称，搜索负责人 Liz Reid 已分享 2027 年及之后规划：搜索将从只给答案变为替用户办事，可给建议、做计划、发邮件、购物、给商家打电话，Discover 也将用 AI 推荐内容；谷歌拒绝置评，计划尚未证实，落地需搜索、Gemini、Chrome、安卓、Workspace 等多团队协同。",
+      "url": "https://pulse.adyog.com/briefs/google-reportedly-plans-to-turn-search-into-a-personal-ai-ag",
+      "source": "Business Insider",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 研究：Claude 代码评审无提示找回 21 个历史逻辑 bug 中的 11 个，fuzzing 一个没找到",
+      "summary": "Anthropic 发布研究：用 Claude 在标准 agent 代码评审流程中，无提示找回 21 个历史开源逻辑 bug 中的 11 个，而 LLM 辅助 fuzzing 与符号执行在同样条件下一个也没找到；研究还在 Caliptra、macOS、eBPF 与 Rust 编译器中发现未知缺陷，包括已修复的 macOS 提权漏洞 CVE-2026-43783；结论是防卫方应先上简单的 agent 评审，再考虑专用工具。",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "DeepSeek 开源 Ascend 推理代码 DeepInfer：V4.1 Flash 生产数据公开",
+      "summary": "DeepSeek 12 月 1 日晚宣布开源面向华为昇腾平台的生产级推理代码 DeepInfer，并披露 V4.1 Flash 在 Ascend 950DT 上的生产数据：重载推理场景首 token 延迟 P50 为 277 毫秒、单流输出 138 token/秒；此举被视为国产算力栈推理能力的又一次公开验证。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexm2616172.shtml",
+      "source": "DeepSeek",
+      "category": "开发者"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "edition": 50,
+  "items": [
+    {
+      "title": "Google、Gemini 4 LiveとLive Translateを発表：音声の初回遅延0.39秒、70以上の言語で同時通訳",
+      "summary": "Googleはリアルタイム音声モデルGemini 4 LiveとGemini 4 Live Translateを発表した。音声の初回遅延は1秒超から0.39秒へと3倍以上高速化し、同時通訳の開始待ち時間は3.2秒から1.83秒に短縮、70以上の言語に対応する。2000以上の音声、任意の高思考モード、能動的な映像認識を備え、Geminiアプリ、翻訳、AI Studioで利用可能。12月10日にはGoogleのスマートグラスにも搭載される。",
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "source": "VentureBeat",
+      "category": "ラボ"
+    },
+    {
+      "title": "NVIDIAとSpaceX、Kyber Galaxyを発表：Rubin GPU 72基を軌道へ、宇宙データセンターは2027年に初打ち上げ",
+      "summary": "NVIDIAはGTC WashingtonでSpace Computingを発表し、中心となるKyber GalaxyをSpaceXと共同設計した。Vera Rubin NVL72ラックのRubin GPU 72基とVera CPU 36基を、地上版の約3分の1の体積に収めた宇宙対応設計で、耐放射線性と宇宙線によるシングルイベントアップセットからの復旧を備える。SpaceXのStarmind軌道データセンター衛星に搭載され、初号機は2027年に打ち上げ予定。",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "source": "NVIDIA",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、DotsエージェントをChatGPT Plusへ：月20ドルで常駐エージェント、欧州でも利用可能に",
+      "summary": "OpenAIは常駐エージェントDotsを月額100ドルのProプランから月額20ドルのChatGPT Plusへ拡大し、世界中のPlusユーザーが利用可能になった。欧州経済領域、英国、スイスでも同時に開放される。各Dotは専用のクラウドコンピュータで動き、1万以上のプラグインに接続し、1Password経由でサイトにログインでき、米国のPlusユーザーはChatGPT Walletで買い物も代行できる。タスクの監視と停止ができるアクティビティビューも追加された。",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、GPT-6.2 Cyberを発表：重要インフラ向けにAWSクレジット2500万ドルを用意",
+      "summary": "OpenAIはre:InventでサイバーセキュリティモデルGPT-6.2 Cyberを発表した。サイバー業務でより強く、トークン効率も高いとされるが、ベンチマーク・価格・提供時期は未公表。同時にAWSとの提携も拡大し、GPT-6 CyberがDaybreakプログラム経由でBedrockに登場。OpenAIは重要インフラ向けに最大2500万ドルのAWSクレジットを用意し、1組織あたり最大5万ドル、2027年3月31日まで有効。",
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+      "source": "Cyber Security News",
+      "category": "ラボ"
+    },
+    {
+      "title": "黄仁勲氏、非公開証言で一転：NVIDIA製チップの一部が中国に流れたと認める",
+      "summary": "米議員2人によると、黄仁勲氏は12月1日の11時間に及ぶ非公開聴取で、NVIDIA製チップの一部が中国に転用されたことを認めた。これは「転用する恐れのある顧客に規制対象チップを売っていない」とする準備済み証言と矛盾する。ルビオ国務長官は、NVIDIAが転用調査への全面的な協力を約束したと述べ、黄仁勲氏は12月3日に上院銀行委員会の公開公聴会に出席する予定。",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "source": "CNBC",
+      "category": "ラボ"
+    },
+    {
+      "title": "Apple、OpenAI訴訟の営業秘密を481件に拡大「氷山の一角」",
+      "summary": "Appleは11月30日、サンノゼの連邦裁判所に修正訴状を提出し、OpenAIが盗んだと主張する営業秘密を8月の104件から少なくとも481件に増やし、「氷山の一角」とした。焦点はOpenAIのハードウェア責任者で元Apple副社長のタン・イー氏で、Appleは同氏が2024年の退職前に移行アシスタントで業務用MacBookを丸ごと複製し、数万件の機密ファイルと業務メール全体を移し、OpenAI社内のプレゼンで使用したと主張する。陪審裁判は2027年7月19日に予定されている。",
+      "url": "https://www.straitstimes.com/world/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+      "source": "The Straits Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、2027年に検索を個人AIエージェント化と報道：メール送信や買い物、電話も代行",
+      "summary": "Business InsiderがGoogleの内部戦略文書を引用して報じたところによると、検索責任者リズ・リード氏が共有した2027年以降の計画では、検索は答えを返すだけでなくユーザーの代わりに行動する――助言、計画立案、メール送信、買い物、店舗への電話などを行い、DiscoverもAIでコンテンツを提案する。Googleはコメントを拒否し、計画は未確認。実現には検索、Gemini、Chrome、Android、Workspaceなどの連携が必要になる。",
+      "url": "https://pulse.adyog.com/briefs/google-reportedly-plans-to-turn-search-into-a-personal-ai-ag",
+      "source": "Business Insider",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropicの研究：Claudeのコードレビュー、21件の過去の論理バグのうち11件をヒントなしで再発見、ファジングはゼロ",
+      "summary": "Anthropicは研究を発表し、Claudeを標準的なエージェント型コードレビューで動かすと、21件の過去のオープンソースの論理バグのうち11件をヒントなしで再発見できた一方、LLM支援のファジングや記号実行は同じ条件で1件も見つけられなかった。研究ではCaliptra、macOS、eBPF、Rustコンパイラの未知の欠陥も発見され、修正済みのmacOS権限昇格脆弱性CVE-2026-43783も含まれる。防御側への助言は、専用ツールへの投資より先にシンプルなエージェント型レビューを導入すること。",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "DeepSeek、Ascend向け推論コードDeepInferをオープンソース化：V4.1 Flashの実運用数値も公開",
+      "summary": "DeepSeekは12月1日夜、華為（ファーウェイ）のAscendプラットフォーム向けの本番級推論コードDeepInferをオープンソース化したと発表し、Ascend 950DT上でのDeepSeek V4.1 Flashの実運用データも公開した。重負荷の推論シナリオで初回トークン遅延の中央値（P50）は277ミリ秒、単一ストリーム出力は毎秒138トークン。国産計算スタックの推論能力を示す新たな公開検証となった。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexm2616172.shtml",
+      "source": "DeepSeek",
+      "category": "開発者"
+    }
+  ]
+}

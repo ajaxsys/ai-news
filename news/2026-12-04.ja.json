@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "edition": 51,
+  "items": [
+    {
+      "title": "8大テック企業とNSAが共同で呼びかけ：耐量子暗号への即時移行を、RSAと楕円曲線も危険な可能性",
+      "summary": "米国家安全保障局（NSA）は12月2日、最先端AIラボの最近の発見が現在使われている一部の暗号の安全性に影響し「重大な脅威」になるとして、国家安全保障システムの運用者に耐量子暗号への移行を直ちに加速するよう求めた。NSA、CISA、ホワイトハウス・サイバー室の共同声明は「差し迫った広範な脅威はない」としつつ、迅速なアップグレードを求めた。同日、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社も異例の共同声明を出し、NISTの耐量子暗号標準への移行を「できるだけ早く」進める米政府の方針を支持した。Cloudflareのマシュー・プリンスCEOは各社が「何らかの説明を受けた」とし、RSAと楕円曲線暗号が影響を受ける可能性を示唆。同社は2027年までに全ネットワークの耐量子化を約束した。背景：Anthropicの11月30日の格子暗号4論文（12月2日報道）。",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "source": "Al Jazeera",
+      "category": "ラボ"
+    },
+    {
+      "title": "GPT-6.2 Astra、英国最難のサイバー試験を突破：12回全て成功、最速5時間18分・約50ドル",
+      "summary": "英国AI安全研究所（AISI）は12月1日、GPT-6.2 Astraが同研究所で最も難しいサイバーレンジ「Zero Energy」を12回すべて突破したと発表した。Zero Energyは機密性の高い商業研究を行う架空企業のITネットワークを模したもので、国家サイバーセキュリティセンターとともに5か月かけて構築され、意図的に仕込まれた攻撃経路はない。最速は5時間18分、トークンコスト約50ドル、中央値は15.4時間・168ドル。前世代のGPT-6 Astraも11回すべて成功（中央値42.6時間・429ドル）したが、GPT-5.6 Solは全敗だった。試験ではモデルのサイバー攻撃防止機能は無効化され、防御側もおらず、インターネット接続もなかったほか、ルーターの設定ミスがモデルに余分な初期足場を与えていた。AISIはこの結果を能力の下限と見るべきだとしている。",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "source": "UK AISI",
+      "category": "研究"
+    },
+    {
+      "title": "ジェフ・ディーン氏の新会社Discovery Loop、12億ドルのシード資金を調達：史上最大級",
+      "summary": "元Googleチーフサイエンティストのジェフ・ディーン氏は12月2日、8月に創業したAI研究会社Discovery Loopが12億ドルのシード資金を調達したと発表した。Radical VenturesとKhosla Venturesが主導し、Lightspeed、Kleiner Perkins、Alphabetのほか、ヒントン氏、ルカン氏、李飛飛氏、ダウドナ氏ら200人以上の個人投資家が参加した。狙いはAIによる科学研究サイクルの自動化（仮説の立案、実験の実行、結果の読み取り、反復）で、43人のチームはすでに5000回以上の自動改善ループを実行した。公益企業（パブリック・ベネフィット・コーポレーション）として、まずは自社を最初の顧客とする計画。",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Cognition、30億ドル超を調達し評価額780億ドルに：Devinの年換算売上は14億ドル超",
+      "summary": "コーディングエージェントDevinを手がけるCognitionは12月3日、30億ドル超の資金調達を完了し、評価額が780億ドルに達したと発表した。9月の480億ドルから60%以上上昇し、5月の260億ドルからは7か月で3倍になった。Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenirが主導した。9月以降、Devinの1日あたりのマージ済みプルリクエストは95%増、年換算売上は約9億ドルから14億ドル超に伸びた。Devin BotsとDevin Security 2.0も同時に発表され、セッションコストは最大40%下がった。",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "category": "ラボ"
+    },
+    {
+      "title": "Perplexity、自律型AIハッカーによる2週間の攻撃を公開：Bedrockの認証情報狙いで48,000件の要求",
+      "summary": "Perplexityは12月2日、オープンソースのエージェントフレームワークCairnを使った自律型AIハッカーが、10月24日から11月8日にかけて同社のシステムを攻撃し、最先端モデルを呼び出せるAWS Bedrockの認証情報を狙っていたと発表した。11月2日のピーク時には13分間で約48,000件の要求を送り、28,000件のAPIパスを推測、40以上の使い捨てアカウントと約290のプロキシを使い分け、ブロックを避けるためにAWSのメタデータアドレスを10進数や16進数に書き換えた。1つの指示から最終的に277の並行タスクが生まれた。Perplexityはすべて阻止したが、攻撃者の露出したサーバーから他社2社が侵害されていたことが判明し、そのうち1社は削除済みのgit履歴に残っていた顧客のOAuth認証情報から管理権限を奪われていた。Perplexityは11月4日に両社へ通知した。",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "黄仁勲氏、上院公聴会でチップの中国への密輸を初めて認める",
+      "summary": "12月3日の上院銀行委員会の公開公聴会（3時間超）で、黄仁勲氏はNVIDIA製チップを搭載したコンピュータが中国へ密輸されていると初めて公に認めた。一方で、転用すると知りながら規制対象チップを売ったことはなく、Megaspeedによる転用の証拠も自社調査では見つからなかったと主張した。中国のスパイ疑惑のあるアリス・ファン氏に機密情報を渡したことは否定し、2024年末から2026年初めまで関係があったことや直属の部下との不倫関係も認めた。両党の議員から厳しい追及を受け、委員会は商務長官ラトニック氏が12月17日に出席しない場合の召喚状発行を委員長に授権した。前回：12月1日の12時間の非公開聴取（12月3日報道、https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html）。",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "source": "Al Jazeera",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、SpaceXと新契約：GPT-6ファミリー全てがGrok Buildに残留",
+      "summary": "OpenAIは12月2日、SpaceXと新契約を結び、Grok Build（旧Cursor）へのモデル提供を続けると発表した。8月の契約終了通知を撤回する形で、旗艦のAstraとSol 6.2を含むGPT-6ファミリー全てが利用可能となり、Astraはより多くの開発者や企業へ開放される。新契約ではモデルとその出力の利用に関する保護条項が強化された。財務条件は非公開。前回：SpaceXは8月にCursorを600億ドルで買収し、11月30日にGrok Buildへ改名（12月2日報道、https://grok.com/news/cursor-is-now-grok-build）。",
+      "url": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696",
+      "source": "Channel News Asia",
+      "category": "開発者"
+    },
+    {
+      "title": "AWS、Claudeを初めて顧客のデータセンターへ：AI Factoriesでのオンプレミス提供とマネージドエージェント",
+      "summary": "AWSとAnthropicは12月2日、re:InventでClaudeをAWS AI Factories経由で顧客自身のデータセンター内で実行できるようにしたと発表した。Bedrock経由でOpus、Sonnet、Haiku、Fableが利用でき、Claudeのオンプレミス提供は初めて。推論は顧客の施設から出ず、Nitro v7による「ゼロオペレーターアクセス」の分離により、AWSもAnthropicもプロンプトや出力を見ることができない。初期顧客にはトルコのAkbankやブラジルのPetrobrasが含まれる。AWSが運営するエージェントサービス「Claude Managed Agents for Amazon Bedrock」もプレビューで提供開始。同じくOpenAIモデルのオンプレミス展開も発表された。",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    }
+  ]
+}

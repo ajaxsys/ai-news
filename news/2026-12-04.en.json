@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "edition": 51,
+  "items": [
+    {
+      "title": "Eight tech giants join the NSA in urging an immediate switch to post-quantum encryption; RSA and elliptic curves may already be at risk",
+      "summary": "The US National Security Agency said on December 2 that recent discoveries by frontier AI labs affect the security of some cryptography in use today and pose a \"significant threat,\" urging operators of national security systems to immediately accelerate the move to post-quantum cryptography. A joint statement by the NSA, CISA and the White House cyber office said there is no \"immediate and widespread threat\" but called for faster upgrades. The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a rare joint statement backing US guidance to adopt NIST post-quantum standards \"as soon as possible.\" Cloudflare CEO Matthew Prince said the companies had \"been briefed on something\" and hinted RSA and elliptic-curve cryptography could be affected; Cloudflare pledged a fully post-quantum network by 2027. Context: Anthropic's four lattice-cryptography papers of November 30, covered December 2.",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "source": "Al Jazeera",
+      "category": "Labs"
+    },
+    {
+      "title": "GPT-6.2 Astra cracks the UK's hardest cyber test: 12 of 12 runs, fastest in 5 hours 18 minutes for about $50",
+      "summary": "The UK AI Security Institute said on December 1 that GPT-6.2 Astra solved Zero Energy, its hardest cyber range — a simulated IT network of a fictional company doing sensitive commercial research, built over five months with the National Cyber Security Centre and with no planted attack path — in all 12 runs. The fastest took 5 hours 18 minutes at about $50 in token costs; the median was 15.4 hours and $168. The previous GPT-6 Astra also cleared it 11 of 11 times (median 42.6 hours, $429), while GPT-5.6 Sol failed every attempt. The tests ran with the models' cyber safeguards disabled, no defenders, no internet access, and a router misconfiguration that gave the models extra initial access; AISI says the results should be read as a floor, not a ceiling, for the model's capability.",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "source": "UK AISI",
+      "category": "Research"
+    },
+    {
+      "title": "Jeff Dean's Discovery Loop closes a $1.2B seed round, one of the largest ever",
+      "summary": "Former Google chief scientist Jeff Dean announced on December 2 that Discovery Loop, the AI research company he founded in August, has closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, with Lightspeed, Kleiner Perkins, Alphabet and more than 200 individual investors — including Geoffrey Hinton, Yann LeCun, Fei-Fei Li and Jennifer Doudna — taking part. The company aims to automate the scientific research loop with AI (propose a hypothesis, run the experiment, read the result, iterate); its 43-person team has already run more than 5,000 automated improvement loops. Structured as a public benefit corporation, it plans to be its own first customer.",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Cognition raises over $3B at a $78B valuation as Devin's revenue run-rate tops $1.4B",
+      "summary": "Cognition, maker of the coding agent Devin, said on December 3 it has raised more than $3 billion at a $78 billion valuation — up over 60% from $48 billion in September and triple the $26 billion of May, all within seven months. The round was led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Since September, Devin's daily merged pull requests are up 95% and its revenue run-rate has grown from nearly $900 million to over $1.4 billion; the company also launched Devin Bots and Devin Security 2.0, cutting session costs by up to 40%.",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "category": "Labs"
+    },
+    {
+      "title": "Perplexity discloses a two-week autonomous AI hacking campaign: 48,000 requests hunting Bedrock credentials",
+      "summary": "Perplexity said on December 2 that an autonomous AI hacker built on the open-source agent framework Cairn spent October 24 to November 8 probing its systems for AWS Bedrock credentials that could invoke frontier models — peaking on November 2 with roughly 48,000 requests in 13 minutes across 28,000 guessed API routes, using 40-plus disposable accounts and about 290 proxies, and rewriting the AWS metadata address in decimal and hex to dodge blocks. A single prompt eventually spawned 277 parallel tasks. Perplexity blocked everything, but an exposed attacker server showed two other companies were breached — one via a live customer OAuth credential left in deleted git history — and Perplexity notified both on November 4.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Huang tells the Senate chips are being smuggled into China, in first public testimony",
+      "summary": "In more than three hours of public testimony before the Senate Banking Committee on December 3, Jensen Huang said for the first time in public that he believes computers containing Nvidia chips are being smuggled into China — while insisting Nvidia never sold restricted chips to customers it believed would divert them and that its investigation found no evidence Megaspeed diverted chips. He denied giving sensitive information to Alice Huang, the alleged Chinese spy, and acknowledged relationships with her from late 2024 to early 2026 and with a direct report. Senators from both parties grilled him harshly, and the committee authorized its chair to subpoena Commerce Secretary Howard Lutnick if he does not appear on December 17. Context: the 12-hour closed-door House interview on December 1 (covered December 3, https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html).",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "source": "Al Jazeera",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI strikes a new deal with SpaceX: the full GPT-6 family stays in Grok Build",
+      "summary": "OpenAI said on December 2 it has reached a new agreement with SpaceX to keep supplying its models to Grok Build (formerly Cursor), reversing its August termination notice. The full GPT-6 family — including flagship Astra and Sol 6.2 — stays available, and Astra access will expand to more developers and businesses. The new contract adds stricter protections on how the models and their outputs may be used; financial terms were not disclosed. Context: SpaceX acquired Cursor for $60 billion in August and renamed it Grok Build on November 30 (covered December 2, https://grok.com/news/cursor-is-now-grok-build).",
+      "url": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696",
+      "source": "Channel News Asia",
+      "category": "Developers"
+    },
+    {
+      "title": "AWS brings Claude on-premises for the first time via AI Factories, plus managed agents in preview",
+      "summary": "AWS and Anthropic announced at re:Invent on December 2 that Claude can now run inside customers' own data centers through AWS AI Factories, delivered via Bedrock — the first time Claude has been available on-premises. Opus, Sonnet, Haiku and Fable are available, inference never leaves the customer's facility, and Nitro v7 hardware isolation gives \"Zero Operator Access,\" so neither AWS nor Anthropic can see prompts or outputs. Early customers include Turkey's Akbank and Brazil's Petrobras. Claude Managed Agents for Amazon Bedrock, an AWS-operated agent service, launched in preview; AWS also announced on-premises deployment for OpenAI models.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    }
+  ]
+}

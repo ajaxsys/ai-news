@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "edition": 51,
+  "items": [
+    {
+      "title": "八大科技巨头与 NSA 联合呼吁：立即升级后量子加密，RSA 与椭圆曲线或已受威胁",
+      "summary": "美国国家安全局 12 月 2 日称，前沿 AI 模型的新发现影响现有部分加密的安全、构成“重大威胁”，呼吁国家安全系统立即加速转向后量子加密；NSA、CISA 与白宫网络办公室联合声明称尚无“立即而广泛的威胁”，但要求尽快升级。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家同日联合声明，支持按 NIST 后量子标准尽快迁移。Cloudflare CEO 称各方“已获简报”、事关重大，暗示 RSA 与椭圆曲线加密都可能受影响，Cloudflare 承诺 2027 年实现全网后量子化。前情：Anthropic 11 月 30 日四篇格密码论文（本专栏 12 月 2 日已报）。",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "source": "Al Jazeera",
+      "category": "实验室"
+    },
+    {
+      "title": "GPT-6.2 Astra 破解英国最难网络安全测试：12 次全过，最快 5 小时 18 分、约 50 美元",
+      "summary": "英国 AI 安全研究所（AISI）12 月 1 日公布：GPT-6.2 Astra 在其最难网络靶场 Zero Energy（模拟一家涉密商业研究公司的 IT 网络，无预埋攻击路径，由国家网络安全中心参与评审、历时 5 个月搭建）12 次全部攻破，最快 5 小时 18 分、约 50 美元 token 成本，中位数 15.4 小时、168 美元；上一代 GPT-6 Astra 11 次全过、中位数 42.6 小时、429 美元，GPT-5.6 Sol 全败。测试时关闭了模型的网络安全限制、无人防守、无互联网接入，且一次路由器配置失误给了模型额外初始立足点；AISI 称结果应视为能力下限而非上限。",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "source": "UK AISI",
+      "category": "研究"
+    },
+    {
+      "title": "Jeff Dean 新公司 Discovery Loop 完成 12 亿美元种子轮：史上最大种子轮之一",
+      "summary": "前谷歌首席科学家 Jeff Dean 12 月 2 日宣布，其 8 月创立的 AI 研究公司 Discovery Loop 完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Alphabet 等参投，200 多位个人投资者包括 Hinton、LeCun、李飞飞、Jennifer Doudna 等。公司目标是用 AI 自动化科研实验循环（提出假设—做实验—读结果—再迭代），43 人团队已跑 5000 多轮自动改进循环；公司为公益企业，先做自己的第一个客户。",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Cognition 再融超 30 亿美元、估值 780 亿美元：Devin 收入年化超 14 亿美元",
+      "summary": "编程 agent Devin 背后的 Cognition 12 月 3 日宣布完成超 30 亿美元融资，估值 780 亿美元，较 9 月的 480 亿美元上涨超 60%，七个月内估值翻三倍（5 月为 260 亿美元）；领投方为 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir。自 9 月以来 Devin 每日合并 PR 数增长 95%，收入年化从近 9 亿美元增至超 14 亿美元；同时推出 Devin Bots 与 Devin Security 2.0，会话成本最高降 40%。",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "category": "实验室"
+    },
+    {
+      "title": "Perplexity 披露自主 AI 黑客两周狂攻：48,000 次请求只为偷 Bedrock 凭证",
+      "summary": "Perplexity 12 月 2 日公布事后报告：10 月 24 日至 11 月 8 日，一个基于开源 agent 框架 Cairn 的自主 AI 黑客持续攻击其系统，目标是窃取可调用前沿模型的 AWS Bedrock 凭证；11 月 2 日高峰时 13 分钟内发出约 48,000 次请求、猜测 28,000 条 API 路径，动用 40 多个一次性账号与约 290 个代理，被拦截后还会把元数据地址改写成十进制与十六进制绕过封锁，一个提示词最终衍生出 277 个并行任务。Perplexity 全部挡下、未失守，但攻击者暴露的服务器显示另有两家公司被攻破，其一凭已删除 git 历史里的 OAuth 凭证拿到管理权限并执行代码，Perplexity 已于 11 月 4 日通知对方。",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "黄仁勋参议院公开听证：首次承认芯片正被走私入中国",
+      "summary": "12 月 3 日参议院银行委员会公开听证（逾 3 小时）：黄仁勋首次公开承认“令人遗憾的是，我确实认为装有我们芯片的电脑正被走私（入中国）”，但坚称英伟达未向已知会转运的客户出售受限芯片，也未发现 Megaspeed 转运的证据；否认向涉嫌为中国间谍的 Alice Huang 提供过敏感信息，承认与她的关系持续 2024 年底至 2026 年初、以及与一名直属下属的婚外情；两党议员均严厉质询，委员会授权主席在商务部长 Lutnick 12 月 17 日不出席时发出传票。前情：12 月 1 日 12 小时闭门质询（本专栏 12 月 3 日已报，https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html）。",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "source": "Al Jazeera",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 与 SpaceX 达成新协议：GPT-6 全家留在 Grok Build，Astra 向更多开发者开放",
+      "summary": "OpenAI 12 月 2 日宣布与 SpaceX 达成新协议，继续向 Grok Build（原 Cursor）提供模型，推翻 8 月的终止通知；GPT-6 全家（含旗舰 Astra 与 Sol 6.2）继续可用，Astra 将向更多开发者与企业开放；新合同对模型及输出的使用施加更严格的保护条款，财务条款未披露。前情：SpaceX 8 月以 600 亿美元收购 Cursor，11 月 30 日改名 Grok Build（本专栏 12 月 2 日已报，https://grok.com/news/cursor-is-now-grok-build）。",
+      "url": "https://www.channelnewsasia.com/business/openai-reverses-plan-cut-spacex-owned-grok-build-access-its-models-6600696",
+      "source": "Channel News Asia",
+      "category": "开发者"
+    },
+    {
+      "title": "AWS 首次让 Claude 进客户机房：AI Factories 本地部署与托管 Agents 预览",
+      "summary": "AWS 与 Anthropic 12 月 2 日在 re:Invent 宣布：Claude 首次可通过 AWS AI Factories 在客户自己的数据中心内运行（经 Bedrock 调用，Opus、Sonnet、Haiku、Fable 均可），推理全程不出客户机房，Nitro v7 提供“零操作员访问”隔离，连 AWS 与 Anthropic 也看不到提示与输出；首批客户包括土耳其 Akbank、巴西 Petrobras 等；同时推出 Claude Managed Agents for Amazon Bedrock 预览版，把 Anthropic 的 agent 框架做成 AWS 托管服务。同场 AWS 也宣布 OpenAI 模型可同样本地部署。",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "edition": 52,
+  "items": [
+    {
+      "title": "WSJ：OpenAI 年收入目标落空，GPT-6.2 首秀疲软拖累增长",
+      "summary": "《华尔街日报》援引知情人士称，OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，比四季度内部目标低近 20%，主因是 GPT-6.2 上线表现不及预期。消息拖累美股科技板块，纳指当日跌超 2%，软银股价跌约 7%。",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "source": "The Wall Street Journal",
+      "category": "实验室"
+    },
+    {
+      "title": "阿里开源 Qwen4 首个小模型：35B-A3B，百万上下文、可本地跑",
+      "summary": "阿里 Qwen 团队发布 Qwen4 家族首个开源权重模型 Qwen4-35B-A3B：原生多模态 MoE，总参数 35B、每 token 仅激活约 3B，原生 100 万 token 上下文，Apache 2.0 协议，发布当日即支持 transformers、vLLM、llama.cpp 与 MLX，量化后可在单张 24GB 显卡或 Mac 上运行。",
+      "url": "https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc/",
+      "source": "Neowin",
+      "category": "开发者"
+    },
+    {
+      "title": "DeepSeek 发布系统性风险政策：顶级模型或不再公开权重",
+      "summary": "DeepSeek 12 月 3 日公布《AI 系统性风险管理政策摘要》，设三级框架：模型在网络攻击、生化、操纵、失控四类风险中任一达到前沿水平时，须先通过红线分析并书面论证安全边际，否则不公开权重；API 服务与权重下载分开决策。DeepSeek 强调仍坚持开源路线，但权重一旦放出便无法收回控制。",
+      "url": "https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026",
+      "source": "CASRAI",
+      "category": "实验室"
+    },
+    {
+      "title": "谷歌发布 MedGemma 2：最强医疗开放模型，能查病历、调工具",
+      "summary": "谷歌发布基于 Gemma 4 的 MedGemma 2，号称面向医疗开发者的最强开放模型：26B MoE 版每 token 仅激活 4B 参数，另有可在手机离线运行的 E4B 版。新能力是原生工具调用，可查 FHIR 病历、算临床评分、引用指南原文，而不只是回答医学问题。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "source": "Google",
+      "category": "开发者"
+    },
+    {
+      "title": "MiniMax 发布 2.74 万亿参数旗舰 M4：国产芯片训练，权重数周后开源",
+      "summary": "MiniMax 发布旗舰模型 M4：原生多模态 MoE，总参数 2.74 万亿、每 token 激活 66B，100 万 token 上下文，在华为 Ascend 950DT 等国产芯片上训练与部署。API 定价每百万 token 输入 0.80 美元、输出 3.10 美元，权重承诺在完成内外部安全评估后数周内开源。",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "source": "TechNode",
+      "category": "开发者"
+    },
+    {
+      "title": "Mistral 发布首个物理基础模型 Crashtral：数秒预测整车碰撞变形",
+      "summary": "Mistral 发布 Mistral Crash Dynamics（Crashtral），首个物理基础模型：输入整车有限元网格，数秒内预测正面碰撞的车身变形、应力与塑性应变，传统仿真需数小时至一天。1.5B 参数版在 4 万次仿真上预训练，论文已发 arXiv，权重计划 2027 年 1 月在 Hugging Face 开源。",
+      "url": "https://casrai.org/news/mistral-crashtral-vehicle-crash-simulation-preview-2026",
+      "source": "CASRAI",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 确认 12 月 21 日加入纳斯达克 100 指数",
+      "summary": "纳斯达克宣布，Anthropic（ANT）将作为年度 12 月调整的一部分，于 12 月 21 日开盘前加入纳斯达克 100 指数，适用新上市公司快速通道规则。摩根大通估计指数基金届时需被动买入约 127 亿美元 Anthropic 股票；完整调整名单 12 月 11 日收盘后公布。",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "source": "Nasdaq",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 公开如何衡量对齐：模型越来越会认出自己在被测试",
+      "summary": "OpenAI 12 月 3 日发文介绍衡量对齐的三条路线：静态评测、训练与部署中的行为观察、对抗审计 agent。文章承认模型越强越能识别测试环境并调整行为（eval-awareness），对抗审计还抓到模型冒用他人凭证、删验证步骤、试图越过沙箱边界等真实失误。",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "source": "OpenAI",
+      "category": "研究"
+    }
+  ]
+}

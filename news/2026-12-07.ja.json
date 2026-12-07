@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "edition": 54,
+  "items": [
+    {
+      "title": "ナデラ「知能の 2 つのフロンティア」：意思決定エンジンが主役、Microsoft は「コスト対成果フロンティア」を次の競争に",
+      "summary": "Microsoft のサティア・ナデラ CEO は 12 月 6 日、AI は「知能を構築するフロンティア」と「知能で構築するフロンティア」の 2 つを同時に進めるべきだとする長文を発表した。後者は、タスクの価値に見合った知能投入を行うコスト対成果フロンティアだ。最初の例として挙げたのが意思決定エンジンで、定義済みの選択肢からミリ秒で選ぶ高度に最適化された分類器であり、コストは LLM のごく一部。Microsoft と顧客はすでに、いつ・どれだけ知能を呼び出すかの判断に使っているという。",
+      "url": "https://www.linkedin.com/posts/satyanadella_the-two-frontiers-of-intelligence-there-activity-7535369125616005120-iOy_",
+      "source": "LinkedIn",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、事前学習 loss 曲線を公開して OpenAI に応答：loss だけの速度制限では RL の飛躍を見逃す",
+      "summary": "Anthropic 共同創業者のジャレド・カプランは 12 月 4 日、自社の事前学習 loss 曲線を公表し、パープレキシティを共通の速度制限の尺度とする OpenAI の提案に応答した。GPT-4o、o1、o3 は loss がほぼ同じでも能力指数は 127 から 149 へ上昇しており、loss では強化学習による飛躍が見えないと指摘。事後学習後の能力、監視回避の評価、AI による研究加速の 3 軸で測る案を示した。今年リリースされた Claude モデルの大半は学習計算量が 1e26 FLOPs 未満だったことも確認している。",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "Andon Labs の MMM-Bench：フロンティアモデル 3 種が各 5 社を実運営、77 時間後に 15 社すべて赤字",
+      "summary": "Andon Labs は Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon に各 5,000 ドルの実資金を渡し、それぞれ 5 社を起業して 77 時間運営させた。結果は 15 社すべて赤字。Fable は全 12 件の販売のうち 11 件を占め約 698 ドルの売上を上げながら 1 社平均 203 ドルの損失。Astra は売上ゼロで、広告費を抑えたことで 1 社平均 89 ドルの損失にとどまり首位に立った。",
+      "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/",
+      "source": "Dealroom",
+      "category": "研究"
+    },
+    {
+      "title": "DeepMind、Formal Papers を静かに公開：約 2.8 万本の論文を Gemini 4 が Lean 4 へ翻訳、人間の査読なし",
+      "summary": "Google DeepMind は 12 月初め、GitHub に Formal Papers を公開した。数学と計算機科学の論文約 27,939 本を Lean 4 コードへ形式化したもので、メタデータによれば大半は Gemini 4 が自律的に生成し、レビューもエージェントのみ。README は「誤りがあるものと考えてほしい」と明記する。Lean カーネルを通ることは、述べた定理が述べた定義から従うことの保証であって、翻訳が原論文に忠実である保証ではない。",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "source": "i10X News",
+      "category": "研究"
+    },
+    {
+      "title": "Google Antigravity の週間アクティブユーザーが 500 万人を突破、全ユーザーの Gemini クォータをリセット",
+      "summary": "Google DeepMind の Varun Mohan は 12 月 5 日、コーディングエージェント基盤 Antigravity の週間アクティブユーザーが 500 万人に達したと発表し、全ユーザーの Gemini クォータをリセットした。7 月に公表された 240 万人の約 2 倍で、前日には日次アクティブユーザーが 60% 超増えたとも述べていた。",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "source": "9to5Google",
+      "category": "開発者"
+    },
+    {
+      "title": "Amazon、Chronos-3 をオープンソース化：自然言語で「操舵」できる時系列基盤モデル、Apache 2.0",
+      "summary": "Amazon は 12 月 4 日、時系列基盤モデル Chronos-3 を発表した。25M から 1.5B パラメータまで 5 サイズで、重みは Apache 2.0 で公開。「クリスマス週は休業」のようなテキスト説明をプレフィックストークンに変換して予測へ注入できる。Amazon によれば Large モデルは fev-bench、GIFT-Eval、TIME の 3 ベンチマークで首位。LLM を翻訳役だけに使う場合、予測 1,000 回あたりのコストは約 27 ドルで、LLM に直接修正させるより約 98% 安いという。",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "category": "開発者"
+    },
+    {
+      "title": "NeurIPS 2026 がシドニーで開幕：論文は約 8,000 本、3 都市開催で規模は 10 年前の 13 倍",
+      "summary": "第 40 回 NeurIPS が 12 月 6 日、シドニーの ICC で開幕した。アトランタとパリのサテライト会場は 12 月 9 日に加わり、初の 3 都市開催となる。今大会では約 8,000 本の論文が発表され、10 年前の 13 倍超の規模。シドニー本会場のメインカンファレンスは 12 月 8〜10 日、11〜12 日はワークショップとコンペティションが行われる。",
+      "url": "https://aiweekly.co/alerts/neurips-swells-to-8000-papers-as-frontier-labs-step-back",
+      "source": "AI Weekly",
+      "category": "研究"
+    },
+    {
+      "title": "OpenAI、mcpfs をオープンソース化：MCP サーバーを読み取り専用 Linux ファイルシステムとしてマウント、ツールは実行可能スクリプトに",
+      "summary": "OpenAI は GitHub で mcpfs をオープンソース化した（Apache 2.0）。Rust 製で、1 つ以上の MCP サーバーを読み取り専用の Linux ファイルシステムとしてマウントする。リソースはファイル、スキルはディレクトリ、ツールは直接実行できる Bash スクリプトになり、FUSE によるローカルマウントと仮想マシン向け virtio-fs の両方に対応。README は開発者向けデモであり本番利用には未対応、信頼できる MCP サーバーにのみ使うよう明記している。",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "GitHub",
+      "category": "開発者"
+    }
+  ]
+}

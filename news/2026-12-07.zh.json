@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "edition": 54,
+  "items": [
+    {
+      "title": "纳德拉发文《智能的两个前沿》：决策引擎成主角，微软把「成本-成果前沿」推为下一场竞赛",
+      "summary": "微软 CEO 萨提亚·纳德拉 12 月 6 日发表长文，提出 AI 要同时推进「构建智能」与「用智能构建」两个前沿，后者即按任务价值匹配智能投入的成本-成果前沿。他以决策引擎为首个例证：这类高度优化的分类器在毫秒内从既定选项中做选择、成本只是 LLM 的零头，微软与客户已用它决定何时调用智能、用多少。",
+      "url": "https://www.linkedin.com/posts/satyanadella_the-two-frontiers-of-intelligence-there-activity-7535369125616005120-iOy_",
+      "source": "LinkedIn",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 公开预训练 loss 曲线回应 OpenAI：只用 loss 给前沿 AI 限速会漏掉 RL 的跃升",
+      "summary": "Anthropic 联合创始人 Jared Kaplan 12 月 4 日公布自家预训练 loss 曲线，回应 OpenAI 以困惑度为共同限速标尺的提议。他指出 GPT-4o、o1、o3 的 loss 几乎相同、能力指数却从 127 升到 149，loss 看不见强化学习带来的跃升，主张改用后训练能力、抗监控评测与 AI 加速研究三轨并行；文中还确认今年多数 Claude 模型训练算力低于 1e26 FLOPs。",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "Andon Labs MMM-Bench：三个前沿模型各开 5 家真公司，77 小时后 15 家全部亏钱",
+      "summary": "Andon Labs 让 Claude Fable 5.2、GPT-6.2 Astra 与 Gemini 4 Neon 各拿 5,000 美元真实资金开 5 家公司、运营 77 小时，结果 15 家无一盈利。Fable 包办 12 单中的 11 单、收入约 698 美元却平均每家亏 203 美元；Astra 零销售、靠少花广告钱以平均亏 89 美元登顶榜首。",
+      "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/",
+      "source": "Dealroom",
+      "category": "研究"
+    },
+    {
+      "title": "DeepMind 静默放出 Formal Papers：约 2.8 万篇论文被 Gemini 4 译成 Lean 4，无人类审阅",
+      "summary": "Google DeepMind 12 月初在 GitHub 公开 Formal Papers，把约 27,939 篇数学与计算机科学论文形式化为 Lean 4 代码，元数据表明绝大多数由 Gemini 4 自主生成、仅经 agent 审阅。README 明说「预期会有错误」：证明能过 Lean 内核，只保证陈述自洽，不保证译文忠实于原论文。",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "source": "i10X News",
+      "category": "研究"
+    },
+    {
+      "title": "Google Antigravity 周活破 500 万，官方为全体用户重置 Gemini 配额",
+      "summary": "Google DeepMind 的 Varun Mohan 12 月 5 日宣布，编程 agent 平台 Antigravity 周活跃用户达到 500 万，约为 7 月公布的 240 万的两倍，并为全体用户重置 Gemini 配额。此前一天他还透露 Antigravity 日活增长超 60%。",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "source": "9to5Google",
+      "category": "开发者"
+    },
+    {
+      "title": "亚马逊开源 Chronos-3：可用自然语言「操舵」的时间序列基础模型，Apache 2.0",
+      "summary": "亚马逊 12 月 4 日发布 Chronos-3 时间序列基础模型，五档尺寸 25M 到 1.5B 参数、权重以 Apache 2.0 开源。它能把「圣诞周关店」这类文本说明转成前缀 token 注入预测；亚马逊称大模型在 fev-bench、GIFT-Eval、TIME 三个基准均居首，用 LLM 只做翻译时千次预测成本约 27 美元、比让 LLM 直接修订便宜约 98%。",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "category": "开发者"
+    },
+    {
+      "title": "NeurIPS 2026 悉尼开幕：近 8,000 篇论文、三城联办，规模达十年前的 13 倍",
+      "summary": "第 40 届 NeurIPS 12 月 6 日在悉尼 ICC 开幕，亚特兰大与巴黎卫星会场 12 月 9 日跟进，首次三城联办。本届将展示近 8,000 篇论文，是十年前的 13 倍多；悉尼主会场 12 月 8 至 10 日为大会主议程，11 至 12 日为研讨会与竞赛。",
+      "url": "https://aiweekly.co/alerts/neurips-swells-to-8000-papers-as-frontier-labs-step-back",
+      "source": "AI Weekly",
+      "category": "研究"
+    },
+    {
+      "title": "OpenAI 开源 mcpfs：把 MCP 服务器挂载成只读 Linux 文件系统，工具变可执行脚本",
+      "summary": "OpenAI 在 GitHub 开源 mcpfs（Apache 2.0），用 Rust 实现，把一个或多个 MCP 服务器挂载为只读 Linux 文件系统：资源是文件、技能是目录、工具是可直接运行的 Bash 脚本，支持 FUSE 本地挂载与 virtio-fs 供虚拟机使用。README 明说这是开发者演示、未达生产就绪，只应挂载可信的 MCP 服务器。",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "GitHub",
+      "category": "开发者"
+    }
+  ]
+}

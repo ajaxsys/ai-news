@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "用自己的订阅运行一支机器人舰队：支持 Claude Code、Grok、Agy、Codex 等，可在桌面、移动端与远程运行时使用。",
+   "stars_week": 15240,
+   "stars_total": 160401,
+   "category": "多 Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Claude-BugHunter",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "summary": "给 Claude Code 的漏洞挖掘技能包：85 个技能与 16 条命令，覆盖 24 类核心漏洞与 681 个公开披露报告模式，并附企业身份与基础设施攻击矩阵。",
+   "stars_week": 7983,
+   "stars_total": 35926,
+   "category": "安全审计",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "awesome-design-md",
+   "repo": "VoltAgent/awesome-design-md",
+   "summary": "知名品牌设计系统的 DESIGN.md 文件集：把一份放进项目，就能让编程 Agent 生成风格匹配的界面。",
+   "stars_week": 5939,
+   "stars_total": 135847,
+   "category": "Agent 工具",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "Superpowers",
+   "repo": "obra/superpowers",
+   "summary": "一套真正能落地的 Agent 技能框架与软件开发方法论。",
+   "stars_week": 5642,
+   "stars_total": 333938,
+   "category": "Agent 框架",
+   "url": "https://github.com/obra/superpowers",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Firecrawl",
+   "repo": "firecrawl/firecrawl",
+   "summary": "让 Agent 更聪明的知识基础设施：把 Agent 接到网络，以及名为 Alexandria 的资料库上。",
+   "stars_week": 5019,
+   "stars_total": 217613,
+   "category": "Agent 工具",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "让 AI Agent 像房间里最懒的资深开发者那样思考：最好的代码，是你从未写过的代码。",
+   "stars_week": 4730,
+   "stars_total": 205987,
+   "category": "Agent 工具",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Diagram Design",
+   "repo": "cathrynlavery/diagram-design",
+   "summary": "为 Claude Code、Codex、GitHub Copilot、Cursor 等编程 Agent 准备的编辑风格图表设计：54 种图表类型，自包含的 HTML 与 SVG。",
+   "stars_week": 4658,
+   "stars_total": 79934,
+   "category": "Agent 工具",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "ICM Architect",
+   "repo": "RinDig/icm-architect",
+   "summary": "Agent 技能：把任意流程、想法或问题设计成 ICM 工作区（以文件夹结构作为 Agent 架构），或把已有文件夹重构为这种结构。",
+   "stars_week": 4453,
+   "stars_total": 7364,
+   "category": "Agent 工具",
+   "url": "https://github.com/RinDig/icm-architect",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "在普通消费级硬件上跑大 AI 模型：Windows、Linux、Mac 一键安装，推理引擎支持 Intel、AMD、Nvidia 与 Apple 的全部硬件。",
+   "stars_week": 4377,
+   "stars_total": 54022,
+   "category": "推理框架",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "Last 30 Days Skill",
+   "repo": "mvanhorn/last30days-skill",
+   "summary": "Agent 社交搜索技能：横跨 Reddit、X、YouTube、TikTok、HN、Polymarket 与 15 个以上来源调研任意主题。",
+   "stars_week": 4233,
+   "stars_total": 81473,
+   "category": "Agent 工具",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub"
+  }
+ ]
+}

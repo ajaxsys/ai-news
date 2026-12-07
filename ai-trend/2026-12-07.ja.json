@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "自分のサブスクリプションでボットの艦隊を運用するツール。Claude Code、Grok、Agy、Codex などに対応し、デスクトップ・モバイル・リモートランタイムで使える。",
+   "stars_week": 15240,
+   "stars_total": 160401,
+   "category": "マルチエージェント",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Claude-BugHunter",
+   "repo": "elementalsouls/Claude-BugHunter",
+   "summary": "Claude Code 向け脆弱性探索スキル集。85 のスキルと 16 のスラッシュコマンドで、24 種のコア脆弱性クラスと 681 件の公開レポートパターンをカバーし、エンタープライズのアイデンティティとインフラの攻撃マトリクスも備える。",
+   "stars_week": 7983,
+   "stars_total": 35926,
+   "category": "セキュリティ監査",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "awesome-design-md",
+   "repo": "VoltAgent/awesome-design-md",
+   "summary": "有名ブランドのデザインシステムを分析した DESIGN.md ファイル集。プロジェクトに入れるだけで、コーディングエージェントがスタイルの合った UI を生成できる。",
+   "stars_week": 5939,
+   "stars_total": 135847,
+   "category": "エージェントツール",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "Superpowers",
+   "repo": "obra/superpowers",
+   "summary": "実際に機能するエージェント向けスキルフレームワークとソフトウェア開発手法。",
+   "stars_week": 5642,
+   "stars_total": 333938,
+   "category": "エージェントフレームワーク",
+   "url": "https://github.com/obra/superpowers",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Firecrawl",
+   "repo": "firecrawl/firecrawl",
+   "summary": "エージェントを賢くする知識基盤。エージェントを Web と、Alexandria と呼ばれる資料ライブラリに接続する。",
+   "stars_week": 5019,
+   "stars_total": 217613,
+   "category": "エージェントツール",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "AI エージェントに、部屋でいちばん怠け者のシニア開発者のように考えさせる。最良のコードは、書かなかったコードである。",
+   "stars_week": 4730,
+   "stars_total": 205987,
+   "category": "エージェントツール",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Diagram Design",
+   "repo": "cathrynlavery/diagram-design",
+   "summary": "Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 向けのエディトリアルな図表デザイン。54 種の図表タイプを、自己完結型の HTML と SVG で提供する。",
+   "stars_week": 4658,
+   "stars_total": 79934,
+   "category": "エージェントツール",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "ICM Architect",
+   "repo": "RinDig/icm-architect",
+   "summary": "任意のプロセス・アイデア・課題を ICM ワークスペース（フォルダ構成そのものがエージェントアーキテクチャ）として設計したり、既存フォルダをその形に再構成したりするエージェントスキル。",
+   "stars_week": 4453,
+   "stars_total": 7364,
+   "category": "エージェントツール",
+   "url": "https://github.com/RinDig/icm-architect",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "一般向けハードウェアで大きな AI モデルを動かす。Windows・Linux・Mac 向けワンクリックインストールで、推論エンジンは Intel、AMD、Nvidia、Apple の全ハードウェアに対応する。",
+   "stars_week": 4377,
+   "stars_total": 54022,
+   "category": "推論フレームワーク",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "Last 30 Days Skill",
+   "repo": "mvanhorn/last30days-skill",
+   "summary": "Reddit、X、YouTube、TikTok、HN、Polymarket など 15 以上のソースを横断してテーマを調査する、エージェント向けソーシャル検索スキル。",
+   "stars_week": 4233,
+   "stars_total": 81473,
+   "category": "エージェントツール",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "source": "GitHub"
+  }
+ ]
+}

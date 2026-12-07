@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "edition": 54,
+  "items": [
+    {
+      "title": "[Issue 03 Update] Nadella's “Two Frontiers of Intelligence”: Decision Engines Take Center Stage as Microsoft Pushes the Cost-to-Outcome Frontier",
+      "summary": "Microsoft CEO Satya Nadella published an essay on December 6 arguing AI must advance two frontiers at once: building intelligence, and building with intelligence — the cost-to-outcome frontier of matching intelligence spent to what each task is worth. His first example is decision engines: highly optimized classifiers that choose among a defined set of options in milliseconds at a fraction of an LLM's cost, which Microsoft and its customers already use to decide when to invoke intelligence and how much.",
+      "url": "https://www.linkedin.com/posts/satyanadella_the-two-frontiers-of-intelligence-there-activity-7535369125616005120-iOy_",
+      "source": "LinkedIn",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Publishes Its Pretraining Loss Curve in Reply to OpenAI: Pacing the Frontier by Loss Alone Misses RL's Leap",
+      "summary": "Anthropic co-founder Jared Kaplan published the lab's pretraining loss curve on December 4, replying to OpenAI's proposal to pace the frontier by perplexity. He notes GPT-4o, o1 and o3 share nearly identical loss while their capability index rose from 127 to 149 — loss cannot see reinforcement learning's gains — and proposes tracking post-training capability, monitor-evasion evaluations and AI-accelerated research instead. The post also confirms most Claude models released this year were trained with less than 1e26 FLOPs.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Anthropic",
+      "category": "Research"
+    },
+    {
+      "title": "Andon Labs' MMM-Bench: Three Frontier Models Each Ran Five Real Businesses — All 15 Lost Money in 77 Hours",
+      "summary": "Andon Labs gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon $5,000 each in real money to start five businesses apiece and run them for 77 hours; none of the 15 turned a profit. Fable made 11 of the 12 sales for about $698 in revenue yet lost $203 per business on average, while Astra sold nothing and topped the leaderboard by losing the least — $89 per business — by barely spending on ads.",
+      "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/",
+      "source": "Dealroom",
+      "category": "Research"
+    },
+    {
+      "title": "DeepMind Quietly Releases Formal Papers: Some 28,000 Papers Translated Into Lean 4 by Gemini 4, With No Human Review",
+      "summary": "In early December, Google DeepMind published Formal Papers on GitHub: Lean 4 formalizations of some 27,939 mathematics and computer science papers, with metadata showing most were generated autonomously by Gemini 4 and reviewed only by agents. The README warns to “expect mistakes”: passing the Lean kernel guarantees the stated theorem follows from the stated definitions, not that the translation is faithful to the original paper.",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "source": "i10X News",
+      "category": "Research"
+    },
+    {
+      "title": "Google Antigravity Passes 5 Million Weekly Users; Gemini Quota Reset for Everyone",
+      "summary": "Varun Mohan of Google DeepMind announced on December 5 that the Antigravity coding-agent platform has reached 5 million weekly active users — roughly double the 2.4 million reported in July — and reset the Gemini quota for everyone. A day earlier he had said Antigravity's daily active users were up more than 60%.",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "source": "9to5Google",
+      "category": "Developers"
+    },
+    {
+      "title": "Amazon Open-Sources Chronos-3: A Time-Series Foundation Model You Can Steer With Natural Language, Under Apache 2.0",
+      "summary": "Amazon released Chronos-3 on December 4, a time-series foundation model in five sizes from 25M to 1.5B parameters with weights open under Apache 2.0. It turns text notes such as “closed Christmas week” into prefix tokens injected into the forecast. Amazon says the Large model ranks first on the fev-bench, GIFT-Eval and TIME benchmarks, and that using an LLM only as translator costs about $27 per 1,000 forecasts — some 98% cheaper than having the LLM revise forecasts directly.",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "category": "Developers"
+    },
+    {
+      "title": "NeurIPS 2026 Opens in Sydney: Nearly 8,000 Papers Across Three Cities, 13 Times the Volume of a Decade Ago",
+      "summary": "The 40th NeurIPS opened December 6 at ICC Sydney, with Atlanta and Paris satellite venues joining December 9 in the conference's first three-city edition. Nearly 8,000 papers will be presented — more than 13 times the volume of a decade earlier. Sydney's main conference runs December 8–10, followed by workshops and competitions on December 11–12.",
+      "url": "https://aiweekly.co/alerts/neurips-swells-to-8000-papers-as-frontier-labs-step-back",
+      "source": "AI Weekly",
+      "category": "Research"
+    },
+    {
+      "title": "OpenAI Open-Sources mcpfs: Mount MCP Servers as a Read-Only Linux Filesystem, Tools Become Executable Scripts",
+      "summary": "OpenAI has open-sourced mcpfs on GitHub (Apache 2.0), a Rust tool that mounts one or more MCP servers as a read-only Linux filesystem: resources become files, skills directories, and tools executable Bash scripts, via FUSE locally or virtio-fs for virtual machines. The README is explicit that it is a developer demo, not production ready, and should only be mounted with MCP servers you trust.",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "GitHub",
+      "category": "Developers"
+    }
+  ]
+}

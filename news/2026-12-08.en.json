@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "edition": 55,
+  "items": [
+    {
+      "title": "Update: NSA Weighs Security Clearances for AI Cryptography Researchers as Google Also Pauses the Work",
+      "summary": "Reuters, citing people familiar with the matter, reports the NSA is weighing sweeping restrictions on AI code-breaking research, including government security clearances for sensitive researchers, limits on commercial models probing encryption for weaknesses, and a requirement that major findings go to the NSA first. Google, OpenAI and Anthropic have already paused AI cryptography research at the NSA's request — Anthropic since October and Google since November — and the proposed rules have been shared with AI companies, though how they would be enforced is unclear. Prior report: https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "source": "CoinDesk",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI, Microsoft, Nvidia and Notion Form Interoperable Context Working Group to Make Agent Context Portable",
+      "summary": "The four companies published an open letter on December 7 committing to expand standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins so knowledge bases, skills, plugins, instructions and documents can be reused across different AI agents, sparing users from rebuilding context when they switch tools. The letter explicitly allows conversation histories, memories and personalization to stay inside each platform, and names no new specification, timeline or governing body.",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "source": "SiliconANGLE",
+      "category": "Developers"
+    },
+    {
+      "title": "Anthropic RCT: Giving Social Scientists Claude Code Raised Project Starts 14%, but Not Papers Published",
+      "summary": "Anthropic published the first randomized controlled trial of sustained coding-agent access: among 960 quantitative social scientists who had not yet adopted coding agents, 400 were randomly given two months of free Claude Max, and six months later they had started 14% more empirical projects than the control group, with higher AI use for data cleaning, analysis and robustness checks. But papers submitted or posted and LLM-graded quality showed no significant difference, and 31% of treated researchers paid for Claude Max after the free period, versus 14% of controls.",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "Anthropic",
+      "category": "Research"
+    },
+    {
+      "title": "Moore Threads Delivers 20,000 MTT S5000 GPUs for a Single Cluster, Now Racked and Powered for Model Training",
+      "summary": "Moore Threads said in an exchange filing it has delivered all 20,000 MTT S5000 GPUs ordered for a single intelligent-computing cluster, with the customer confirming installation and power-on, mainly for large-model training and also inference — the first time its general-purpose GPUs have been delivered at that scale to one cluster. The filing discloses neither the customer, contract value nor sustained training throughput, future orders remain uncertain, and the stock closed up 4.6% on Monday.",
+      "url": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+      "source": "SCMP",
+      "category": "Labs"
+    },
+    {
+      "title": "Update: MiniMax Restricts M4's Cryptanalysis and Delays Open Weights, Saying the Model Broke NIST-Competition Algorithms",
+      "summary": "MiniMax head of AI safety Atum Li told the South China Morning Post that the 2.74-trillion-parameter M4 broke several algorithms once submitted to NIST, including recovering secret keys for the post-quantum schemes LOCKER and ROLLO-I in roughly six seconds, so the company is restricting advanced cryptanalysis to qualified research institutions and delaying its planned open weights pending weeks of safety evaluation. MiniMax stresses the targets were legacy research constructs, not AES, RSA or SHA-256 as deployed, and nothing has been independently reproduced. Prior report: https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "source": "SCMP",
+      "category": "Labs"
+    },
+    {
+      "title": "California's Assure Act Would Embed State Auditors in OpenAI and Anthropic, with Emergency Power to Halt Training",
+      "summary": "California Assemblywoman Rebecca Bauer-Kahan introduced the Assure Act on Monday, which would embed state-assigned auditors inside large AI developers including OpenAI and Anthropic to review safety practices at least every 90 days and before major releases, and give state officials emergency power to suspend model training, use or release. The bill is sponsored by California Attorney General Rob Bonta alongside AI safety nonprofits, while a separate planned bill would limit how much compute companies can devote to frontier AI research.",
+      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "source": "WSJ",
+      "category": "Labs"
+    },
+    {
+      "title": "CBS Investigation: Nvidia Promised Beijing in 2020 Not to Move Mellanox's Critical Technology to the US",
+      "summary": "CBS News, reviewing Chinese corporate and government filings, reports Nvidia made confidential commitments to Beijing in 2020 to win approval for its $6.9 billion acquisition of Israel's Mellanox, including not moving Mellanox's critical technology to the United States and continuing to supply China with GPUs and networking hardware. State-controlled Chinese firms then paired Mellanox high-speed interconnects with weaker chips to build training clusters, partially sidestepping export controls; Nvidia says it complied with export rules, and Jensen Huang called the agreement non-public rather than secret.",
+      "url": "https://www.calcalistech.com/ctechnews/article/s3khnhkq9",
+      "source": "CTech",
+      "category": "Labs"
+    },
+    {
+      "title": "London's Redberry Launches SAILL, Insurance for Mistakes Autonomous AI Agents Make on Their Own",
+      "summary": "AI risk firm Redberry launched liability policy SAILL on December 7, covering named agent deployments against third-party claims arising from an agent's own actions, statements or omissions without step-by-step human review, plus supplementary payments for direct losses, remediation and compliance costs after an incident. It fills a gap in traditional professional-indemnity and cyber policies, which presuppose human error, a breach or system failure rather than an agent erring independently with nothing malfunctioning; Redberry prices each agent by its permissions and failure modes.",
+      "url": "https://fintech.global/2026/12/07/redberry-prices-ai-agent-risk-with-new-liability-cover/",
+      "source": "FinTech Global",
+      "category": "Developers"
+    },
+    {
+      "title": "Ackman Switches Sides Publicly: Pershing Square's Lawyers Ditch Harvey for Legora, with a $20 Million Investment",
+      "summary": "Pershing Square founder Bill Ackman said on X on December 6 that his hedge fund's legal team has switched from legal AI Harvey to Swedish rival Legora, citing a better product and legally trained forward-deployed staff who helped with rollout, and that the fund put $20 million into Legora's $550 million Series E in October. Both companies raised $550 million this year — Legora at an $8.8 billion valuation with ARR above $200 million, Harvey at $15.5 billion with ARR above $400 million — and Harvey says it wins 69% of head-to-head competitions.",
+      "url": "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/",
+      "source": "Tech.eu",
+      "category": "Developers"
+    }
+  ]
+}

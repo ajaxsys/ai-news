@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "edition": 55,
+  "items": [
+    {
+      "title": "进展更新：NSA 拟要求 AI 密码研究人员持安全许可，Google 也已暂停相关研究",
+      "summary": "路透社援引知情人士称，美国国家安全局正考虑对 AI 密码破译研究实施全面限制，包括要求敏感研究人员取得政府安全许可、限制商业模型探查加密弱点，并要求重大发现先交 NSA 审阅。Google、OpenAI 与 Anthropic 已应 NSA 要求暂停 AI 密码研究，其中 Anthropic 自 10 月、Google 自 11 月起停滞，相关规则已分享给 AI 公司但执法方式未定。前情：https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "source": "CoinDesk",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI、微软、英伟达与 Notion 组建 Interoperable Context 工作组，推动 agent 上下文跨产品迁移",
+      "summary": "四家公司 12 月 7 日发布公开信，承诺扩展 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等标准，让知识库、技能、插件、指令与文档可在不同 AI agent 间复用，用户换工具不必重建上下文。但信中明确对话历史、记忆与个性化可留在各平台内，且未给出新规范、时间表或治理机构。",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "source": "SiliconANGLE",
+      "category": "开发者"
+    },
+    {
+      "title": "Anthropic 随机对照试验：给社会科学家 Claude Code，项目多开 14%，论文却没多发",
+      "summary": "Anthropic 公布首个持续使用编码 agent 的随机对照试验：960 名尚未采用编码 agent 的定量社会科学家中，400 人随机获得两个月免费 Claude Max，六个月后其实证项目启动数比对照组多 14%，数据清洗、分析与稳健性检查的 AI 使用率也更高。但提交或公开的论文数量与 LLM 评分质量均无显著差异，免费期结束后 31% 的受试者自费订阅，远高于对照组的 14%。",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "摩尔线程交付 2 万张 MTT S5000 建单集群，已上架通电用于大模型训练",
+      "summary": "摩尔线程在交易所公告中称，已向单一智能计算集群交付全部 2 万张 MTT S5000 GPU，客户确认已完成上架与通电，主要用于大模型训练、兼顾推理，这是其通用 GPU 首次以此规模交付单个集群。公告未披露客户、合同金额与持续训练吞吐，未来订单仍不确定，股价周一收涨 4.6%。",
+      "url": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+      "source": "SCMP",
+      "category": "实验室"
+    },
+    {
+      "title": "进展更新：MiniMax 限制 M4 密码分析能力并推迟开源权重，称模型攻破 NIST 竞赛算法",
+      "summary": "MiniMax AI 安全负责人 Atum Li 向南华早报表示，2.74 万亿参数的 M4 攻破了曾提交 NIST 的若干算法，包括在约六秒内恢复后量子方案 LOCKER 与 ROLLO-I 的密钥，公司因此把高级密码分析能力限制给合格研究机构，并推迟原定开源权重、等待数周安全评估。MiniMax 强调目标是旧研究构造而非现行 AES、RSA 或 SHA-256，且尚无第三方复现。前情：https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "source": "SCMP",
+      "category": "实验室"
+    },
+    {
+      "title": "加州 Assure Act 拟把州派审计员嵌入 OpenAI、Anthropic，并赋予紧急叫停训练权",
+      "summary": "加州众议员 Rebecca Bauer-Kahan 周一提出 Assure Act，拟要求州政府指派的审计员进驻 OpenAI、Anthropic 等大型 AI 开发商，至少每 90 天及重大发布前审查安全实践，并赋予州官员紧急暂停模型训练、使用或发布的权力。法案由加州总检察长 Rob Bonta 与 AI 安全非营利组织共同推动，另一项拟议法案则要限制前沿 AI 研发可用算力。",
+      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "source": "WSJ",
+      "category": "实验室"
+    },
+    {
+      "title": "CBS 调查：英伟达 2020 年对北京承诺不把 Mellanox 关键技术迁往美国",
+      "summary": "CBS News 查阅中国企业与政府文件称，英伟达 2020 年为获批 69 亿美元收购以色列 Mellanox，向北京作出保密承诺，包括不把 Mellanox 关键技术迁往美国，并继续向中国供应 GPU 与网络硬件。国家控制的中国企业随后把 Mellanox 高速互连与较弱芯片组合建训练集群，部分绕开出口管制；英伟达称其遵守出口规则，黄仁勋称该协议只是非公开而非秘密。",
+      "url": "https://www.calcalistech.com/ctechnews/article/s3khnhkq9",
+      "source": "CTech",
+      "category": "实验室"
+    },
+    {
+      "title": "伦敦 Redberry 推出 SAILL：专保自主 AI agent 自己犯的错",
+      "summary": "AI 风险公司 Redberry 12 月 7 日推出责任险 SAILL，承保具名 agent 部署在无逐步人工审核下因自身行动、言论或不作为引发的第三方索赔，并补贴事故后的直接损失、修复与合规成本。它填补传统职业责任险与网络险的空白——那些保单预设人为错误、入侵或系统故障，而非 agent 在无故障时独立判断出错；Redberry 按单个 agent 的权限与失败模式定价。",
+      "url": "https://fintech.global/2026/12/07/redberry-prices-ai-agent-risk-with-new-liability-cover/",
+      "source": "FinTech Global",
+      "category": "开发者"
+    },
+    {
+      "title": "Ackman 公开倒戈：Pershing Square 法务弃 Harvey 改用 Legora，并投了 2000 万美元",
+      "summary": "对冲基金 Pershing Square 创始人 Bill Ackman 12 月 6 日在 X 上称，其法务团队已从法律 AI Harvey 换到瑞典竞品 Legora，理由是产品更好且有懂法律的前线部署人员协助落地，基金还参与了 Legora 10 月 5.5 亿美元 E 轮中的 2000 万美元。两家今年各融 5.5 亿美元，Legora 估值 88 亿美元、ARR 超 2 亿美元，Harvey 估值 155 亿美元、ARR 超 4 亿美元，Harvey 则称其在正面竞争中胜率 69%。",
+      "url": "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/",
+      "source": "Tech.eu",
+      "category": "开发者"
+    }
+  ]
+}

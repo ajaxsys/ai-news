@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "edition": 55,
+  "items": [
+    {
+      "title": "続報：NSA、AI 暗号研究者にセキュリティクリアランスを検討、Google も研究を停止",
+      "summary": "ロイターは関係者の話として、NSA が AI による暗号解読研究への包括的規制を検討していると報じた。機密性の高い研究者への政府セキュリティクリアランス、商用モデルによる暗号の弱点探査の制限、重大な発見をまず NSA に提出する義務などが含まれる。Google、OpenAI、Anthropic はすでに NSA の要請で AI 暗号研究を停止しており、Anthropic は 10 月から、Google は 11 月から止まっている。規制案は AI 企業に共有されたが、執行方法は未定だ。前回報道：https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "source": "CoinDesk",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、Microsoft、Nvidia、Notion が Interoperable Context ワーキンググループを結成、エージェントの文脈を製品間で移行可能に",
+      "summary": "4 社は 12 月 7 日に公開書簡を発表し、MCP、AGENTS.md、Agent Skills、Agent Plugins などの標準を拡張して、ナレッジベース、スキル、プラグイン、指示、文書を異なる AI エージェント間で再利用できるようにすると約束した。ツールを変更しても文脈を再構築する必要がなくなる。一方で、会話履歴、メモリ、パーソナライゼーションは各プラットフォーム内に留めてよいと明記され、新しい仕様、スケジュール、運営組織は示されていない。",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "source": "SiliconANGLE",
+      "category": "開発者"
+    },
+    {
+      "title": "Anthropic のランダム化比較試験：社会科学者に Claude Code を渡すとプロジェクト開始は 14% 増、論文は増えず",
+      "summary": "Anthropic は、コーディングエージェントの継続利用に関する初のランダム化比較試験を発表した。まだコーディングエージェントを使っていない定量社会科学者 960 人のうち 400 人に 2 か月分の Claude Max を無償でランダムに提供したところ、6 か月後、実証プロジェクトの開始数は対照群より 14% 多く、データクリーニング、分析、頑健性チェックでの AI 利用率も高かった。しかし投稿・公開された論文数と LLM による品質評価に有意差はなく、無償期間終了後に自費で購読したのは被験者の 31% で、対照群の 14% を大きく上回った。",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "source": "Anthropic",
+      "category": "研究"
+    },
+    {
+      "title": "Moore Threads、単一クラスタ向けに MTT S5000 を 2 万枚納入、ラック搭載・通電済みで大規模モデル学習に",
+      "summary": "Moore Threads は取引所への開示で、単一のインテリジェントコンピューティングクラスタ向けに注文された MTT S5000 GPU 2 万枚すべてを納入し、顧客からラック搭載と通電の完了確認を受けたと発表した。主に大規模モデルの学習に使われ、推論にも対応する。同社の汎用 GPU がこの規模で単一クラスタに納入されるのは初めてだ。顧客名、契約額、持続的な学習スループットは開示されておらず、今後の受注も不透明で、株価は月曜に 4.6% 上昇して引けた。",
+      "url": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+      "source": "SCMP",
+      "category": "ラボ"
+    },
+    {
+      "title": "続報：MiniMax、M4 の暗号解析能力を制限し重み公開を延期、NIST 競技アルゴリズムを破ったと主張",
+      "summary": "MiniMax の AI 安全責任者 Atum Li は South China Morning Post に対し、2.74 兆パラメータの M4 がかつて NIST に提出された複数のアルゴリズムを破り、耐量子暗号方式 LOCKER と ROLLO-I の秘密鍵を約 6 秒で復元したと語った。そのため同社は高度な暗号解析能力を有資格の研究機関に限定し、予定していた重みのオープン公開を数週間の安全評価が終わるまで延期する。MiniMax は対象が旧来の研究用構成であり、現行の AES、RSA、SHA-256 ではないと強調し、第三者による再現もまだない。前回報道：https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+      "source": "SCMP",
+      "category": "ラボ"
+    },
+    {
+      "title": "カリフォルニア州 Assure Act、州派遣の監査人を OpenAI と Anthropic に常駐させ、学習を緊急停止する権限も",
+      "summary": "カリフォルニア州議会議員 Rebecca Bauer-Kahan は月曜に Assure Act を提出した。州が指名する監査人を OpenAI や Anthropic などの大手 AI 開発企業に常駐させ、少なくとも 90 日ごとと重大なリリース前に安全対策を審査させ、州当局にモデルの学習、使用、公開を緊急停止する権限を与える内容だ。法案はカリフォルニア州司法長官 Rob Bonta と AI 安全系非営利団体が推進しており、別に計画されている法案では最先端 AI 研究に投入できる計算資源の制限も検討されている。",
+      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+      "source": "WSJ",
+      "category": "ラボ"
+    },
+    {
+      "title": "CBS 調査：Nvidia、2020 年に Mellanox の重要技術を米国へ移さないと北京に約束",
+      "summary": "CBS News が中国の企業・政府文書を調べたところ、Nvidia は 2020 年にイスラエルの Mellanox を 69 億ドルで買収する承認を得るため、北京に秘密の約束をしていたという。Mellanox の重要技術を米国へ移さないことや、中国への GPU とネットワーク機器の供給継続が含まれる。その後、国家統制下の中国企業は Mellanox の高速インターコネクトを性能の劣るチップと組み合わせて学習クラスタを構築し、輸出規制を部分的に回避した。Nvidia は輸出規則を守ったと主張し、ジェンスン・フアンは合意は秘密ではなく非公開だと述べた。",
+      "url": "https://www.calcalistech.com/ctechnews/article/s3khnhkq9",
+      "source": "CTech",
+      "category": "ラボ"
+    },
+    {
+      "title": "ロンドンの Redberry、AI エージェント自身のミスを補償する保険 SAILL を発売",
+      "summary": "AI リスク専門企業 Redberry は 12 月 7 日、責任保険 SAILL を発売した。段階的な人間の審査なしに稼働する、指名されたエージェント配備について、その行動、発言、不作為から生じる第三者請求を補償し、事故後の直接損失、修復、コンプライアンス費用も補助する。従来の職業賠償責任保険やサイバー保険は人間のミス、侵害、システム障害を前提としており、故障がないのにエージェントが独立して判断を誤るケースをカバーしない。その空白を埋める商品で、Redberry は各エージェントの権限と失敗モードに基づいて保険料を決める。",
+      "url": "https://fintech.global/2026/12/07/redberry-prices-ai-agent-risk-with-new-liability-cover/",
+      "source": "FinTech Global",
+      "category": "開発者"
+    },
+    {
+      "title": "Ackman が公然と寝返り：Pershing Square の法務部門が Harvey から Legora へ、2,000 万ドルも投資",
+      "summary": "ヘッジファンド Pershing Square の創業者 Bill Ackman は 12 月 6 日に X で、同ファンドの法務チームが法律 AI の Harvey からスウェーデンの競合 Legora に乗り換えたと発表した。製品が優れ、法律に詳しい前線配備スタッフが導入を支援したことが理由で、ファンドは Legora が 10 月に実施した 5 億 5,000 万ドルのシリーズ E に 2,000 万ドルを投じた。両社は今年それぞれ 5 億 5,000 万ドルを調達し、Legora の評価額は 88 億ドルで ARR は 2 億ドル超、Harvey は 155 億ドルで ARR 4 億ドル超。Harvey は直接対決での勝率が 69% だと反論している。",
+      "url": "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/",
+      "source": "Tech.eu",
+      "category": "開発者"
+    }
+  ]
+}

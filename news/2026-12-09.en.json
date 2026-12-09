@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "edition": 56,
+  "items": [
+    {
+      "title": "Google Releases Nano Banana 3: Images Split into Layers, Single Objects Edited in Place, and the API Can Output SVG with Editable Text",
+      "summary": "Google released Nano Banana 3 on December 8, its most precise image model yet: tap or doodle to isolate a single object and edit only it while the rest of the scene stays intact, or split a flat image into background, object and text layers with hidden areas filled in, plus transparent backgrounds, recoloring by hex code and restyling text by font name. It is rolling out globally in the Gemini app, Google Search, Antigravity and Gemini Notebook; through the Gemini API it costs $0.034 per 1K image, the same as version 2.1, and every output carries a SynthID watermark and C2PA Content Credentials.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "category": "Labs"
+    },
+    {
+      "title": "Meta Releases Muse Ember 1.1: Small Model 30% Cheaper and Free Through December 15, but Hallucination Rate Rises to 24.2%",
+      "summary": "Meta launched Muse Ember 1.1, its smallest model, in Muse Code and on the Meta Model API on December 8, about four weeks after version 1.0, with stronger multi-step tool workflows and richer visual and 3D code output, a 1-million-token context window and up to 512,000 output tokens. It is free until 11:59 p.m. Pacific on December 15, then costs $0.07 per million input tokens, $0.35 per million output and $0.002 for cached input — 30% below 1.0 with no long-context premium; it scores 41 on the Artificial Analysis index at about $0.077 per task, but its hallucination rate on the knowledge test rose from 17.4% to 24.2%.",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "source": "Meta",
+      "category": "Developers"
+    },
+    {
+      "title": "Alibaba's HappyWan Goes Live: 45 Seconds of Video with Sound in One Pass, Guided by up to 70 References",
+      "summary": "Alibaba's video model HappyWan — the fourth generation of the Wan series, previously tested anonymously as Black Falcon — is now live, generating multi-shot clips up to 45 seconds in a single pass with dialogue, music and sound effects while keeping characters, clothing and locations consistent. It accepts up to 70 reference inputs (50 images, 10 videos, 10 audio clips) and unifies text-to-video, image-to-video, reference-to-video, editing and extension in one model, billed per second through Alibaba Cloud Model Studio and platforms such as fal, at roughly $0.08–0.10 per second for 720p.",
+      "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+      "source": "TechNode",
+      "category": "Labs"
+    },
+    {
+      "title": "World Labs Publishes Atlas Technical Report: 14-Billion-Parameter World Model, Weights to Open in Early 2027",
+      "summary": "World Labs, co-founded by Fei-Fei Li and now acquired by AMD in an all-stock deal worth about $8.2 billion, published the technical report for its Atlas world model on December 8 and confirmed plans to open-source the code and weights in early 2027. Atlas is a 14-billion-parameter autoregressive diffusion model that natively handles text, images, video and 3D with explicit camera-pose inputs, generating up to one minute of 1440p video from one to six reference images or reconstructing a 3D environment from two or three photos; for now it remains hosted-only with no public price, and the benchmark wins are the team's own.",
+      "url": "https://cryptobriefing.com/world-labs-atlas-technical-report-open-source/",
+      "source": "Crypto Briefing",
+      "category": "Research"
+    },
+    {
+      "title": "Anthropic Mathematician Says Heavy Claude Use Cracked the abc Conjecture and a String of Number-Theory Problems, but Proofs Are Not Yet Public",
+      "summary": "Anthropic mathematician Levent Alpöge said on X on December 7 that he and an unnamed colleague, heavily using Claude, obtained the abc conjecture over number fields (including Szpiro's conjecture), effective Roth, effective Mordell and Vojta's conjecture, among other results — the key, he said, was finding the right definition, which he called quite sci-fi. So far only theorem statements in 41 Lean files are public, with the placeholder sorry where proofs should be, the key definition is being withheld, no outside expert has verified anything, and Anthropic has not commented.",
+      "url": "https://cryptobriefing.com/abc-conjecture-breakthrough-anthropic-claude/",
+      "source": "Crypto Briefing",
+      "category": "Research"
+    },
+    {
+      "title": "Intuit Puts QuickBooks Inside Claude: 500+ Capabilities Can Write to the General Ledger, Every Change Needing Human Approval",
+      "summary": "Intuit and Anthropic launched QuickBooks and Intuit Accountant Suite plugins for all U.S. Claude users on December 8, exposing more than 500 capabilities over MCP so Claude can categorize transactions, reconcile accounts, manage bills, chase payments and read and write a business's general ledger directly — the first time Intuit has let an AI partner do so, with every change requiring user approval before it is recorded. Since beta began in late October, more than 85,000 businesses have tried it and 80% came back; Anthropic promises not to train on plugin data.",
+      "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses",
+      "source": "Intuit",
+      "category": "Developers"
+    },
+    {
+      "title": "Microsoft President Brad Smith Urges Congress: Pass an AI Safety Law in the First Half of 2027, with Government Power to Halt Dangerous Models",
+      "summary": "Microsoft President Brad Smith published a blog post and white paper on December 8 warning that AI is slipping beyond human control and urging the U.S. Congress to pass bipartisan AI safety legislation in the first half of 2027. His five priorities include legal red lines on the most dangerous capabilities (such as banning private deployment of encryption-breaking AI), mandatory government evaluations of frontier models before release with legal authority to halt or delay them, requiring cloud providers to vet AI customers, mandatory reporting of serious incidents, and international cooperation; no specific bill exists yet.",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
+      "source": "Nextgov/FCW",
+      "category": "Labs"
+    },
+    {
+      "title": "Cohere Open-Sources Transcribe 2: 2B Speech Recognition Tops the Open Leaderboard, Word Timestamps Precise to 10 Milliseconds",
+      "summary": "Cohere open-sourced its Transcribe 2 (2B) and Nano (450M) speech-recognition models under Apache 2.0 on December 7, supporting 14 languages including Chinese and Japanese, with one encoder pass producing both the transcript and word-level timestamps at 10-millisecond resolution, plus automatic language identification, verbatim or clean transcription and forced alignment. The 2B model ranks first among open models on the Open ASR Leaderboard (third overall) with a 4.39% word error rate across seven public English sets, and reaches 4,310× real-time throughput on a single H100 under vLLM.",
+      "url": "http://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+      "source": "Cohere",
+      "category": "Developers"
+    }
+  ]
+}

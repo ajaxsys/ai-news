@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "edition": 56,
+  "items": [
+    {
+      "title": "Google 发布 Nano Banana 3：图像可拆图层、单物件精修，API 还能输出可编辑文字的 SVG",
+      "summary": "Google 12 月 8 日发布迄今最精准的图像模型 Nano Banana 3，可点选或涂抹隔离单个物件只改它而不动其余画面，也能把平面图拆成背景、物件与文字图层并补全被遮挡部分，支持透明背景、按十六进制色码换色、按字体名改字。模型已在 Gemini 应用、Google Search、Antigravity 与 Gemini Notebook 全球推出，企业经 Gemini API 使用时 1K 图每张 0.034 美元，与 2.1 版同价，全部输出带 SynthID 水印与 C2PA 凭证。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "category": "实验室"
+    },
+    {
+      "title": "Meta 发布 Muse Ember 1.1：小模型降价三成、12 月 15 日前免费，但幻觉率升至 24.2%",
+      "summary": "Meta 12 月 8 日在 Muse Code 与 Meta Model API 上线最小模型 Muse Ember 1.1，距 1.0 版仅约四周，强化多步工具工作流、视觉与 3D 代码输出，100 万 token 上下文、最高 51.2 万 token 输出。12 月 15 日太平洋时间午夜前免费，之后输入每百万 token 0.07 美元、输出 0.35 美元、缓存输入 0.002 美元，比 1.0 版降三成且无长上下文溢价；Artificial Analysis 指数 41 分、每任务约 0.077 美元，但知识测试幻觉率由 17.4% 升至 24.2%。",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "source": "Meta",
+      "category": "开发者"
+    },
+    {
+      "title": "阿里 HappyWan 上线：单次生成 45 秒带声视频，最多吃 70 个参考素材",
+      "summary": "阿里视频模型 HappyWan（Wan 系列第四代，此前匿名测试代号 Black Falcon）已上线，可一次生成最长 45 秒、带对白音乐与音效的多镜头视频，并保持角色、服装与场景一致。模型支持最多 70 个参考输入（50 张图、10 段视频、10 段音频），文生、图生、参考生、编辑与延长五种模式合一，经阿里云百炼与 fal 等平台按秒计费，720p 约每秒 0.08 至 0.10 美元。",
+      "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+      "source": "TechNode",
+      "category": "实验室"
+    },
+    {
+      "title": "World Labs 公布 Atlas 技术报告：140 亿参数世界模型，2027 年初开源权重",
+      "summary": "李飞飞创办、已被 AMD 以约 82 亿美元股票收购的 World Labs 12 月 8 日发布世界模型 Atlas 技术报告，确认计划 2027 年初开源代码与权重。Atlas 是 140 亿参数自回归扩散模型，原生处理文本、图像、视频与 3D 并接受显式相机位姿输入，可由 1 至 6 张参考图生成最长 1 分钟 1440p 视频，或用两三张照片重建 3D 环境；目前仍为托管服务、未公布价格，基准成绩来自团队自报。",
+      "url": "https://cryptobriefing.com/world-labs-atlas-technical-report-open-source/",
+      "source": "Crypto Briefing",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 数学家称重用 Claude 攻下 abc 猜想等一串数论难题，但证明尚未公开",
+      "summary": "Anthropic 数学家 Levent Alpöge 12 月 7 日在 X 上称，他与一位暂未具名的同事在大量使用 Claude 后，得到数域上的 abc 猜想（含 Szpiro 猜想）、有效 Roth、有效 Mordell 与 Vojta 猜想等结果，关键是找到了正确定义，形容为相当科幻。目前公开的只有 41 个 Lean 文件中的定理陈述、证明处为占位符 sorry，关键定义也被扣下，尚无第三方验证，Anthropic 公司未表态。",
+      "url": "https://cryptobriefing.com/abc-conjecture-breakthrough-anthropic-claude/",
+      "source": "Crypto Briefing",
+      "category": "研究"
+    },
+    {
+      "title": "Intuit 把 QuickBooks 塞进 Claude：500 多项功能可直接改总账，每步须人工批准",
+      "summary": "Intuit 与 Anthropic 12 月 8 日向全美 Claude 用户推出 QuickBooks 与 Intuit Accountant Suite 插件，基于 MCP 暴露 500 多项功能，Claude 可分类交易、对账、管理账单与催款，并直接读写企业总账——Intuit 首次允许 AI 合作方如此操作，全部变更须用户批准后才记账。10 月下旬 beta 以来已有逾 8.5 万家企业试用、80% 回访，Anthropic 承诺不用插件数据训练模型。",
+      "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses",
+      "source": "Intuit",
+      "category": "开发者"
+    },
+    {
+      "title": "微软总裁 Brad Smith 喊话国会：2027 年上半年立 AI 安全法，政府须有权叫停危险模型",
+      "summary": "微软总裁 Brad Smith 12 月 8 日发文并发布白皮书，警告 AI 正滑出人类控制，要求美国国会在 2027 年上半年通过两党 AI 安全立法。五项主张包括对最危险能力设法律红线（如禁止私人部署破译加密的 AI）、前沿模型发布前强制政府评估并赋予叫停或延迟发布的法定权力、云厂商须核实 AI 客户身份、重大事故强制报告与国际合作；目前尚无具体法案。",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
+      "source": "Nextgov/FCW",
+      "category": "实验室"
+    },
+    {
+      "title": "Cohere 开源 Transcribe 2：2B 语音识别登顶开放榜，词级时间戳精确到 10 毫秒",
+      "summary": "Cohere 12 月 7 日以 Apache 2.0 开源语音识别模型 Transcribe 2（2B）与 Nano（450M），支持 14 种语言（含中文、日文），同一编码器一次输出转写与 10 毫秒分辨率的词级时间戳，并支持自动语种识别、逐字与净化两种转写及强制对齐。2B 版在 Open ASR Leaderboard 开放模型中居首（总榜第三），七个公开英语集词错误率 4.39%，vLLM 单卡 H100 吞吐达实时速度 4310 倍。",
+      "url": "http://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07",
+      "source": "Cohere",
+      "category": "开发者"
+    }
+  ]
+}

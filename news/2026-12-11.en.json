@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "edition": 58,
+  "items": [
+    {
+      "title": "Claude Duet Goes Generally Available: Proactive Work Agent Drops the Waitlist for Pro, Max, Ultra and Team in 150+ Countries",
+      "summary": "Anthropic announced on December 10 that Claude Duet is out of research preview with no waitlist, open to Pro, Max, Ultra and Team subscribers in more than 150 countries on iOS, Android, Mac and the web, though the EEA, UK and Switzerland are not covered yet. Duet is a standalone app running by default on Claude Opus 5.5 with its own cloud computer and browser; it proactively checks connected tools like email and calendar, picks up tasks without being asked and sends a morning brief. Versus the preview it interrupts about a third less often, offers more than 15,000 connectors and plugins, and draws on the same usage limits as Claude and Claude Code; Team plans switch on by default on December 17.",
+      "url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "category": "Labs"
+    },
+    {
+      "title": "Google's Gemini Transcribe 1 and Transcribe Live 1: 93 Languages, 8-Hour Audio, Word Error Rate Down to 2.2%",
+      "summary": "Google released two speech-to-text models on December 10, Gemini Transcribe 1 and Gemini Transcribe Live 1, replacing the Gemini 3.5 Transcribe line. The batch model covers 93 languages and up to 8 hours of audio per request with word-level timestamps and up to eight speakers on recordings under 15 minutes; the live model covers 88 languages including 8kHz phone audio. Both accept up to 1,000 custom terms; on Artificial Analysis the batch model reaches 2.2% word error rate and the live model 2.6% streaming, at roughly 30% lower prices than their predecessors, across the Gemini API, AI Studio, the Gemini app and YouTube automatic captions.",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "source": "The Decoder",
+      "category": "Developers"
+    },
+    {
+      "title": "DeepMind's AlphaFold Kinome Predicts Which Kinase Switches Which Protein, With 150 Million Predictions Free",
+      "summary": "Google DeepMind released AlphaFold Kinome on December 10, a model built on AlphaFold 3 that predicts how kinases attach phosphate tags to specific sites on target proteins to switch them on and off — for more than 95% of known protein phosphate sites across species, the responsible kinase was previously unknown. By modeling the kinase, the full-length target protein and chemical cofactors together in 3D, it typically ranks the true kinase in the top 12 of 372 candidates on unseen human sites, versus the top 33 for wet-lab peptide screens; with EMBL-EBI it is releasing more than 150 million confidence-scored predictions across six species in the AlphaFold Database, free for non-commercial research.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "Research"
+    },
+    {
+      "title": "Jensen Huang's Anti-Diversion Plan: Nvidia Keeps Ownership of Whole Systems, Cloud Providers Rent and Must Disclose Every End User",
+      "summary": "In opening remarks for a closed House Intelligence Committee briefing on December 10, Nvidia CEO Jensen Huang proposed an end-to-end compliance model: Nvidia will supply complete computer systems to regional cloud providers and retain ownership for their entire useful life, providers must disclose all end users and obtain Commerce Department licensing where required before granting access, Nvidia will conduct physical inspections, and non-U.S. neocloud customers must use its Fleet Intelligence GPU monitoring. A cloud provider cannot resell systems it does not own, Huang said, arguing the model would have addressed the Megaspeed diversion concerns; it was his third appearance before Congress this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Broadcom AI Chip Revenue Jumps 245% to $22.3 Billion, Fiscal 2027 AI Guidance Raised to $125 Billion",
+      "summary": "Broadcom reported fiscal fourth-quarter results on December 9: total revenue of $35.44 billion, up about 97% year over year, with AI semiconductor revenue of $22.3 billion, up 245% and about 63% of the total; custom XPU accelerator revenue grew 270% and made up roughly three-quarters of AI revenue. The company guided AI semiconductor revenue to $26 billion next quarter and raised its fiscal 2027 AI revenue outlook from $115 billion to $125 billion.",
+      "url": "https://www.zacks.com/stock/news/3043972/broadcom-q4-earnings-beat-on-ai-chip-and-software-strength",
+      "source": "Zacks",
+      "category": "Labs"
+    },
+    {
+      "title": "Vercel's Year in Review: Open-Weight Models Went from 7% to 62% of Tokens in 11 Months, Agents Drive Nearly 90% of Spend",
+      "summary": "Vercel published its 2026 AI Gateway Production Index on December 9, based on anonymized aggregate traffic from paid teams between December 2025 and November 2026: open-weight models rose from 7% to 62% of token volume in 11 months, peaking above three-quarters in September, while Anthropic, OpenAI and Google together fell from about nine in ten gateway dollars to three in five, and agentic workloads accounted for an estimated nearly nine in ten dollars spent in November. US-headquartered inference providers take 96 cents of every dollar spent on Chinese open-weight models. The figures describe Vercel's gateway traffic, not the whole market.",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source": "Vercel",
+      "category": "Developers"
+    },
+    {
+      "title": "Meta Open-Sources Universal Brain Model: One Encoder Reads Five Kinds of Brain Recordings, Pretrained on 113,000 Hours",
+      "summary": "Meta FAIR open-sourced the Universal Brain Model on December 9, a single Transformer encoder that reads EEG, MEG, intracranial EEG, fMRI and fNIRS recordings through device-specific input layers, pretrained on 113,000 hours of recordings by reconstructing masked signals and predicting stimuli; on Meta's own NeuralBench, across 74 tasks and 60 models, it ranks first on every device. Four v0.1 checkpoints from 1.6M to 85M encoder parameters are out now, trained on a subset of the pretraining studies, with a 308M large model still to come; the code is MIT-licensed while the weights are CC BY-NC 4.0, non-commercial only.",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "GitHub",
+      "category": "Research"
+    },
+    {
+      "title": "ACE ROBOTICS Open-Sources Kairos 3.2, a World-Action Model That Learns Robot Skills from Egocentric Human Video",
+      "summary": "ACE ROBOTICS released and open-sourced Kairos 3.2 on December 9, calling it the first foundation world-action model natively designed for physical agents, able to learn robot skills zero-shot and in context from egocentric human data; its technical report says it tops five embodied-intelligence benchmarks. The model is on GitHub and Hugging Face with the report at arXiv:2612.00978; the results are the company's own and await independent reproduction.",
+      "url": "https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461",
+      "source": "Channel News Asia",
+      "category": "Developers"
+    }
+  ]
+}

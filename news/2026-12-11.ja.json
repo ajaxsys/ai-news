@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "edition": 58,
+  "items": [
+    {
+      "title": "Claude Duet が正式公開：能動型ワークエージェントがウェイトリストを撤廃し、150 か国超で Pro/Max/Ultra/Team に開放",
+      "summary": "Anthropic は 12 月 10 日、Claude Duet が研究プレビューを終了してウェイトリストなしで公開され、150 か国超の Pro、Max、Ultra、Team 加入者が iOS、Android、Mac、ウェブで使えるようになったと発表した。EEA、英国、スイスはまだ対象外だ。Duet は独立アプリで、デフォルトで Claude Opus 5.5 が動き、クラウド上に専用のコンピュータとブラウザを持つ。メールやカレンダーなど接続済みツールを能動的に確認し、頼まれなくてもタスクを引き受け、毎朝ブリーフを送る。プレビュー版と比べて割り込みは約 3 分の 1 減り、コネクタとプラグインは 15,000 超、利用枠は Claude や Claude Code と共有される。Team プランでは 12 月 17 日にデフォルトで有効化される。",
+      "url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、Gemini Transcribe 1 と Transcribe Live 1 を発表：93 言語、8 時間音声、単語誤り率 2.2% まで低下",
+      "summary": "Google は 12 月 10 日、音声テキスト化モデル Gemini Transcribe 1 と Gemini Transcribe Live 1 を発表し、Gemini 3.5 Transcribe 系を置き換えた。バッチ版は 93 言語に対応し、1 回のリクエストで最長 8 時間の音声を単語単位のタイムスタンプ付きで処理、15 分未満の録音では最大 8 人の話者を分離できる。リアルタイム版は 8kHz の電話音声を含む 88 言語に対応する。どちらもカスタム用語を最大 1,000 件追加でき、Artificial Analysis ではバッチ版の単語誤り率が 2.2%、リアルタイム版のストリーミングが 2.6% で、価格は前世代より約 3 割安い。Gemini API、AI Studio、Gemini アプリ、YouTube の自動字幕に展開される。",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "source": "The Decoder",
+      "category": "開発者"
+    },
+    {
+      "title": "DeepMind の AlphaFold Kinome：どのキナーゼがどのタンパク質を切り替えるかを予測、1 億 5,000 万件の予測を無料公開",
+      "summary": "Google DeepMind は 12 月 10 日、AlphaFold 3 を基盤とする AlphaFold Kinome を発表した。キナーゼが標的タンパク質の特定位点にリン酸タグを付けて機能をオン・オフする仕組みを予測するモデルで、種を超えた既知のリン酸化部位の 95% 超は、担当するキナーゼがこれまで不明だった。キナーゼ、全長標的タンパク質、化学的補因子をまとめて 3D でモデル化することで、未見のヒト部位でも真のキナーゼが 372 候補中の通常上位 12 位以内に入り、湿式実験のペプチドスクリーニングの上位 33 位を上回る。EMBL-EBI と連携し、6 種について信頼度スコア付き予測 1 億 5,000 万件超を AlphaFold Database で非商用研究向けに無料公開する。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "研究"
+    },
+    {
+      "title": "ジェンスン・フアン氏の転用防止策：NVIDIA がシステム全体の所有権を保持し、クラウド事業者は購入ではなく利用のみ、全エンドユーザーの開示が必須に",
+      "summary": "NVIDIA のジェンスン・フアン CEO は 12 月 10 日、下院情報委員会の非公開ブリーフィング向け冒頭陳述で、エンドツーエンドのコンプライアンスモデルを提案した。NVIDIA が地域クラウド事業者に完全なコンピュータシステムを供給し、耐用年数の全期間を通じて所有権を保持する。事業者は全エンドユーザーを開示し、必要な場合はアクセス付与前に商務省の許可を取得しなければならず、NVIDIA は実地検査も行う。米国外のネオクラウド顧客には GPU 監視ソフト Fleet Intelligence の利用が義務付けられる。所有していないシステムは転売できないとフアン氏は述べ、このモデルがあれば Megaspeed の転用懸念に対処できたと主張した。今月 3 度目の議会出席だった。",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Broadcom の AI チップ売上高が前年比 245% 増の 223 億ドルに、2027 年度の AI 見通しは 1,250 億ドルへ引き上げ",
+      "summary": "Broadcom は 12 月 9 日、2026 年度第 4 四半期の決算を発表した。売上高は 354 億 4,000 万ドルで前年比約 97% 増、そのうち AI 半導体売上高は 223 億ドルで同 245% 増、全体の約 63% を占めた。カスタム XPU アクセラレータの売上高は同 270% 増で、AI 売上高の約 4 分の 3 を占める。同社は次四半期の AI 半導体売上高を 260 億ドルと見込み、2027 年度の AI 売上高見通しを 1,150 億ドルから 1,250 億ドルへ引き上げた。",
+      "url": "https://www.zacks.com/stock/news/3043972/broadcom-q4-earnings-beat-on-ai-chip-and-software-strength",
+      "source": "Zacks",
+      "category": "ラボ"
+    },
+    {
+      "title": "Vercel 年次レポート：オープンウェイトモデルが 11 か月でトークン量の 7% から 62% へ、エージェントが支出の約 9 割を占める",
+      "summary": "Vercel は 12 月 9 日、2025 年 12 月から 2026 年 11 月までの有料チームの匿名集計トラフィックに基づく 2026 年 AI Gateway Production Index を発表した。オープンウェイトモデルのトークン量シェアは 11 か月で 7% から 62% に上昇し、9 月には一時 4 分の 3 を超えた。一方、Anthropic、OpenAI、Google の合計支出シェアは約 9 割から 6 割に低下し、エージェント型ワークロードが 11 月の支出の推定約 9 割を占めた。中国製オープンウェイトモデルへの支出の 96% は米国に本社を置く推論事業者に流れている。数値は Vercel のゲートウェイ上のトラフィックであり、市場全体ではない。",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source": "Vercel",
+      "category": "開発者"
+    },
+    {
+      "title": "Meta、Universal Brain Model をオープンソース化：1 つのエンコーダが 5 種類の脳記録を読み、11 万 3,000 時間で事前学習",
+      "summary": "Meta FAIR は 12 月 9 日、Universal Brain Model をオープンソース化した。単一の Transformer エンコーダが、デバイスごとの入力層を通じて EEG、MEG、頭蓋内 EEG、fMRI、fNIRS の記録を読み、11 万 3,000 時間の記録でマスク信号の再構成と刺激予測により事前学習されている。自社の NeuralBench では 74 タスク、60 モデルとの比較で全デバイス首位だ。エンコーダ 1.6M から 85M パラメータの v0.1 チェックポイント 4 種が公開済みだが、事前学習研究のサブセットで訓練されており、308M の大型版は未公開。コードは MIT ライセンス、重みは CC BY-NC 4.0 で非商用のみだ。",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "GitHub",
+      "category": "研究"
+    },
+    {
+      "title": "ACE ROBOTICS、Kairos 3.2 をオープンソース化：人間の第一人称映像からロボットの技能を学ぶワールド・アクションモデル",
+      "summary": "ACE ROBOTICS は 12 月 9 日、Kairos 3.2 を発表しオープンソース化した。物理エージェント向けにネイティブ設計された初の基盤ワールド・アクションモデルと称し、人間の第一人称データからゼロショットと文脈内でロボットの技能を学べるという。技術レポートでは身体性知能ベンチマーク 5 種で首位とされる。モデルは GitHub と Hugging Face で公開され、レポートは arXiv:2612.00978 にある。結果は同社自身の報告で、独立した再現はこれからだ。",
+      "url": "https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461",
+      "source": "Channel News Asia",
+      "category": "開発者"
+    }
+  ]
+}

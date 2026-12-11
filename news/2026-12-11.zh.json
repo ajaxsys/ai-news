@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "edition": 58,
+  "items": [
+    {
+      "title": "Claude Duet 正式开放：主动型工作 agent 取消候补名单，150 多国 Pro/Max/Ultra/Team 可用",
+      "summary": "Anthropic 12 月 10 日宣布 Claude Duet 结束研究预览、取消候补名单，向 150 多个国家的 Pro、Max、Ultra 与 Team 订阅者开放，iOS、Android、Mac 与网页可用，欧洲经济区、英国与瑞士暂未覆盖。Duet 是独立应用，默认由 Claude Opus 5.5 驱动，有自己的云端电脑与浏览器，会主动查看邮箱、日历等已连接工具并接手任务，每早发送简报；相比预览版打扰减少约三分之一，连接器与插件超过 15,000 个，用量与 Claude、Claude Code 共用额度，Team 计划 12 月 17 日默认开启。",
+      "url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "category": "实验室"
+    },
+    {
+      "title": "Google Gemini Transcribe 1 与 Transcribe Live 1：93 种语言、8 小时音频，词错误率降至 2.2%",
+      "summary": "Google 12 月 10 日发布语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1，取代 Gemini 3.5 Transcribe 系列。批处理版支持 93 种语言、单次最长 8 小时音频、词级时间戳，15 分钟内录音可分离最多 8 位说话人；实时版支持 88 种语言与 8kHz 电话音频。两者均可加最多 1,000 个自定义词，Artificial Analysis 上批处理词错误率 2.2%、实时版流式 2.6%，价格比前代低约三成，已进入 Gemini API、AI Studio、Gemini 应用与 YouTube 自动字幕。",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "source": "The Decoder",
+      "category": "开发者"
+    },
+    {
+      "title": "DeepMind AlphaFold Kinome：预测哪种激酶开关哪个蛋白，1.5 亿条预测免费开放",
+      "summary": "Google DeepMind 12 月 10 日发布基于 AlphaFold 3 的 AlphaFold Kinome，预测激酶如何给靶蛋白的特定位点贴磷酸标签、开关其功能——跨物种已知磷酸位点中 95% 以上此前不知道由哪种激酶负责。模型把激酶、全长靶蛋白与化学辅因子一起做 3D 建模，在未见过的人类位点上真激酶通常排进 372 个候选的前 12 名，优于湿实验肽段筛选的前 33 名；与 EMBL-EBI 合作在 AlphaFold 数据库免费放出六个物种逾 1.5 亿条带置信度的预测，供非商业研究。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "category": "研究"
+    },
+    {
+      "title": "黄仁勋防芯片转运新方案：英伟达保留整机所有权，云商只租不买、须披露所有终端用户",
+      "summary": "英伟达 CEO 黄仁勋 12 月 10 日在众议院情报委员会闭门听证的开场陈述中提出端到端合规模式：英伟达向区域云服务商供应完整计算机系统并在整个使用寿命内保留所有权，云商须披露全部终端用户、必要时先取得商务部许可，英伟达还会实地检查，非美国 neocloud 客户须用 Fleet Intelligence 监控 GPU。他称云商无法转售自己不拥有的系统，若该模式早已存在就能防住 Megaspeed 的转运疑云；这是他本月第三次赴国会作证。",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "博通 AI 芯片收入同比暴涨 245% 至 223 亿美元，2027 财年 AI 指引上调至 1,250 亿美元",
+      "summary": "博通 12 月 9 日公布 2026 财年第四季度财报：总收入 354.4 亿美元、同比增长约 97%，其中 AI 半导体收入 223 亿美元、同比增长 245%，占总收入约 63%，定制加速器 XPU 收入同比增长 270%、约占 AI 收入四分之三。公司预计下一季度 AI 半导体收入达 260 亿美元，并把 2027 财年 AI 收入指引从 1,150 亿美元上调至 1,250 亿美元。",
+      "url": "https://www.zacks.com/stock/news/3043972/broadcom-q4-earnings-beat-on-ai-chip-and-software-strength",
+      "source": "Zacks",
+      "category": "实验室"
+    },
+    {
+      "title": "Vercel 年度报告：开放权重模型 11 个月从 7% 涨到 62% 的 token 量，agent 占近九成支出",
+      "summary": "Vercel 12 月 9 日发布 2026 年 AI Gateway 生产指数，基于 2025 年 12 月至 2026 年 11 月付费团队的匿名聚合流量：开放权重模型的 token 占比 11 个月内从 7% 升至 62%，9 月一度超过四分之三；Anthropic、OpenAI 与 Google 合计支出份额从约九成降至六成，agent 工作负载估计占 11 月支出的近九成。中国开放权重模型的支出有 96% 流向总部在美国的推理服务商。数据仅代表 Vercel 网关流量，非全市场。",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "source": "Vercel",
+      "category": "开发者"
+    },
+    {
+      "title": "Meta 开源 Universal Brain Model：一个编码器读五种脑信号，11.3 万小时录音预训练",
+      "summary": "Meta FAIR 12 月 9 日开源 Universal Brain Model，单个 Transformer 编码器经各自的输入层读取 EEG、MEG、颅内 EEG、fMRI 与 fNIRS 五种脑活动记录，在 11.3 万小时录音上以重建被掩码信号与预测刺激预训练，在自家 NeuralBench 的 74 项任务、60 个模型对比中五种设备均居首。已放出 1.6M 到 85M 参数的四个 v0.1 检查点（仅用预训练研究子集训练），308M 大版待发布；代码 MIT 许可，权重为 CC BY-NC 4.0 非商业许可。",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "GitHub",
+      "category": "研究"
+    },
+    {
+      "title": "ACE ROBOTICS 开源 Kairos 3.2：从人类第一视角视频学机器人技能的世界-动作模型",
+      "summary": "ACE ROBOTICS 12 月 9 日发布并开源 Kairos 3.2，称其为首个为物理 agent 原生设计的基础世界-动作模型，可从人类第一视角数据中零样本与上下文学习机器人技能，技术报告称在五项具身智能基准上居首。模型已上 GitHub 与 Hugging Face，技术报告见 arXiv:2612.00978；成绩为该公司自报，尚待独立复现。",
+      "url": "https://www.channelnewsasia.com/media-release/ace-robotics-open-sources-kairos-32-world-action-model-learns-zero-shot-and-in-context-robot-skills-egocentric-human-data-6651461",
+      "source": "Channel News Asia",
+      "category": "开发者"
+    }
+  ]
+}

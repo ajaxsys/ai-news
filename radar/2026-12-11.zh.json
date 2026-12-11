@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "PocketAgents v1.0.0：手机滑动批复多台电脑上的 coding agent，自托管中枢无需厂商中继（12 月 11 日发布）",
+      "summary": "开源的手机遥控台，把 Claude Code、Codex、Antigravity IDE 等多款工具在多台电脑上的会话汇总到一个手机 PWA：滑动批准 shell 命令、按住说话下指令、听取回复播报。各台电脑上的守护进程主动外连自托管的 Hub，无需公网 IP 或端口转发；另有可选的硬件徽章固件，可一键批复。MIT 许可。",
+      "url": "https://github.com/oscarka/pocketagents",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "agent-bridge：让 coding agent 用上你所有电脑，SSH + git bundle 跨机跑测试或交接任务（12 月 7 日上线 Product Hunt）",
+      "summary": "把自己拥有的电脑两两配对后，coding agent 可把对方缺少的提交以 git bundle 经 SSH 送过去，在对方的独立 worktree 里跑构建或测试并读回结果，也能把任务交给对方机器上的 agent 接续。无服务器、无账号、无云端中继，支持 Claude Code、Codex、Gemini CLI、Antigravity 与 Grok Build，另有仅消息模式限制权限；AGPL 开源。",
+      "url": "https://github.com/cruxbitlabs/agent-bridge",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Magnitude：把大模型摊到 GPU、内存与 SSD 上跑，Apple Silicon 也能跑超过内存容量的开源模型（本周登上 GitHub 趋势）",
+      "summary": "Apache-2.0 开源推理引擎，把稀疏 MoE 模型的专家分层存放：常用部分进显存、次常用进系统内存、其余留在 NVMe SSD 并在需要前预取，因此模型不必整体塞进显存。下载模型时按本机芯片自动调优内核，并为并发 agent 做 KV 内存弹性与共享前缀缓存；可一键连接 Codex、Claude Code、OpenCode 等工具，也提供 OpenAI 兼容 API。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

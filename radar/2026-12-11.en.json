@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "PocketAgents v1.0.0: swipe-approve coding agents across your computers from your phone, with a self-hosted hub and no vendor relay (released December 11)",
+      "summary": "An open-source phone remote that gathers Claude Code, Codex, Antigravity IDE and other tools' sessions across multiple computers into one mobile PWA: swipe to approve shell commands, hold to talk, and listen to replies. A daemon on each computer connects outbound to your self-hosted hub, so no public IP or port forwarding is needed; optional hardware-badge firmware adds one-tap approvals. MIT licensed.",
+      "url": "https://github.com/oscarka/pocketagents",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "agent-bridge: let your coding agent use all your computers over SSH and git bundles (launched on Product Hunt December 7)",
+      "summary": "Pair two computers you own and your coding agent can send the commits the other machine is missing as git bundles over SSH, run builds or tests in its own worktree there and read back the result, or hand a task to the agent on that machine. No server, account or cloud relay; works with Claude Code, Codex, Gemini CLI, Antigravity and Grok Build, with a messages-only mode for tighter limits. AGPL open source.",
+      "url": "https://github.com/cruxbitlabs/agent-bridge",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Magnitude: spread large models across GPU, RAM and SSD so Apple Silicon can run open models bigger than memory (on GitHub Trending this week)",
+      "summary": "An Apache-2.0 inference engine that tiers a sparse MoE model's experts: the most used in VRAM, the next tier in system RAM and the rest on NVMe SSD, prefetched before they are needed, so the whole model need not fit in VRAM. It auto-tunes kernels for your exact chip when a model downloads and adds flexible KV memory with shared prefix caches for concurrent agents; one click connects Codex, Claude Code, OpenCode and others, with an OpenAI-compatible API besides.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

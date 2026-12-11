@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "title": "PocketAgents v1.0.0：スマートフォンのスワイプで複数台のコンピュータ上のコーディングエージェントを承認、自前ホストの中継で事業者サーバー不要（12月11日公開）",
+      "summary": "Claude Code、Codex、Antigravity IDE など複数ツールのセッションを、複数台のコンピュータから一つのモバイル PWA に集約するオープンソースのリモコンです。シェルコマンドはスワイプで承認し、長押しで音声指示、返信の読み上げも可能です。各コンピュータのデーモンが自前ホストの Hub へ外向きに接続するため、公開 IP やポート転送は不要で、任意のハードウェアバッジ用ファームウェアによるワンタップ承認にも対応します。MIT ライセンスです。",
+      "url": "https://github.com/oscarka/pocketagents",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "agent-bridge：SSH と git bundle で、コーディングエージェントに所有する全コンピュータを使わせる（12月7日に Product Hunt へ登場）",
+      "summary": "所有するコンピュータ同士をペアリングすると、相手に不足しているコミットを git bundle として SSH 経由で送り、相手側の独立した worktree でビルドやテストを実行して結果を読み戻したり、相手のマシン上のエージェントへタスクを引き継いだりできます。サーバーもアカウントもクラウド中継も不要で、Claude Code、Codex、Gemini CLI、Antigravity、Grok Build に対応し、権限を絞るメッセージ専用モードもあります。AGPL のオープンソースです。",
+      "url": "https://github.com/cruxbitlabs/agent-bridge",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Magnitude：大規模モデルを GPU・メモリ・SSD に分散し、Apple Silicon でもメモリ容量を超えるオープンモデルを実行（今週 GitHub Trending 入り）",
+      "summary": "Apache-2.0 の推論エンジンで、スパース MoE モデルのエキスパートを階層化します。頻用分は VRAM、次点はシステムメモリ、残りは NVMe SSD に置いて必要前にプリフェッチするため、モデル全体を VRAM に収める必要がありません。モデル取得時に搭載チップへ合わせてカーネルを自動調整し、並行エージェント向けに KV メモリの伸縮と共有プレフィックスキャッシュも備えます。Codex、Claude Code、OpenCode などへワンクリック接続でき、OpenAI 互換 API も提供します。",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Hermes Agent v1.0.0：远程或云端 agent 经你批准后，可操作你自己电脑（12 月 8 日发布）",
+      "summary": "Nous Research 的开源 agent 发布 1.0 版：当 agent 跑在云端机器、SSH 主机或远程地址上时，可在桌面应用打开的那台电脑上执行终端命令、读写文件并操作屏幕。该能力默认关闭，开启后可选择每次询问（允许一次／本对话允许／拒绝）或始终允许，危险命令审批仍然生效。",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Devin Bots 接入 Outposts：云端常驻 Bot 把子会话派到你自己的机器上（12 月 11 日公布）",
+      "summary": "Cognition 的常驻 Devin Bot 现在可使用 Outposts：在笔记本、GPU 机器或容器上运行 worker，它主动外连 Devin Cloud 领取命名队列中的会话，规划留在云端，命令、文件编辑与仓库访问在自有机器上执行，无需开放入站端口。官方文档提供 worker 的安装与启动流程。",
+      "url": "https://docs.devin.ai/cloud/outposts/quickstart",
+      "source": "Devin Docs",
+      "outside": false
+    },
+    {
+      "title": "RemoHop：单文件点对点远程控制，内置 MCP 与限时限权授权（12 月 9 日更新）",
+      "summary": "开源的点对点远程控制工具，一个 Go 静态二进制同时充当客户端、被控端守护进程、中继介绍服务器、浏览器网关与 MCP 服务器。机器主人可给 AI agent 发放有范围、会过期的授权，限定可运行的命令、可读的目录与有效时长，并可要求审批与记录；AGPL-3.0 许可。",
+      "url": "https://github.com/readori/RemoHop",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

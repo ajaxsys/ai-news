@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Hermes Agent v1.0.0: a remote or cloud agent can work on your own computer, only with your approval (released December 8)",
+      "summary": "Nous Research's open-source agent reached 1.0: when the agent runs on a cloud machine, an SSH host or a remote URL, it can run terminal commands, read and edit files, and drive the screen on the computer where the Desktop app is open. The feature is off by default; once enabled you can choose Ask every time (allow once, allow for this chat, or deny) or Always allow, and dangerous-command approvals still apply.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Devin Bots gain Outposts: an always-on cloud Bot dispatches child sessions to machines you own (announced December 11)",
+      "summary": "Cognition's always-on Devin Bots can now use Outposts: run a worker on a laptop, GPU box or container and it dials out to Devin Cloud to claim sessions from a named queue. Planning stays in the cloud while commands, file edits and repository access run on your own machine, with no inbound ports to open. The official docs cover installing and starting the worker.",
+      "url": "https://docs.devin.ai/cloud/outposts/quickstart",
+      "source": "Devin Docs",
+      "outside": false
+    },
+    {
+      "title": "RemoHop: peer-to-peer remote control in one binary, with built-in MCP and scoped, expiring grants (updated December 9)",
+      "summary": "An open-source peer-to-peer remote-control tool whose single static Go binary is the client, the host daemon, the rendezvous server, a browser gateway and an MCP server. The machine's owner can hand an AI agent a scoped, expiring grant that limits which commands may run, which folders may be read and for how long, with optional approval and recording; AGPL-3.0 licensed.",
+      "url": "https://github.com/readori/RemoHop",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

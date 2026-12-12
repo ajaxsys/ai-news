@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Hermes Agent v1.0.0：リモート／クラウド上のエージェントが、承認を得て自分のコンピューターを操作できる（12月8日公開）",
+      "summary": "Nous Research のオープンソース・エージェントが 1.0 に到達しました。クラウドマシン、SSH ホスト、リモート URL 上で動くエージェントが、デスクトップアプリを開いているコンピューターでターミナルコマンドの実行、ファイルの読み書き、画面操作を行えます。既定では無効で、有効化後は「毎回確認する」（1回だけ許可／このチャットで許可／拒否）か「常に許可」を選べ、危険なコマンドの承認も引き続き適用されます。",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Devin Bots が Outposts に対応：常駐するクラウド Bot が子セッションを自分のマシンへ割り当てる（12月11日発表）",
+      "summary": "Cognition の常駐 Devin Bot が Outposts を使えるようになりました。ノートパソコン、GPU マシン、コンテナ上で worker を動かすと、Devin Cloud へ外向きに接続して名前付きキューのセッションを受け取ります。計画はクラウドに残り、コマンド実行、ファイル編集、リポジトリへのアクセスは自分のマシン上で行われ、受信ポートを開く必要はありません。公式ドキュメントに worker の導入と起動手順があります。",
+      "url": "https://docs.devin.ai/cloud/outposts/quickstart",
+      "source": "Devin Docs",
+      "outside": false
+    },
+    {
+      "title": "RemoHop：単一バイナリのピアツーピア遠隔操作、MCP 内蔵で権限と期限を絞った許可を発行できる（12月9日更新）",
+      "summary": "オープンソースのピアツーピア遠隔操作ツールで、単一の Go 静的バイナリがクライアント、ホスト側デーモン、仲介サーバー、ブラウザゲートウェイ、MCP サーバーを兼ねます。マシンの所有者は AI エージェントに対し、実行できるコマンド、読めるフォルダー、有効期間を制限した期限付きの許可を渡せ、承認や記録の要求も設定できます。AGPL-3.0 ライセンスです。",
+      "url": "https://github.com/readori/RemoHop",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

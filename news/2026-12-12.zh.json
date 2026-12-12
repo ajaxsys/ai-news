@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "edition": 59,
+  "items": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 Astra：原生听懂音频视频，persistent mode 可连跑一天以上，API 价格不变",
+      "summary": "OpenAI 12 月 11 日发布新旗舰 GPT-6.3 Astra，向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户滚动开放，API 型号 gpt-6.3-astra。Astra 系列首次原生感知声音与运动：音频直接以 token 处理、视频帧联合编码，模型可自行回看长视频的几秒或重听一段对话；Codex 与 Responses API 新增 persistent mode，单次请求可独立工作数小时、有时超过一天，反复质疑假设并迭代。API 价格与 GPT-6.2 Astra 相同，输入每百万 token 8 美元、缓存输入 0.40 美元、输出 40 美元，Plus/Pro/Business 用量增至 3 倍，API 速度提升 25%；Terminal-Bench 4.1 得 67.3%，每任务成本约 4.40 美元，OpenAI 称约为 Claude Fable 5.2 的十分之一。",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "source": "OpenAI",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 把自动 AI 研发风险从「低」升至「不确定」，下一代前沿模型预训练推迟到 2027 年 1 月",
+      "summary": "Anthropic 12 月 10 日发布 8 月风险报告的两份更新：未公开的内部模型 Model 7 已越过其责任扩展政策中「关键领域自动研发」门槛，自动 AI 研发的灾难性风险评级由「低」上调为「不确定」；失准风险仍为「低」，但较 8 月上升。公司称 Model 7 远强于 8 月报告覆盖的模型、且不计划公开发布；下一代前沿基础模型的预训练由原定 2026 年 11 月推迟至少六周至 2027 年 1 月，以加强模型权重安全与对齐，100 多名技术人员转投对齐与安全，并试行新前沿模型用于能力研究前先等待 14 天。",
+      "url": "https://www.thinkfacility.com/blog/anthropic-ai-rd-risk-uncertain-risk-report-update/",
+      "source": "Think Facility",
+      "category": "实验室"
+    },
+    {
+      "title": "Meta 12 月 14 日起把第三方 AI agent 赶出 WhatsApp：估值 100 亿美元的 Instinct 首当其冲，欧洲、巴西、土耳其除外",
+      "summary": "Meta 将于 12 月 14 日起禁止通用 AI 助手使用 WhatsApp Business API，估值 100 亿美元的个人 agent Instinct 在美国及多数国家被切断，仅在监管机构介入的欧洲、巴西与土耳其保留；融资逾 900 万美元的 Twin 也收到同样的清退通知。Instinct 已紧急上线 Android 应用、iOS 早期版与美国 RCS 短信通道，另有 Telegram 与 Signal。英国竞争与市场管理局 12 月 9 日已立案调查 Meta 是否滥用支配地位，一边封杀竞品 agent、一边给自家 Muse 突出入口；Muse 下载量已逾 3,500 万、日活约 690 万。",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+      "source": "PYMNTS",
+      "category": "实验室"
+    },
+    {
+      "title": "DeepMind CANOS-PST 与 CANOS-Switch：毫秒级给电网绕开拥堵，仿真中线路过载削减 31% 与 21%",
+      "summary": "Google DeepMind 12 月 11 日发布两个物理约束的电网模型 CANOS-PST 与 CANOS-Switch，分别设定移相变压器与变电站开关，在毫秒级找出绕开拥堵线路的输电路径，无需靠昂贵地增减发电出力。美国电网拥堵成本 2025 年逾 170 亿美元、欧洲 2024 年约 89 亿欧元；在逾千座变电站的合成网络仿真中，CANOS-PST 把总线路过载削减 31%、与传统优化器相当但快 2–3 个数量级，CANOS-Switch 在 15 个开关的网络中削减 21%，约为快速近似求解器 10% 的两倍。两模型目前仍分别控制两类设备，离真实调度室部署还需专家评估与离线验证。",
+      "url": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+      "source": "Silicon Report",
+      "category": "研究"
+    },
+    {
+      "title": "Black Forest Labs 九位数收购 mimic robotics：FLUX 团队杀入工厂机器人，称欧洲最大机器人初创收购",
+      "summary": "FLUX 图像与视频模型背后的德国实验室 Black Forest Labs 12 月 10 日宣布以九位数金额（具体未披露）收购苏黎世全栈机器人学习公司 mimic robotics，称这是欧洲迄今最大的机器人初创收购。mimic 由 ETH Zurich 研究者 2024 年创办，60 多名员工（含 DeepMind 与 Tesla Optimus 背景的工程师）将组建 Black Forest Labs Robotics，苏黎世成为其第三个据点、总人数升至 175 人以上；双方 7 月已合作发布在 Audi 工厂测试的世界-动作模型 FLUX-mimic，此次收购把合作变成所有权。",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "source": "Black Forest Labs",
+      "category": "实验室"
+    },
+    {
+      "title": "Nscale 暂停西弗吉尼亚 8GW 数据中心：Anthropic 最高 450 亿美元的算力大单卡在融资上",
+      "summary": "英伟达支持的 neocloud Nscale 12 月 10 日宣布对其西弗吉尼亚 Monarch Compute Campus 开始「有序降速」、施工将临时暂停，原因是项目融资尚未落实，希望 2027 年第一季度关闭新融资；原定的假期停工很可能延入 2027 年。该园区规划最高 8 吉瓦，首期 1.38 吉瓦中约三分之一原定供给 Anthropic，Anthropic 曾表示将花最高 450 亿美元使用托管在那里的英伟达芯片。",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "GitHub Copilot 程序化工具调用公开预览：模型写一小段 JavaScript 串起工具链，不再每步回一趟模型",
+      "summary": "GitHub 12 月 10 日把 Copilot 的 programmatic tool calling 放入公开预览，覆盖 Copilot CLI、Copilot 应用、VS Code 与 Copilot SDK，默认关闭、需手动开启。开启后模型可写一小段 JavaScript，经 run_program 工具在本地受限运行时中串联依赖调用、循环处理、过滤大输出，只把最终结果返回上下文，以减少往返次数、延迟与 token 消耗；该运行时无直接文件系统、网络或 shell 访问，每个嵌套调用仍走原有权限提示、钩子与沙盒设置。GitHub 未公布延迟或省 token 的实测数字。",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 与 Ligo 发布 CryoAnalysisBench：GPT-6.2 Astra 自己写 GPU 代码重建分子结构，简单样本逼近专家",
+      "summary": "OpenAI 与 Ligo Biosciences 12 月 10 日发布冷冻电镜基准 CryoAnalysisBench，共 100 项任务（50 项密度图重建、30 项原子模型搭建、10 项从原始显微电影到模型的端到端流程、10 项局部分辨率改进），以专家结构为标准答案。GPT-6.2 Astra 在无网络、不用 RELION 与 Coot 等专业软件的隔离环境中自己写 GPU 代码做运动校正、分类与精修，三个标准样本的分辨率与已存档专家结果相差在 0.1 埃以内，逾八成复合物的骨架与存档结构高度吻合；但小型与不对称复合物上表现骤降，早期错误判断会一路带偏后续分析，基准与成绩均为 OpenAI 与合作方自测、尚未经同行评审。",
+      "url": "https://onthewire.ai/article/openai-and-ligo-biosciences-build-a-100-task-cryo-em-benchmark-and-openai-says-g",
+      "source": "On The Wire",
+      "category": "研究"
+    }
+  ]
+}

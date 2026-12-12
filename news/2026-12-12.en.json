@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "edition": 59,
+  "items": [
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra: Native Audio and Video Understanding, a Persistent Mode That Can Run for Over a Day, and Unchanged API Pricing",
+      "summary": "OpenAI released its new flagship GPT-6.3 Astra on December 11, rolling out to ChatGPT and Codex users on Plus, Pro, Business, Edu and Enterprise plans, with the API model named gpt-6.3-astra. For the first time an Astra model perceives sound and motion natively: audio is processed directly as tokens, video frames are encoded together, and the model can revisit a few seconds of a long video or re-listen to an exchange on its own. A new persistent mode in Codex and the Responses API lets a single request work independently for hours, sometimes more than a day, questioning its assumptions and iterating. API pricing is unchanged from GPT-6.2 Astra at $8 per million input tokens, $0.40 cached input and $40 output; Plus, Pro and Business users get 3x the usage and API serving is 25% faster. It scores 67.3% on Terminal-Bench 4.1 at about $4.40 per task, which OpenAI puts at roughly one-tenth of Claude Fable 5.2's cost.",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "source": "OpenAI",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Raises Automated AI R&D Risk from Low to Uncertain and Delays Next Frontier Pretraining to January 2027",
+      "summary": "Anthropic published two updates to its August Risk Report on December 10: its unreleased internal Model 7 has crossed the Responsible Scaling Policy threshold for automated R&D in key domains, and the catastrophic risk from automated AI research is raised from low to uncertain; misalignment risk stays low but has increased since August. The company says Model 7 is substantially more capable than the models the August report covered and is not planned for public deployment. Pretraining of the next frontier base model is delayed at least six weeks, from November 2026 to January 2027, to strengthen model-weight security and alignment, with more than 100 additional technical staff reassigned to alignment and security and a trial 14-day wait before new frontier models are used for capabilities research.",
+      "url": "https://www.thinkfacility.com/blog/anthropic-ai-rd-risk-uncertain-risk-report-update/",
+      "source": "Think Facility",
+      "category": "Labs"
+    },
+    {
+      "title": "Meta Boots Third-Party AI Agents from WhatsApp on December 14: $10 Billion Instinct Is First Out, Except in Europe, Brazil and Turkey",
+      "summary": "Meta will bar general-purpose AI assistants from the WhatsApp Business API starting December 14, cutting off the $10 billion-valued personal agent Instinct in the United States and most other countries; it stays available only in Europe, Brazil and Turkey, where regulators intervened. Twin, which has raised more than $9 million, received the same removal notice. Instinct has rushed out an Android app, an early iOS version and U.S. RCS messaging, alongside Telegram and Signal. The UK Competition and Markets Authority opened an investigation on December 9 into whether Meta is abusing a dominant position by blocking rival agents while giving its own Muse prominent access; Muse has passed 35 million downloads with about 6.9 million daily active users.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+      "source": "PYMNTS",
+      "category": "Labs"
+    },
+    {
+      "title": "DeepMind's CANOS-PST and CANOS-Switch Reroute Power Around Grid Congestion in Milliseconds, Cutting Simulated Line Overloads by 31% and 21%",
+      "summary": "Google DeepMind introduced two physics-constrained grid models on December 11, CANOS-PST and CANOS-Switch, which set phase-shifting transformers and substation switches respectively to find routes around congested lines in milliseconds, without costly changes to generation output. U.S. grid congestion cost more than $17 billion in 2025 and Europe's congestion management an estimated €8.9 billion in 2024. In simulations on synthetic networks with over a thousand substations, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer while running two to three orders of magnitude faster, and CANOS-Switch cut overloads by 21% on a network with 15 switches, about double a fast approximate solver's 10%. The models still control the two equipment types separately, and live control-room deployment requires expert evaluation and offline validation first.",
+      "url": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+      "source": "Silicon Report",
+      "category": "Research"
+    },
+    {
+      "title": "Black Forest Labs Acquires mimic robotics in a Nine-Figure Deal: the FLUX Team Moves into Factory Robots in What It Calls Europe's Largest Robotics-Startup Acquisition",
+      "summary": "Black Forest Labs, the German lab behind the FLUX image and video models, announced on December 10 that it has acquired Zurich-based full-stack robot-learning company mimic robotics in a nine-figure deal (exact price undisclosed), calling it the largest acquisition of a robotics startup in Europe to date. Founded in 2024 by ETH Zurich researchers, mimic's 60-plus employees — including engineers from DeepMind and Tesla's Optimus program — will form Black Forest Labs Robotics, with Zurich becoming the company's third hub and total headcount rising above 175. The two had already partnered in July on FLUX-mimic, a world-action model tested at Audi; the acquisition turns that partnership into ownership.",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "source": "Black Forest Labs",
+      "category": "Labs"
+    },
+    {
+      "title": "Nscale Pauses Its 8-Gigawatt West Virginia Data Center: Anthropic's Up-to-$45-Billion Compute Deal Is Stuck on Financing",
+      "summary": "Nvidia-backed neocloud Nscale said on December 10 it is beginning a managed ramp-down at its Monarch Compute Campus in West Virginia, with construction expected to pause temporarily because project financing is not yet secured; it hopes to close new financing in the first quarter of 2027, and a planned holiday pause now looks likely to extend into 2027. The campus is planned for up to 8 gigawatts, with about a third of the initial 1.38 gigawatts slated for Anthropic, which has said it would spend up to $45 billion to use Nvidia chips hosted there.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Programmatic Tool Calling in GitHub Copilot Enters Public Preview: the Model Writes a Short JavaScript Program to Chain Tools Instead of Returning After Every Step",
+      "summary": "GitHub put programmatic tool calling in Copilot into public preview on December 10 across the Copilot CLI, the Copilot app, VS Code and the Copilot SDK; it is off by default and must be enabled manually. When enabled, the model writes a short JavaScript program that runs through the run_program tool in a restricted local runtime to chain dependent calls, loop over items and filter large outputs, returning only the final result to context to cut round trips, latency and token spend. The runtime has no direct filesystem, network or shell access, and every nested call still passes through existing permission prompts, hooks and sandbox settings. GitHub published no measured latency or token-savings figures.",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub",
+      "category": "Developers"
+    },
+    {
+      "title": "OpenAI and Ligo Release CryoAnalysisBench: GPT-6.2 Astra Writes Its Own GPU Code to Reconstruct Molecular Structures and Approaches Experts on Simpler Specimens",
+      "summary": "OpenAI and Ligo Biosciences released the cryo-EM benchmark CryoAnalysisBench on December 10: 100 tasks (50 map reconstructions, 30 atomic model builds, 10 end-to-end runs from raw microscope movies to a model, and 10 local-resolution improvements) graded against expert-built structures. In isolated environments with no internet and no specialist software such as RELION or Coot, GPT-6.2 Astra wrote its own GPU code for motion correction, classification and refinement, landing within 0.1 angstroms of the deposited expert resolutions on three standard specimens and closely matching the deposited backbone in over 80% of complexes. Performance drops sharply on small and asymmetric complexes, where early wrong decisions cascade through the rest of the analysis; the benchmark and scores are OpenAI's and its partner's own evaluations, not yet peer-reviewed.",
+      "url": "https://onthewire.ai/article/openai-and-ligo-biosciences-build-a-100-task-cryo-em-benchmark-and-openai-says-g",
+      "source": "On The Wire",
+      "category": "Research"
+    }
+  ]
+}

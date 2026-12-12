@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "edition": 59,
+  "items": [
+    {
+      "title": "OpenAI、GPT-6.3 Astra を発表：音声と動画をネイティブに理解、persistent mode は 1 日以上連続稼働可能、API 価格は据え置き",
+      "summary": "OpenAI は 12 月 11 日、新フラッグシップ GPT-6.3 Astra を発表し、ChatGPT と Codex の Plus、Pro、Business、Edu、Enterprise ユーザーへ順次展開、API モデル名は gpt-6.3-astra だ。Astra 系として初めて音と動きをネイティブに知覚する。音声は直接トークンとして処理され、動画フレームはまとめて符号化され、モデルは長時間動画の数秒を見直したり、会話の一部を聞き直したりできる。Codex と Responses API の新機能 persistent mode では、1 回のリクエストが数時間、ときには 1 日以上独立して作業し、前提を疑いながら反復する。API 価格は GPT-6.2 Astra と同じで、入力 100 万トークンあたり 8 ドル、キャッシュ入力 0.40 ドル、出力 40 ドル。Plus、Pro、Business の利用枠は 3 倍、API 速度は 25% 向上した。Terminal-Bench 4.1 は 67.3% で、タスクあたりコストは約 4.40 ドル、OpenAI によれば Claude Fable 5.2 の約 10 分の 1 だ。",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "source": "OpenAI",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、自動 AI 研究開発のリスクを「低」から「不確実」に引き上げ、次世代フロンティアモデルの事前学習を 2027 年 1 月に延期",
+      "summary": "Anthropic は 12 月 10 日、8 月のリスク報告書に対する 2 本の更新を発表した。未公開の内部モデル Model 7 が責任あるスケーリング方針における「主要領域での自動研究開発」の閾値を超え、自動 AI 研究による破滅的リスクの評価は「低」から「不確実」に引き上げられた。不整合リスクは「低」のままだが、8 月より上昇している。同社は Model 7 が 8 月の報告書で対象としたモデルより大幅に高性能で、一般公開の予定はないとしている。次世代フロンティア基盤モデルの事前学習は、当初の 2026 年 11 月から少なくとも 6 週間遅らせて 2027 年 1 月とし、モデルの重みのセキュリティとアラインメントを強化する。技術スタッフ 100 名以上がアラインメントとセキュリティに再配置され、新しいフロンティアモデルを能力研究に使う前に 14 日間待つ措置も試行される。",
+      "url": "https://www.thinkfacility.com/blog/anthropic-ai-rd-risk-uncertain-risk-report-update/",
+      "source": "Think Facility",
+      "category": "ラボ"
+    },
+    {
+      "title": "Meta、12 月 14 日からサードパーティ製 AI エージェントを WhatsApp から排除：評価額 100 億ドルの Instinct が先頭、欧州・ブラジル・トルコは除く",
+      "summary": "Meta は 12 月 14 日から汎用 AI アシスタントの WhatsApp Business API 利用を禁止し、評価額 100 億ドルのパーソナルエージェント Instinct は米国と大半の国で遮断される。規制当局が介入した欧州、ブラジル、トルコでのみ存続する。900 万ドル超を調達した Twin も同じ撤去通知を受けた。Instinct は Android アプリ、iOS 早期版、米国の RCS メッセージングを急遽投入し、Telegram と Signal でも提供する。英競争・市場庁は 12 月 9 日、Meta が競合エージェントを封じながら自社の Muse に目立つ入口を与えていることが支配的地位の濫用にあたるか調査を開始した。Muse のダウンロードは 3,500 万を超え、デイリーアクティブユーザーは約 690 万人だ。",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
+      "source": "PYMNTS",
+      "category": "ラボ"
+    },
+    {
+      "title": "DeepMind の CANOS-PST と CANOS-Switch：ミリ秒で電力網の混雑を回避、シミュレーションで線路過負荷を 31% と 21% 削減",
+      "summary": "Google DeepMind は 12 月 11 日、物理制約付きの電力網モデル CANOS-PST と CANOS-Switch を発表した。それぞれ移相変圧器と変電所スイッチを設定し、高コストな発電出力の調整に頼らず、ミリ秒単位で混雑線路を回避する送電経路を見つける。米国の電力網混雑コストは 2025 年に 170 億ドル超、欧州の混雑管理コストは 2024 年に約 89 億ユーロだった。1,000 か所以上の変電所を持つ合成ネットワークのシミュレーションでは、CANOS-PST が線路過負荷の合計を 31% 削減し、従来の最適化手法に匹敵しながら 2〜3 桁高速だった。CANOS-Switch はスイッチ 15 基のネットワークで過負荷を 21% 削減し、高速な近似ソルバーの 10% の約 2 倍だった。両モデルは現在 2 種類の設備を別々に制御しており、実際の制御室への導入には専門家の評価とオフライン検証が先に必要だ。",
+      "url": "https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion",
+      "source": "Silicon Report",
+      "category": "研究"
+    },
+    {
+      "title": "Black Forest Labs、mimic robotics を 9 桁の金額で買収：FLUX チームが工場ロボットに進出、欧州最大のロボティクススタートアップ買収と主張",
+      "summary": "FLUX 画像・動画モデルの背後にあるドイツの研究所 Black Forest Labs は 12 月 10 日、チューリッヒのフルスタック・ロボット学習企業 mimic robotics を 9 桁の金額（正確な価格は非公開）で買収したと発表し、欧州でこれまで最大のロボティクススタートアップ買収だと述べた。mimic は ETH Zurich の研究者が 2024 年に創業し、DeepMind や Tesla Optimus 出身のエンジニアを含む 60 名以上の従業員が Black Forest Labs Robotics を構成する。チューリッヒは同社 3 か所目の拠点となり、総人数は 175 名を超える。両社は 7 月に Audi 工場で試験された世界・行動モデル FLUX-mimic で既に提携しており、今回の買収で提携が所有に変わる。",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "source": "Black Forest Labs",
+      "category": "ラボ"
+    },
+    {
+      "title": "Nscale、西バージニアの 8GW データセンターを一時停止：Anthropic の最大 450 億ドルの計算資源契約が資金調達で停滞",
+      "summary": "NVIDIA が支援するネオクラウド Nscale は 12 月 10 日、西バージニア州の Monarch Compute Campus で「管理された減速」を開始し、プロジェクト融資がまだ確保できていないため工事が一時停止する見通しだと発表した。2027 年第 1 四半期の新規融資完了を目指しており、予定されていた休暇期間の停止は 2027 年まで延びそうだ。同キャンパスは最大 8 ギガワットを計画し、初期 1.38 ギガワットの約 3 分の 1 が Anthropic 向けで、Anthropic はそこでホストされる NVIDIA チップの利用に最大 450 億ドルを投じるとしていた。",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "GitHub Copilot のプログラム的ツール呼び出しがパブリックプレビューに：モデルが短い JavaScript を書いてツールを連結し、毎ステップ戻らなくて済む",
+      "summary": "GitHub は 12 月 10 日、Copilot のプログラム的ツール呼び出し（programmatic tool calling）を Copilot CLI、Copilot アプリ、VS Code、Copilot SDK でパブリックプレビューにした。デフォルトでは無効で、手動で有効化する必要がある。有効にすると、モデルは短い JavaScript プログラムを書き、run_program ツール経由でローカルの制限付きランタイムで実行して、依存する呼び出しの連結、項目のループ処理、大きな出力のフィルタリングを行い、最終結果だけをコンテキストに返すことで、往復回数、遅延、トークン消費を減らす。ランタイムにはファイルシステム、ネットワーク、シェルへの直接アクセスはなく、入れ子の呼び出しもすべて既存の権限プロンプト、フック、サンドボックス設定を通る。GitHub は遅延やトークン節約の実測値を公表していない。",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI と Ligo、CryoAnalysisBench を発表：GPT-6.2 Astra が自ら GPU コードを書いて分子構造を再構成し、単純な試料では専門家に迫る",
+      "summary": "OpenAI と Ligo Biosciences は 12 月 10 日、クライオ電子顕微鏡ベンチマーク CryoAnalysisBench を発表した。密度マップ再構成 50 件、原子モデル構築 30 件、生の顕微鏡ムービーからモデルまでのエンドツーエンド 10 件、局所分解能改善 10 件の計 100 タスクで、専門家の構造を正解とする。GPT-6.2 Astra は、インターネットなし、RELION や Coot などの専門ソフトウェアなしの隔離環境で、動き補正、分類、精密化のための GPU コードを自ら書き、3 つの標準試料で登録済み専門家の分解能と 0.1 オングストローム以内に収まり、複合体の 8 割超で主鎖が登録構造と高度に一致した。ただし小型で非対称な複合体では性能が急落し、初期の誤判断がその後の解析全体を狂わせる。ベンチマークと成績はいずれも OpenAI と提携先の自己評価で、査読はまだだ。",
+      "url": "https://onthewire.ai/article/openai-and-ligo-biosciences-build-a-100-task-cryo-em-benchmark-and-openai-says-g",
+      "source": "On The Wire",
+      "category": "研究"
+    }
+  ]
+}

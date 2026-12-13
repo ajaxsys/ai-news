@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Redstart：Tailscale 経由でブラウザや Android スマートフォンからローカルのコーディングエージェントを操作、agy の ACP モードにも対応（12月9日に Hacker News 掲載）",
+      "summary": "Rust 製のオープンソース（MIT）で、Tailscale ネイティブな ACP ホストサーバーです。redstart-server はループバックにバインドして tailscale serve の背後で動き、agy acp など任意の stdio ACP エージェントをホストします。スマートフォンやブラウザを閉じても実行中のタスクは止まりません。Web UI と Android クライアント（Google Play クローズドベータ）を備え、プッシュ・トゥ・トークと音声返答に対応し、第三者リレーは使いません。",
+      "url": "https://github.com/bradwestness/redstart",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Glass 0.22–0.23：オープンソースのリモートデスクトップがエージェント向け MCP チャネルを開設、エージェントリンクでどのネットワークからでも自分のコンピューターに到達（12月9〜12日公開）",
+      "summary": "無料・オープンソース（MIT）の低遅延リモートデスクトップで、ブラウザから macOS、Windows、Linux を操作できます。glass mcp は tailnet 内の各マシンの画面、ポインター、キーボードを Claude Code などの MCP クライアントに渡し、利用者は様子を見ながら一時停止や危険な操作の承認ができます。12月9日にはエージェントリンクが追加され、Tailscale やトークンなしで WebRTC 経由でコンピューターに接続できるようになりました。12日の 0.23.0 では glass tunnel のポート転送も加わりました。",
+      "url": "https://github.com/Ntarasiuk/glass",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Splash 1.8.0：Apple Silicon 向けローカル推論エンジン、モデルごとに専用のドラフトモデルと Metal カーネルを用意（12月9日公開）",
+      "summary": "Inco AI のオープンソース（Apache-2.0）ローカル推論エンジンで、Apple Silicon の Mac 専用です。DFlash 2 の推測デコード、モデルの形状に合わせた手書き Metal カーネル、自動メモリ計画を組み合わせ、コーディングエージェントが直接使える OpenAI／Anthropic 互換 API を提供します。1.8.0 は Qwen4 のエージェントデコード高速化と 4-bit KV キャッシュが中心で、デスクトップアプリには M3 以降のチップと macOS 26.4 以降が必要です。",
+      "url": "https://github.com/incoai/splash",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

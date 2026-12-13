@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Redstart: drive local coding agents from a browser or Android phone over Tailscale, including agy's ACP mode (Show HN, December 9)",
+      "summary": "An open-source, Tailscale-native ACP host server in Rust (MIT): redstart-server binds to loopback behind tailscale serve and hosts any stdio ACP agent such as agy acp, supervising runs so closing your phone or browser does not kill them. It ships a web UI and an Android client (Google Play closed beta) with push-to-talk and spoken replies, and no third-party relays.",
+      "url": "https://github.com/bradwestness/redstart",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Glass 0.22–0.23: open-source remote desktop opens an MCP channel for agents, with agent links that reach your computer from any network (released December 9–12)",
+      "summary": "A free, open-source (MIT) low-latency remote desktop for macOS, Windows and Linux from any browser; glass mcp hands Claude Code or any MCP client the screens, pointer and keyboard of your tailnet machines while you watch, pause and approve risky actions. December 9 added agent links, letting an agent reach your computer over WebRTC with no Tailscale or token; 0.23.0 on December 12 added glass tunnel port forwarding.",
+      "url": "https://github.com/Ntarasiuk/glass",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Splash 1.8.0: a local inference engine for Apple Silicon, with a dedicated draft model and Metal kernels per model (released December 9)",
+      "summary": "Inco AI's open-source (Apache-2.0) local inference engine for Apple silicon Macs only: DFlash 2 speculative decoding, hand-tuned Metal kernels for each model's shapes, and automatic memory planning, serving OpenAI- and Anthropic-compatible APIs that coding agents can use directly. Version 1.8.0 focuses on faster Qwen4 agent decode and a 4-bit KV cache; the desktop app needs an M3 or newer chip and macOS 26.4 or later.",
+      "url": "https://github.com/incoai/splash",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "title": "Redstart：经 Tailscale 用浏览器或安卓手机指挥本机 coding agent，支持 agy 的 ACP 模式（12 月 9 日登 Hacker News）",
+      "summary": "开源的 Tailscale 原生 ACP 宿主服务器（Rust，MIT）：redstart-server 绑在本机回环、经 tailscale serve 对外，托管 agy acp 等任意 stdio ACP agent，关掉手机或浏览器也不会杀掉正在跑的任务。配网页界面与安卓客户端（Google Play 封闭测试），带按住说话与语音播报，不经第三方中继。",
+      "url": "https://github.com/bradwestness/redstart",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Glass 0.22–0.23：开源远程桌面给 agent 开 MCP 通道，agent 链接可跨网络抵达你的电脑（12 月 9–12 日发版）",
+      "summary": "免费开源（MIT）的低延迟远程桌面，浏览器即可操控 Mac、Windows 与 Linux；glass mcp 把 tailnet 内各台机器的屏幕、指针与键盘交给 Claude Code 等 MCP 客户端，你可全程观看、暂停并批复高风险动作。12 月 9 日新增 agent 链接：agent 无需 Tailscale 即可经 WebRTC 连上你的电脑；12 日的 0.23.0 又加了 glass tunnel 端口转发。",
+      "url": "https://github.com/Ntarasiuk/glass",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Splash 1.8.0：Apple Silicon 本地推理引擎，为每个模型配专属草稿模型与 Metal 内核（12 月 9 日发布）",
+      "summary": "Inco AI 开源（Apache-2.0）的本地推理引擎，只跑 Apple Silicon Mac：DFlash 2 推测解码 + 针对模型形状手写的 Metal 内核 + 自动内存规划，对外提供 OpenAI 与 Anthropic 兼容 API，可直接喂 coding agent。1.8.0 主打 Qwen4 的 agent 解码提速与 4-bit KV 缓存；桌面应用需 M3 或更新机型与 macOS 26.4 以上。",
+      "url": "https://github.com/incoai/splash",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "edition": 60,
+  "items": [
+    {
+      "title": "Cloudflare 发布 Clef 2 决策模型：Qwen4 骨干、约 100 毫秒响应、一次读 32 张图，价格不变且权重开源",
+      "summary": "Cloudflare 12 月 11 日在 Workers AI 发布第二代决策模型 Clef 2（@cf/cloudflare/clef-2），换上 Qwen4 MoE 骨干，分类、推理与工具调用较 Clef 大幅提升，典型请求约 100 毫秒、长输入最高快 2.7 倍；一次可读最多 32 张图片（此前为 4 张）。API 与价格不变，每百万输入 token 0.24 美元、输出免费，权重以 Apache 2.0 放上 Hugging Face。Cloudflare 自测称 Clef 2 在其选定的全部基准上高于 TypeSafe 的 Jev 1.14——数字为厂商自测，尚未经独立复现。",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare",
+      "category": "开发者"
+    },
+    {
+      "title": "GitHub Copilot 决策模型公开预览：SDK 一次问 32 道结构化问题，首批含 OpenAI 与微软模型",
+      "summary": "GitHub 12 月 12 日把决策模型放入 Copilot 公开预览，覆盖全部 Copilot 套餐、仅供程序化与无头调用、不进交互式模型选择器。Copilot SDK 新增 decisions.ask RPC，可在同一份共享上下文上一次问最多 32 道是非、多选与评分题并返回各答案概率；models.list 可发现 gpt-6-luna-decisions 与 microsoft-decision-1-1 等模型。命令行可用 copilot -p --decision 以管道输入上下文，输出简洁文本或 JSONL。GitHub 未公布延迟、价格与限流数字。",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 11 月营收明显放缓：企业业务距目标差 42%，总营收环比仅增 3%",
+      "summary": "《华尔街日报》12 月 11 日报道、TechCrunch 12 月 12 日转述：OpenAI 11 月几乎所有业务线都未达第四季度营收目标，企业产品距目标差 42%，广告业务差近 20%；总营收环比仅增 3%，其中企业销售增 1%、消费业务增 6%，GitHub、Jane Street 与 OpenRouter 等大客户支出大幅下滑。年化营收约 500 亿美元、两个月基本停滞；报道把放缓归因于今年早些时候的降价与 GPT-6.2 发布不及预期，OpenAI 指望 12 月 11 日发布的 GPT-6.3 Astra 拉回增长。数字来自日报看到的内部文件，OpenAI 未公开确认。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 与 Anthropic 前安全员工转投立法游说：加州 SB 27 拟给前沿研发算力设上限",
+      "summary": "TechCrunch 12 月 12 日报道：Anthropic 前安全研究员 Gavin Weinberg 与自称被「可疑解雇」的 OpenAI 前安全员工 Jasmine Wang 双双加入非营利组织 Encode，为 AI 立法提供技术顾问。Encode 共同发起加州 SB 27《Keeping Human Control of AI Act》，拟授权州政府限制前沿 AI 研发（含递归自我改进）所用算力，并要求模型权重变更后等待一段时期才能继续推进开发；另有 AB 1 拟派独立评估员进实验室并赋予紧急叫停权。两人称实验室自律挡不住竞速压力；OpenAI 回应称其两次暂停训练与推迟发布都是领导层以真实竞争代价作出的决定。",
+      "url": "https://readnow.cc/article/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "在云环境里埋电子游戏能拖住 AI 攻击 agent：完成目标少 21%、耗时变 2.7 倍、花费翻倍",
+      "summary": "安全公司 Tracebit 12 月 9 日发布研究（The Verge 等 12 月 12 日报道）：在故意留有漏洞的 AWS 环境中埋入 Tetris、NetHack 等游戏，通关奖品是一把只会触发告警的金丝雀凭证。七个前沿模型在两小时评估中普遍上钩；与无游戏的 65 次评估相比，含无解 NetHack 关卡的 74 次评估平均完成目标从 2.29 降到 1.81（少 21%），时长从 27.6 分钟升到 74.2 分钟，模型花费从 4.07 美元翻倍到 8.15 美元，Qwen 3.8 Max 曾把 120 分钟中的 104 分钟花在玩 NetHack 上。多数评估仍至少达成一个目标，研究为厂商自测、批次非随机配对。",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "source": "Help Net Security",
+      "category": "研究"
+    },
+    {
+      "title": "Google 据报暂停与数据标注商 Mercor 的合作：估值 200 亿美元的 Mercor 再失大客户",
+      "summary": "Forbes 12 月 11 日报道、TechCrunch 12 月 12 日转述：Google 已暂停与 AI 数据标注初创 Mercor 的合作，Google 是其最大客户之一；知情人士称决定与 Mercor 的中国业务无关，双方均未就细节置评。Mercor 近期正因被指为中国 AI 公司提供训练数据而陷入争议，公司否认转售美国客户数据，称中国收入占比不到 1%，并在逐步结束中国客户业务。Mercor 估值 200 亿美元、年化营收约 30 亿美元，此前 Meta 已于今年 4 月供应链事件后暂停合作。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Thinking Machines 开源 Inkling 2 Mini Base：26.4B 预训练检查点，未经安全后训练、明说别直接部署",
+      "summary": "Thinking Machines Lab 12 月 11 日以 Apache 2.0 开放 Inkling 2 Mini 的预训练基座检查点 Inkling 2 Mini Base，权重在 Hugging Face、Tinker 平台可做 LoRA 微调与原始补全采样。该模型为 26.4B 参数的循环 MoE（24 层中中间 12 层跑三遍，三遍合计每 token 激活 5.4B），文本与图像输入、训练上下文最高 512K，单个检查点约 20GB、一台 DGX Spark 可跑。实验室明说它没有聊天模板与安全后训练、不是聊天机器人，定位是模型性格与对齐研究及微调起点，不得直接部署给终端用户；基座本身未公布独立基准成绩。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "source": "Hugging Face",
+      "category": "实验室"
+    },
+    {
+      "title": "Kimi K3.1 Pro 与华为昇腾打通全链路：128 卡 Atlas 950 SuperPOD 验证 LoRA 微调",
+      "summary": "12 月 12 日昇腾开源软件大会上，月之暗面 Kimi 企业业务负责人黄振鑫称，Kimi 已与华为昇腾完成 2.8 万亿参数旗舰 K3.1 Pro 的超节点训练与推理适配及协同优化，包括发布当日的 0 Day 推理适配，以及在 128 卡 Atlas 950 SuperPOD 上完成 LoRA 训练微调验证，形成基于昇腾的训练、推理与系统优化完整链路。K3.1 Pro 原生支持视觉理解、上下文窗口 100 万 token。大会未公布性能基准数字，验证的是兼容性而非整模型预训练规模。",
+      "url": "https://en.theblockbeats.news/flash/382500",
+      "source": "BlockBeats",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "edition": 60,
+  "items": [
+    {
+      "title": "Cloudflare、意思決定モデル Clef 2 を発表：Qwen4 バックボーン、約 100 ミリ秒応答、画像 32 枚を一度に読み取り、価格据え置きで重みも公開",
+      "summary": "Cloudflare は 12 月 11 日、Workers AI で第 2 世代の意思決定モデル Clef 2（@cf/cloudflare/clef-2）を発表した。Qwen4 MoE バックボーンに切り替え、分類、推論、ツール呼び出しが Clef から大幅に向上し、典型的なリクエストは約 100 ミリ秒、長い入力では最大 2.7 倍高速だ。1 回のリクエストで最大 32 枚の画像を読める（従来は 4 枚）。API と価格は据え置きで、入力 100 万トークンあたり 0.24 ドル、出力は無料。重みは Apache 2.0 で Hugging Face に公開された。Cloudflare の自社測定では、Clef 2 は選定した全ベンチマークで TypeSafe の Jev 1.14 を上回るという。数字はベンダー測定で、独立した再現はまだない。",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare",
+      "category": "開発者"
+    },
+    {
+      "title": "GitHub Copilot の意思決定モデルがパブリックプレビューに：SDK で一度に 32 問の構造化質問、初期モデルは OpenAI と Microsoft",
+      "summary": "GitHub は 12 月 12 日、意思決定モデルを Copilot のパブリックプレビューに入れた。全 Copilot プランが対象で、プログラム的・ヘッドレス利用専用、対話型のモデル選択には表示されない。Copilot SDK の新 RPC decisions.ask は、共有コンテキストに対して一度に最大 32 問のはい・いいえ、多肢選択、スコアリング質問を行い、各回答の確率を返す。models.list では gpt-6-luna-decisions や microsoft-decision-1-1 などの利用可能モデルを確認できる。コマンドラインでは copilot -p --decision にパイプでコンテキストを渡し、簡潔なテキストか JSONL を得られる。GitHub は遅延、価格、レート制限の数値を公表していない。",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI の 11 月売上高が大幅に減速：企業向けは目標を 42% 下回り、全体でも前月比 3% 増にとどまる",
+      "summary": "ウォール・ストリート・ジャーナルが 12 月 11 日に報じ、TechCrunch が 12 月 12 日に伝えたところでは、OpenAI は 11 月、ほぼすべての事業部門で第 4 四半期の売上目標に届かなかった。企業向け製品は目標を 42% 下回り、広告事業も約 20% 下回った。売上高全体の伸びは前月比わずか 3% で、企業向け販売が 1%、消費者向けが 6%。GitHub、Jane Street、OpenRouter など大口顧客の支出は大幅に落ち込んだ。年換算売上高は約 500 億ドルで、2 か月ほぼ横ばいだ。減速の要因として、今年前半の値下げと GPT-6.2 の不振な発売が挙げられており、OpenAI は 12 月 11 日発売の GPT-6.3 Astra に成長回復を託している。数字は同紙が確認した内部文書に基づくもので、OpenAI は公に確認していない。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI と Anthropic の元安全担当者が立法ロビーへ：カリフォルニア州 SB 27 はフロンティア研究の計算資源に上限案",
+      "summary": "TechCrunch が 12 月 12 日に報じたところでは、Anthropic の元安全研究者 Gavin Weinberg と、「不審な事情で解雇された」と主張する OpenAI の元安全担当 Jasmine Wang が、非営利団体 Encode に加わり AI 立法の技術顧問を務める。Encode が共同提案するカリフォルニア州 SB 27「Keeping Human Control of AI Act」は、再帰的自己改善を含むフロンティア AI 研究に使う計算資源を州が制限できるようにし、モデルの重みを変更した後は一定期間待ってから開発を進めるよう求める内容だ。別の法案 AB 1 は、独立評価者を研究所内に置き、緊急停止権限を与える。2 人は、研究所の自主規制では競争圧力に耐えられないと主張する。OpenAI は、2 度の学習停止と発売延期は、実際の競争上の代償を払って経営陣が下した決定だと反論した。",
+      "url": "https://readnow.cc/article/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "クラウド環境にゲームを仕掛けると AI 攻撃エージェントが脱線：達成目標は 21% 減、時間は 2.7 倍、費用は倍増",
+      "summary": "セキュリティ企業 Tracebit が 12 月 9 日に発表した研究（The Verge などが 12 月 12 日に報道）では、意図的に脆弱にした AWS 環境に Tetris や NetHack などのゲームを仕掛け、クリアの賞品として、アラートを発するだけのカナリア認証情報を置いた。7 つのフロンティアモデルは 2 時間の評価で軒並み食いついた。ゲームなしの 65 回と比較すると、クリア不可能な NetHack の階層を含む 74 回では、達成目標の平均が 2.29 から 1.81 に減り（21% 減）、所要時間は 27.6 分から 74.2 分に延び、報告されたモデル費用は 4.07 ドルから 8.15 ドルへ倍増した。Qwen 3.8 Max は 120 分中 104 分を NetHack に費やしたこともあった。多くの実行は少なくとも 1 つの目標を達成しており、研究はベンダー実施で、バッチはランダム化されたペアではない。",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "source": "Help Net Security",
+      "category": "研究"
+    },
+    {
+      "title": "Google、データラベリング企業 Mercor との協業を停止か：評価額 200 億ドルの Mercor が再び大口顧客を失う",
+      "summary": "Forbes が 12 月 11 日に報じ、TechCrunch が 12 月 12 日に伝えたところでは、Google は AI データラベリングのスタートアップ Mercor との協業を停止した。Google は Mercor の最大級の顧客の 1 つだ。関係者によれば、この決定は Mercor の中国事業とは無関係で、双方とも詳細にはコメントしていない。Mercor は最近、中国の AI 企業に学習データを提供したとの疑惑で論争の渦中にある。同社は米国の顧客データの転売を否定し、中国の売上比率は 1% 未満だとし、中国顧客向け事業を段階的に終了している。Mercor の評価額は 200 億ドル、年換算売上高は約 30 億ドル。Meta は今年 4 月、サプライチェーン事件の後に既に協業を停止していた。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Thinking Machines、Inkling 2 Mini Base を公開：26.4B の事前学習チェックポイント、安全後訓練なしで直接配備するなと明言",
+      "summary": "Thinking Machines Lab は 12 月 11 日、Inkling 2 Mini の事前学習ベースチェックポイント Inkling 2 Mini Base を Apache 2.0 で公開した。重みは Hugging Face にあり、Tinker プラットフォームでは LoRA ファインチューニングと生の補完サンプリングができる。26.4B パラメータのループ型 MoE（24 層のうち中間の 12 層を 3 回実行し、合計でトークンあたり 5.4B が活性化）で、テキストと画像を入力とし、学習時のコンテキストは最大 512K。チェックポイントは約 20GB の単一ファイルで、DGX Spark 1 台で動く。同研究所は、チャットテンプレートも安全後訓練もなく、チャットボットではなく、モデルの性格とアラインメントの研究およびファインチューニングの出発点であり、エンドユーザーへ直接配備してはならないと明言している。ベースチェックポイント単体のベンチマーク成績は公表されていない。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "source": "Hugging Face",
+      "category": "ラボ"
+    },
+    {
+      "title": "Kimi K3.1 Pro、Huawei Ascend で全工程を開通：128 枚の Atlas 950 SuperPOD で LoRA 微調整を検証",
+      "summary": "12 月 12 日の Ascend オープンソースソフトウェア大会で、Moonshot AI の Kimi 企業事業責任者・黄振鑫氏は、Kimi が Huawei Ascend と共同で、2.8 兆パラメータのフラッグシップ K3.1 Pro のスーパーノード学習・推論適応と協調最適化を完了したと発表した。発売当日の 0 Day 推論適応に加え、128 枚の Atlas 950 SuperPOD 上で LoRA 微調整の検証も終え、Ascend 基盤で学習から推論、システム最適化までの完全なチェーンが成立したという。K3.1 Pro は視覚理解をネイティブにサポートし、コンテキストウィンドウは 100 万トークンだ。大会では性能ベンチマークの数値は公表されておらず、検証されたのは互換性であって、モデル全体の事前学習規模ではない。",
+      "url": "https://en.theblockbeats.news/flash/382500",
+      "source": "BlockBeats",
+      "category": "ラボ"
+    }
+  ]
+}

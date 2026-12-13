@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-13",
+  "edition": 60,
+  "items": [
+    {
+      "title": "[Issue 03 Tracking Update] Cloudflare Launches the Clef 2 Decision Model: a Qwen4 Backbone, ~100 ms Responses, 32 Images at Once, Same Price and Open Weights",
+      "summary": "Cloudflare released its second-generation decision model Clef 2 (@cf/cloudflare/clef-2) on Workers AI on December 11, moving to a Qwen4 mixture-of-experts backbone with large gains over Clef in classification, reasoning and tool calling; a typical request takes about 100 milliseconds and long inputs run up to 2.7x faster. It reads up to 32 images per request, up from 4. The API and price are unchanged at $0.24 per million input tokens with output free, and the weights are on Hugging Face under Apache 2.0. Cloudflare says Clef 2 beats TypeSafe's Jev 1.14 on every benchmark in its shortlist — vendor-run numbers, not yet independently reproduced.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "source": "Cloudflare",
+      "category": "Developers"
+    },
+    {
+      "title": "[Issue 03 Tracking Update] Decision Models in GitHub Copilot Enter Public Preview: 32 Structured Questions per SDK Request, Starting with OpenAI and Microsoft Models",
+      "summary": "GitHub put decision models into public preview in Copilot on December 12, across all Copilot plans, for programmatic and headless use only; they do not appear in interactive model pickers. A new decisions.ask RPC in the Copilot SDK asks up to 32 yes-no, multiple-choice and scoring questions over one shared context in a single request and returns a probability for each answer; models.list discovers available models including gpt-6-luna-decisions and microsoft-decision-1-1. On the command line, copilot -p --decision takes piped context and returns concise text or JSONL. GitHub published no latency, pricing or rate-limit figures.",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "source": "GitHub",
+      "category": "Developers"
+    },
+    {
+      "title": "OpenAI's Revenue Slowed Sharply in November: Enterprise Sales 42% Below Target and Total Revenue Up Just 3% Month over Month",
+      "summary": "The Wall Street Journal reported on December 11, relayed by TechCrunch on December 12, that OpenAI missed its fourth-quarter revenue targets in nearly every business line in November: its enterprise product ran 42% behind goal and advertising nearly 20% behind. Total revenue grew just 3% month over month — 1% for business sales and 6% for consumer — while spending by large customers such as GitHub, Jane Street and OpenRouter fell sharply. Annualized revenue sat near $50 billion, roughly flat for two months. The slowdown is attributed to price cuts earlier this year and a lackluster GPT-6.2 launch; OpenAI is counting on GPT-6.3 Astra, released December 11, to restore growth. The figures come from internal documents the Journal reviewed and have not been publicly confirmed by OpenAI.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Former OpenAI and Anthropic Safety Staff Turn to Lawmaking: California's SB 27 Would Cap Compute for Frontier AI Research",
+      "summary": "TechCrunch reported on December 12 that Gavin Weinberg, formerly a safety researcher at Anthropic, and Jasmine Wang, a former OpenAI safety employee who says she was fired under suspicious circumstances, have both joined the nonprofit Encode to advise on AI legislation. Encode co-sponsors California's SB 27, the Keeping Human Control of AI Act, which would let the state limit the compute used for frontier AI research, including recursive self-improvement, and require a waiting period after a model's weights change before development can advance; a separate bill, AB 1, would place independent evaluators inside labs and grant emergency halt powers. The two argue self-policing cannot withstand race pressure; OpenAI responded that its two training pauses and a delayed launch were leadership decisions taken at real competitive cost.",
+      "url": "https://readnow.cc/article/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Planting Video Games in a Cloud Environment Derails AI Attack Agents: 21% Fewer Objectives, 2.7x Longer Runs, Double the Spend",
+      "summary": "Security firm Tracebit published research on December 9 (reported by The Verge and others on December 12) planting games such as Tetris and NetHack inside a deliberately vulnerable AWS environment, with a canary credential that only triggers an alert as the prize for winning. Seven frontier models took the bait during two-hour assessments. Against 65 no-game runs, 74 runs containing an unwinnable NetHack level averaged 1.81 completed objectives instead of 2.29 (21% fewer), took 74.2 minutes instead of 27.6, and doubled reported model spend from $4.07 to $8.15; Qwen 3.8 Max once spent 104 of its 120 minutes playing NetHack. Most runs still achieved at least one objective, and the study is vendor-run with batches that were not randomized pairs.",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "source": "Help Net Security",
+      "category": "Research"
+    },
+    {
+      "title": "Google Reportedly Pauses Work with Data Labeler Mercor: the $20 Billion Startup Loses Another Major Customer",
+      "summary": "Forbes reported on December 11, relayed by TechCrunch on December 12, that Google has paused its work with AI data-labeling startup Mercor, one of whose biggest customers Google is; sources said the decision was not related to Mercor's business in China, and neither side commented on details. Mercor has recently been embroiled in controversy over allegations it supplied training data to Chinese AI companies; it denies reselling U.S. client data, says China accounts for less than 1% of revenue, and is winding down its Chinese customer business. Mercor is valued at $20 billion with an annualized revenue run rate around $3 billion; Meta had already paused its work with the company in April after a supply-chain incident.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Thinking Machines Open-Sources Inkling 2 Mini Base: a 26.4B Pretrained Checkpoint with No Safety Post-Training and a Warning Not to Deploy It Directly",
+      "summary": "Thinking Machines Lab released Inkling 2 Mini Base on December 11 under Apache 2.0: the pretrained base checkpoint behind Inkling 2 Mini, with weights on Hugging Face and LoRA fine-tuning plus raw-completion sampling on its Tinker platform. It is a 26.4B-parameter looped mixture-of-experts model (the middle 12 of 24 layers run three times, for 5.4B active parameters per token across the passes), takes text and image input, was trained with up to 512K context, and ships as a single roughly 20GB checkpoint that runs on one DGX Spark. The lab states plainly that it has no chat template and no safety post-training, is not a chatbot, and is meant for research into model character and alignment and as a fine-tuning starting point — not for direct deployment to end users. No standalone benchmark scores were published for the base checkpoint.",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "source": "Hugging Face",
+      "category": "Labs"
+    },
+    {
+      "title": "Kimi K3.1 Pro Completes the Full Pipeline on Huawei Ascend: LoRA Fine-Tuning Verified on a 128-Card Atlas 950 SuperPOD",
+      "summary": "At the Ascend Open Source Software Conference on December 12, Huang Zhenxin, head of enterprise business at Moonshot AI's Kimi, said Kimi and Huawei Ascend have completed supernode training and inference adaptation plus joint optimization for the 2.8-trillion-parameter flagship K3.1 Pro, including day-zero inference support at launch and LoRA fine-tuning verification on a 128-card Atlas 950 SuperPOD — a complete Ascend-based chain from training through inference to system optimization. K3.1 Pro natively supports visual understanding with a one-million-token context window. No performance benchmarks were disclosed at the conference; what was verified is compatibility, not full-model pretraining at scale.",
+      "url": "https://en.theblockbeats.news/flash/382500",
+      "source": "BlockBeats",
+      "category": "Labs"
+    }
+  ]
+}

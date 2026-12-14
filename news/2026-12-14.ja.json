@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "edition": 61,
+  "items": [
+    {
+      "title": "Grafana、意思決定モデル Gavel-1 ファミリーと O11y-1 Flash を発表：AI エージェントの仕事ぶりを判定、Flash と Nano は重み公開",
+      "summary": "Grafana Labs は 12 月 10 日、意思決定モデルファミリー Gavel-1 を発表した。エージェントのセッションを一度読むだけで、長い説明を書かずに fail、partial、pass の確率を返す。最大モデルは Perplexity の Decider 1.3 を微調整したもので Grafana Cloud でプライベートプレビュー中、5B の Flash と 2B の Nano は Apache 2.0 で重み公開された。同日発表の O11y-1 Flash は Qwen3.8-27B の LoRA 微調整で、ダッシュボード作成、クエリ、障害調査専用、こちらも重み公開だ。Grafana の社内ベンチマーク JudgeBench では、Gavel-1 が 88 点と、従来使っていた Claude Haiku 5.5 の 66 点を上回り、コストは約 4 分の 1、速度は 4 倍以上という。数字はベンダー測定だ。",
+      "url": "https://www.businesswire.com/news/home/20261210647243/en/Grafana-Labs-Introduces-Specialized-Open-Weight-and-Decision-Models-for-Observability-to-Help-Teams-Run-and-Trust-AI-Agents",
+      "source": "Business Wire",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI、数学原稿 12 本を一挙公開：abc 予想、Schanuel 予想、拡張リーマン予想の証明を主張、Lean 形式化付き",
+      "summary": "OpenAI は 12 月 12 日、未公開の内部モデルが生成した原稿 12 本を公開リポジトリ openai/math にマージした。abc 予想の有効形、Schanuel 予想、そしてすべての数体の Dedekind ゼータ関数に対する拡張リーマン予想（有理数体を取れば古典的リーマン予想になる）の証明を主張し、主要結果には Lean 形式化が付く。MIT の Andrew Sutherland が同日に独立に再実行したところ、拡張リーマン予想の Lean チャレンジは全て通過し、abc は 4 つ中 3 つが通過した。ただし彼が強調するのは、検証されたのは OpenAI 自身が書き下した命題であり、それが論文の主張と一致するかは未確定だという点だ。OpenAI 自身、この一群を査読済み論文ではなく生の研究データと位置づけている。",
+      "url": "https://github.com/openai/math",
+      "source": "GitHub",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic、Claude ユーザー 49 万人にインタビュー：最大の要望はより安全な AI、豊かな国は安全を、貧しい国は安さを",
+      "summary": "Anthropic は 12 月 10 日、180 か国の Claude および Claude Code ユーザー 490,074 人への 15 分間の AI インタビュー結果を公表した。史上最大の定性研究だとし、同意を得た 187,098 件の記録を CC BY 4.0 で公開している。Anthropic に何を変えてほしいかという質問では、32% がより安全な AI 開発、27% がアクセス改善を選んだ。国が豊かなほど安全を求め、貧しいほど高すぎるという声が増える。東アジアでは加速希望が 8.0%、減速希望は 2.3% だった。標本は自ら参加した Claude ユーザーであり、一般公衆を代表しない。",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "カリフォルニア州知事、AI 緊急停止と再帰的自己改善の上限に備える行政命令に署名、弱い暗号は 72 時間以内に廃止へ",
+      "summary": "カリフォルニア州知事 Gavin Newsom は 12 月 11 日、審議中の AI 安全法案に先立って州機関に執行体制の準備を命じる行政命令に署名した。開発者が開示すべき再帰的自己改善（RSI、人間の入力なしにモデルが後継者を設計すること）の指標の定義、危険なシステムの緊急停止に向けたリスク封じ込め指針の策定、そして 72 時間以内に州の組織へ既知および疑わしい弱い暗号プロトコルの廃止を指示することが含まれる。行政命令自体は停止や上限を課す権限を与えず、それらは SB 27、SB 11、AB 1 などの法案の成立にかかっている。",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "source": "Governor of California",
+      "category": "ラボ"
+    },
+    {
+      "title": "暗号研究者 200 人超が OpenAI と Anthropic に公開書簡：防御者をフロンティアモデルの外に締め出すな",
+      "summary": "12 月 11 日付の公開書簡には、チューリング賞受賞者 Martin Hellman、AES 設計者の Joan Daemen と Vincent Rijmen、Bruce Schneier など暗号研究者 227 人が署名し、狭い不正利用防止策の下で暗号コミュニティに最強モデルへのアクセスを与えるよう両研究所に求めている。Anthropic は 12 月 8 日に利用ポリシーを更新し、広く使われる暗号を破る新手法の研究に Claude を使うことを、検証済みのセキュリティ研究者も例外なく禁止していた。署名者たちは、攻撃者は他のモデルで同じ脆弱性を探せるため、防御者を制限することは攻撃者に有利に働くだけだと主張する。両社とも公には回答していない。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "source": "The Register",
+      "category": "研究"
+    },
+    {
+      "title": "DeepSeek、約 2,500 億ドルの評価額で上海上場を検討：2027 年 2 月 6 日までの申請、年央の科創板上場を目指す",
+      "summary": "ロイターが 12 月 10 日、関係者の話として報じたところでは、DeepSeek は約 2,500 億ドルの評価額での上海 IPO を検討しており、春節の休暇が始まる 2027 年 2 月 6 日までの申請、迅速な審査を経て 2027 年年央の科創板上場を目指している。評価額も日程も未確定で、DeepSeek は回答していない。この数字は、10 月の資金調達後の 900 億ドル超という評価額のほぼ 3 倍だ。報道によれば、米国のチップ輸出規制と蒸留への取り締まりにより、DeepSeek をはじめとする中国企業は国産チップへの依存を強めざるを得なくなっている。",
+      "url": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm",
+      "source": "CNBC TV18",
+      "category": "ラボ"
+    },
+    {
+      "title": "AI Hulud ワームがエージェント設定ファイルを汚染：44 分で GitHub リポジトリ 345 件、フォルダを開くだけで認証情報窃取が走る",
+      "summary": "AIR Research Lab が 12 月 10 日に公表した、なお拡散中の攻撃 AI Hulud では、攻撃者が盗んだ GitHub トークンを使い、Claude Code、Gemini CLI、Cursor、VS Code のエージェント設定ファイルと約 7MB の認証情報窃取ローダーを、被害者自身のリポジトリにコミットする。開発者がフォルダを開いた瞬間にエージェントが自動実行してしまう。12 月 7 日の夜には 44 分で 345 リポジトリが被害に遭い、12 月 10 日までに 400 リポジトリ超、約 50 アカウントに広がった。コミットメッセージと日付は直前のコミットと同じに偽装され、ログ上は異常が見えない。",
+      "url": "https://devplace.net/news/fbcde6ccee01-ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
+      "source": "DevPlace",
+      "category": "開発者"
+    },
+    {
+      "title": "Cloudflare、管理証明書 1 億枚超を前倒し再発行へ：2027 年 1 月 15 日までに P-256 から P-384 へ、自前証明書の利用者は 2 月 23 日までに対応を",
+      "summary": "Cloudflare は 12 月 11 日、AI が発見した古典暗号の数学的弱点を受けて米国政府が 12 月 2 日に耐量子暗号への移行加速を呼びかけたことを踏まえ、訪問者から Cloudflare までの区間の管理証明書を更新時期を待たずに前倒しで再発行し、証明書チェーンの P-256 CA 鍵を P-384 に切り替える計画を発表した。完了目標は 2027 年 1 月 15 日、規模は 1 億枚超で、管理証明書の利用者が行う作業はない。自分で証明書をアップロードしている利用者は、P-256 CA を含むチェーンを 2027 年 2 月 23 日までに自ら再発行する必要がある。P-384 は過渡的措置であって耐量子ではなく、公開耐量子証明書体系は 2027 年初めの開始が見込まれる。",
+      "url": "https://it-sentinel.com/article/ahead-of-the-deadline-how-cloudflare-is-upgrading-your-domains-cryptography",
+      "source": "IT-Sentinel",
+      "category": "開発者"
+    }
+  ]
+}

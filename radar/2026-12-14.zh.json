@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "DroidPod：闲置安卓手机变远程 MCP 服务器，agent 无需电脑即可操作真机（12 月 10 日建仓）",
+      "summary": "开源（MIT）的 Android 应用：装一个 APK、无需电脑与 root，闲置安卓手机本身就成为远程 MCP 服务器，内嵌 Tailscale 并以 OAuth 鉴权。agent 可打开原生应用、读屏、回复通知，通知还可经 webhook 转发到自有端点；目前仍是早期版本，实测设备有限。",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Myrel：可自托管的 agent 工作区，协调器派活、自有电脑上的 agy 等 CLI 外连领取（12 月 13 日登 Hacker News）",
+      "summary": "开源、可自托管的 AI 工作区：协调 agent 把请求拆成线程，任务可在云端沙箱执行，也可交给自有电脑上的 Claude Code、Codex、Antigravity CLI（agy）或 OpenCode。本地 runner 只发起出站 WebSocket、不开入站端口，只在已共享的文件夹里用本机已有登录干活；自托管形态是单个 Cloudflare Worker。",
+      "url": "https://github.com/Fibteq-Inc/myrel/blob/main/docs/self-hosting.md",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "aot-llm：把量化 GGUF 模型编译成单个原生可执行文件，无运行时、免加载模型文件（12 月 14 日登 Hacker News）",
+      "summary": "提前编译工具把量化 GGUF 模型编成一个原生可执行文件或 C 库，权重嵌在二进制只读段里由操作系统懒加载，无需 Python、解释器或单独的模型文件。支持 Llama、Qwen2/2.5、Qwen3、Phi-3 与 Gemma 3，Apple Silicon 上可用 Metal 加速；主打首响应延迟与打包分发，不适合多用户服务器。",
+      "url": "https://github.com/p10node/aot-llm",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

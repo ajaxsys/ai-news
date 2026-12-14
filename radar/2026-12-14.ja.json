@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "DroidPod：余った Android スマホをリモート MCP サーバー化し、PC なしでエージェントが実機を操作（12月10日にリポジトリ作成）",
+      "summary": "オープンソース（MIT）の Android アプリ。APK を1つ入れるだけで、PC も root も不要で、余った Android スマホ自体が Tailscale 内蔵・OAuth 認証のリモート MCP サーバーになります。エージェントはネイティブアプリを開き、画面を読み、通知に返信でき、通知は webhook で自分のエンドポイントへ転送も可能です。まだ初期版で、実機検証は限られています。",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Myrel：セルフホスト可能なエージェントワークスペース。調整役が仕事を割り振り、自宅 PC 上の agy などが外向き接続で引き取る（12月13日に Hacker News 掲載）",
+      "summary": "オープンソースでセルフホスト可能な AI ワークスペース。調整エージェントが依頼をスレッド化し、タスクはクラウドサンドボックスか、自分の PC 上の Claude Code、Codex、Antigravity CLI（agy）、OpenCode で実行できます。ローカル runner は外向き WebSocket のみで受信ポートを開けず、共有フォルダ内だけで既存のローカルログインを使って作業します。セルフホスト形態は単一の Cloudflare Worker です。",
+      "url": "https://github.com/Fibteq-Inc/myrel/blob/main/docs/self-hosting.md",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "aot-llm：量子化 GGUF モデルを単一のネイティブ実行ファイルにコンパイル。ランタイムもモデル読み込みも不要（12月14日に Hacker News 掲載）",
+      "summary": "量子化 GGUF モデルを単一のネイティブ実行ファイルまたは C ライブラリに事前コンパイルするツール。重みはバイナリの読み取り専用領域に埋め込まれ OS が遅延マップするため、Python もインタプリタも別個のモデルファイルも不要です。Llama、Qwen2/2.5、Qwen3、Phi-3、Gemma 3 に対応し、Apple Silicon では Metal 加速が使えます。狙いは初回応答の速さと配布のしやすさで、多人数向けサーバーには向きません。",
+      "url": "https://github.com/p10node/aot-llm",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

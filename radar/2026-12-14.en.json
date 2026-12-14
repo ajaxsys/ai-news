@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "DroidPod: turn a spare Android phone into a remote MCP server an agent can operate without a PC (repo created Dec 10)",
+      "summary": "An open-source (MIT) Android app: install one APK, no PC and no root, and a spare Android phone itself becomes a remote MCP server with embedded Tailscale and OAuth. An agent can open native apps, read the screen and reply to notifications, and notifications can be forwarded to your own endpoint via webhook; it is an early release with limited device testing so far.",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Myrel: a self-hostable agent workspace where a coordinator assigns work and agy and other CLIs on your own computer dial out to claim it (Show HN, Dec 13)",
+      "summary": "An open-source, self-hostable AI workspace: a coordinator agent turns requests into threads, and tasks run either in a cloud sandbox or with your own Claude Code, Codex, Antigravity CLI (agy) or OpenCode. The local runner only opens an outbound WebSocket, opens no inbound ports, and works only in shared folders using your existing local logins; the self-hosted form is a single Cloudflare Worker.",
+      "url": "https://github.com/Fibteq-Inc/myrel/blob/main/docs/self-hosting.md",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "aot-llm: compile a quantized GGUF model into one native executable, no runtime and no model file to load (Show HN, Dec 14)",
+      "summary": "An ahead-of-time compiler that turns a quantized GGUF model into a single native executable or C library, with weights embedded in a read-only section of the binary and lazily mapped by the OS — no Python, interpreter or separate model file. It supports Llama, Qwen2/2.5, Qwen3, Phi-3 and Gemma 3, with Metal acceleration on Apple Silicon; it targets first-response latency and packaging rather than multi-user serving.",
+      "url": "https://github.com/p10node/aot-llm",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

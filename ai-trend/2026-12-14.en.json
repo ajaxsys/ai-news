@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "Run a fleet of bots with your own subscription — Claude Code, Grok, Agy, Codex and more — across desktop, mobile and remote runtimes.",
+   "stars_week": 19830,
+   "stars_total": 179914,
+   "category": "Multi-Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "Big AI models on any consumer hardware: one-click install for Windows, Linux and Mac, with an inference engine supporting all Intel, AMD, Nvidia and Apple hardware.",
+   "stars_week": 9653,
+   "stars_total": 62643,
+   "category": "Inference",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "Magnitude",
+   "repo": "magnitudedev/magnitude",
+   "summary": "An open source inference engine that spreads models across your GPU, RAM and SSD so they run on everyday Macs and PCs, on Apple Silicon, NVIDIA, AMD, Intel or just a CPU.",
+   "stars_week": 8800,
+   "stars_total": 19049,
+   "category": "Inference",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "Hindsight",
+   "repo": "hindsightai/hindsight",
+   "summary": "Agent memory that learns.",
+   "stars_week": 7709,
+   "stars_total": 72585,
+   "category": "Agent Memory",
+   "url": "https://github.com/hindsightai/hindsight",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "Makes your AI agent think like the laziest senior dev in the room: the best code is the code you never wrote.",
+   "stars_week": 6037,
+   "stars_total": 212051,
+   "category": "Agent Tools",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Archify",
+   "repo": "tt-a1i/archify",
+   "summary": "Turns any idea, plan or codebase into an interactive diagram or one-page answer: 10 diagram types, architecture diagnosis, story video and PR walkthroughs, as an agent skill for Claude Code, Codex, Cursor and more.",
+   "stars_week": 5253,
+   "stars_total": 109695,
+   "category": "Agent Tools",
+   "url": "https://github.com/tt-a1i/archify",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "ICM Architect",
+   "repo": "RinDig/icm-architect",
+   "summary": "An agent skill that designs any process, idea or problem into an ICM workspace — folder structure as agent architecture — or restructures an existing folder into one.",
+   "stars_week": 5251,
+   "stars_total": 12023,
+   "category": "Agent Tools",
+   "url": "https://github.com/RinDig/icm-architect",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "ECC",
+   "repo": "affaan-m/ECC",
+   "summary": "The agent harness performance optimization system: skills, instincts, memory, security and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars_week": 5046,
+   "stars_total": 322468,
+   "category": "Agent Frameworks",
+   "url": "https://github.com/affaan-m/ECC",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "LangBot",
+   "repo": "langbot-app/LangBot",
+   "summary": "AI agents that work in your chats, with workflows, agents, knowledge and plugins: bots for Discord, Slack, LINE, Telegram, WeChat, Feishu, DingTalk, QQ, WhatsApp and Matrix, integrated with many LLM services.",
+   "stars_week": 4981,
+   "stars_total": 24438,
+   "category": "AI Apps",
+   "url": "https://github.com/langbot-app/LangBot",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "awesome-design-md",
+   "repo": "VoltAgent/awesome-design-md",
+   "summary": "A collection of DESIGN.md files analyzing popular brand design systems: drop one into your project and let coding agents generate a matching UI.",
+   "stars_week": 4664,
+   "stars_total": 140166,
+   "category": "Agent Tools",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "source": "GitHub"
+  }
+ ]
+}

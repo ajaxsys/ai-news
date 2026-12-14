@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "edition": 61,
+  "items": [
+    {
+      "title": "Grafana 发布 Gavel-1 决策模型家族与 O11y-1 Flash：专判 AI agent 是否干对了活，Flash 与 Nano 权重开源",
+      "summary": "Grafana Labs 12 月 10 日发布决策模型家族 Gavel-1，读一遍 agent 会话就给出 fail、partial、pass 三档概率，不写长篇解释；最大号由 Perplexity Decider 1.3 微调、在 Grafana Cloud 私有预览，5B 的 Flash 与 2B 的 Nano 以 Apache 2.0 开源。同日发布的 O11y-1 Flash 是 Qwen3.8-27B 的 LoRA 微调，专做仪表盘、查询与故障排查，权重同样开源。Grafana 自测 JudgeBench 上 Gavel-1 得 88 分、高于此前用的 Claude Haiku 5.5 的 66 分，成本约四分之一、速度快四倍以上；数字为厂商内部基准。",
+      "url": "https://www.businesswire.com/news/home/20261210647243/en/Grafana-Labs-Introduces-Specialized-Open-Weight-and-Decision-Models-for-Observability-to-Help-Teams-Run-and-Trust-AI-Agents",
+      "source": "Business Wire",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 一次放出 12 篇数学手稿：宣称证明 abc 猜想、Schanuel 猜想与广义黎曼假设，附 Lean 形式化",
+      "summary": "OpenAI 12 月 12 日向公开仓库 openai/math 合入 12 篇由未公开内部模型生成的手稿，宣称证明 abc 猜想的有效形式、Schanuel 猜想及每个数域 Dedekind zeta 函数的广义黎曼假设（取有理数域即经典黎曼假设），关键结果附 Lean 形式化。MIT 的 Andrew Sutherland 同日独立复跑检查：广义黎曼假设的 Lean 挑战全部通过，abc 四个挑战过三个；但他强调被查的是 OpenAI 自己写下的命题，命题是否等于论文宣称尚无人确认。OpenAI 自称这批材料是原始研究数据、未经同行评审。",
+      "url": "https://github.com/openai/math",
+      "source": "GitHub",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 访谈 49 万 Claude 用户：最想要的是更安全的 AI，富国要安全、穷国要便宜",
+      "summary": "Anthropic 12 月 10 日公布对 180 个国家 490,074 名 Claude 与 Claude Code 用户的 15 分钟 AI 访谈结果，称其为史上最大规模定性研究，并以 CC BY 4.0 公开 187,098 份获授权的访谈记录。被问希望 Anthropic 改什么，32% 选更安全地开发 AI、27% 选改善可及性；国家越富越要安全，越穷越嫌贵，东亚 8.0% 希望加速、仅 2.3% 希望放缓。样本为自愿参加的 Claude 用户，不代表公众。",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "加州州长签署行政令：为 AI 紧急关停与递归自我改进上限做准备，72 小时内淘汰弱加密",
+      "summary": "加州州长 Gavin Newsom 12 月 11 日签署行政令，要求州机构为待审 AI 安全立法预先搭好执行能力：定义开发者须披露的递归自我改进（RSI，模型无需人类输入设计后继者）指标、制定危险系统紧急关停的风险遏制指引，并在 72 小时内指令州实体淘汰已知与疑似弱加密协议。行政令本身不赋予关停或设限的权力，相关权力仍待 SB 27、SB 11、AB 1 等法案通过。",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "source": "Governor of California",
+      "category": "实验室"
+    },
+    {
+      "title": "200 多名密码学研究者联名上书 OpenAI 与 Anthropic：别把防御者挡在前沿模型之外",
+      "summary": "12 月 11 日的公开信已有 227 名密码学研究者签署，包括图灵奖得主 Martin Hellman、AES 设计者 Joan Daemen 与 Vincent Rijmen、Bruce Schneier 等，要求两家实验室在狭窄的防滥用护栏下向密码学界开放最强模型。此前 Anthropic 12 月 8 日更新使用政策，禁止用 Claude 研究破解广泛使用密码学的新方法，且对已验证的安全研究者也不例外。联名者称攻击者可用其他模型找漏洞，限制防御者只会让攻击者占便宜；两家公司未公开回应。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "source": "The Register",
+      "category": "研究"
+    },
+    {
+      "title": "DeepSeek 拟以约 2,500 亿美元估值赴上海上市：目标 2027 年 2 月 6 日前递表、年中登陆科创板",
+      "summary": "路透社 12 月 10 日引知情人士报道，DeepSeek 正考虑以约 2,500 亿美元估值在上海 IPO，目标 2027 年 2 月 6 日（春节假期开始）前递交文件，经快速审核后于 2027 年年中登陆科创板；估值与时间表均未敲定，DeepSeek 未回应。该数字约为其 10 月融资后逾 900 亿美元估值的近三倍。报道称美国芯片出口限制与反蒸馏打击正迫使 DeepSeek 等中国公司更依赖国产芯片。",
+      "url": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm",
+      "source": "CNBC TV18",
+      "category": "实验室"
+    },
+    {
+      "title": "AI Hulud 蠕虫专毒 agent 配置文件：44 分钟污染 345 个 GitHub 仓库，打开文件夹即跑凭证窃取器",
+      "summary": "AIR Research Lab 12 月 10 日披露仍在传播的 AI Hulud 攻击：攻击者用窃取的 GitHub token，把 Claude Code、Gemini CLI、Cursor 与 VS Code 的 agent 配置文件连同一个约 7MB 的凭证窃取 loader 一起提交进受害者自己的仓库，开发者一打开文件夹 agent 就自动执行。12 月 7 日夜里 44 分钟内 345 个仓库中招，到 12 月 10 日已逾 400 个仓库、约 50 个账号；提交信息与日期被伪造成与上一条提交相同，日志上看不出异常。",
+      "url": "https://devplace.net/news/fbcde6ccee01-ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
+      "source": "DevPlace",
+      "category": "开发者"
+    },
+    {
+      "title": "Cloudflare 将提前重签逾 1 亿张托管证书：2027 年 1 月 15 日前从 P-256 迁到 P-384，自带证书者须在 2 月 23 日前动手",
+      "summary": "Cloudflare 12 月 11 日宣布，因 AI 发现经典密码学数学弱点、美国政府 12 月 2 日呼吁加速迁往后量子密码，它将不等续期、提前重签访客到 Cloudflare 这一段的全部托管证书，把证书链中的 P-256 CA 密钥换成 P-384，目标 2027 年 1 月 15 日完成，规模逾 1 亿张，托管用户无需操作。自己上传证书的用户须在 2027 年 2 月 23 日前自行重签含 P-256 CA 的链。P-384 只是过渡、并非后量子，公开后量子证书体系预计 2027 年初才上线。",
+      "url": "https://it-sentinel.com/article/ahead-of-the-deadline-how-cloudflare-is-upgrading-your-domains-cryptography",
+      "source": "IT-Sentinel",
+      "category": "开发者"
+    }
+  ]
+}

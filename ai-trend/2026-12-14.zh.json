@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "用自己的订阅运行一支机器人舰队：支持 Claude Code、Grok、Agy、Codex 等，可在桌面、移动端与远程运行时使用。",
+   "stars_week": 19830,
+   "stars_total": 179914,
+   "category": "多 Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "在普通消费级硬件上跑大 AI 模型：Windows、Linux、Mac 一键安装，推理引擎支持 Intel、AMD、Nvidia 与 Apple 的全部硬件。",
+   "stars_week": 9653,
+   "stars_total": 62643,
+   "category": "推理框架",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "Magnitude",
+   "repo": "magnitudedev/magnitude",
+   "summary": "开源推理引擎：把模型摊到 GPU、内存与 SSD 上，让它在日常的 Mac 与 PC 上跑起来，支持 Apple Silicon、NVIDIA、AMD、Intel，乃至纯 CPU。",
+   "stars_week": 8800,
+   "stars_total": 19049,
+   "category": "推理框架",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "Hindsight",
+   "repo": "hindsightai/hindsight",
+   "summary": "会学习的 Agent 记忆系统。",
+   "stars_week": 7709,
+   "stars_total": 72585,
+   "category": "Agent 记忆",
+   "url": "https://github.com/hindsightai/hindsight",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "让 AI Agent 像房间里最懒的资深开发者那样思考：最好的代码，是你从未写过的代码。",
+   "stars_week": 6037,
+   "stars_total": 212051,
+   "category": "Agent 工具",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "Archify",
+   "repo": "tt-a1i/archify",
+   "summary": "把任意想法、计划或代码库变成交互式图表或一页式答复：10 种图表类型，含架构诊断、故事视频与 PR 讲解，是给 Claude Code、Codex、Cursor 等准备的 Agent 技能。",
+   "stars_week": 5253,
+   "stars_total": 109695,
+   "category": "Agent 工具",
+   "url": "https://github.com/tt-a1i/archify",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "ICM Architect",
+   "repo": "RinDig/icm-architect",
+   "summary": "Agent 技能：把任意流程、想法或问题设计成 ICM 工作区（以文件夹结构作为 Agent 架构），或把已有文件夹重构为这种结构。",
+   "stars_week": 5251,
+   "stars_total": 12023,
+   "category": "Agent 工具",
+   "url": "https://github.com/RinDig/icm-architect",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "ECC",
+   "repo": "affaan-m/ECC",
+   "summary": "Agent 运行框架的性能优化系统：为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全与研究优先的开发方式。",
+   "stars_week": 5046,
+   "stars_total": 322468,
+   "category": "Agent 框架",
+   "url": "https://github.com/affaan-m/ECC",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "LangBot",
+   "repo": "langbot-app/LangBot",
+   "summary": "让 AI 在对话里干活：支持工作流、Agent、知识库与插件，可接入 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、WhatsApp、Matrix 等平台，并对接多种大模型服务。",
+   "stars_week": 4981,
+   "stars_total": 24438,
+   "category": "AI 应用",
+   "url": "https://github.com/langbot-app/LangBot",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "awesome-design-md",
+   "repo": "VoltAgent/awesome-design-md",
+   "summary": "知名品牌设计系统的 DESIGN.md 文件集：把一份放进项目，就能让编程 Agent 生成风格匹配的界面。",
+   "stars_week": 4664,
+   "stars_total": 140166,
+   "category": "Agent 工具",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "source": "GitHub"
+  }
+ ]
+}

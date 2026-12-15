@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "edition": 62,
+  "items": [
+    {
+      "title": "OpenAI、Skydive を発表：音声で Mac をリアルタイム操作、話しながら作業が進む",
+      "summary": "OpenAI は 12 月 14 日、ChatGPT の macOS アプリに Skydive を投入した。GPT-6.1 Terra が駆動し、画面のビデオストリームとマイク音声を常時受け取り、ユーザーが言い終わる前に作業を始める。既存の computer use 比で通常速度 17 倍、最速設定で 26 倍速く、OSWorld 2.1 では 1 タスク平均約 2 分（従来 11 分）だ。まず EEA・英国・スイス以外の Pro と全世界の Business Premium に提供され、画面と音声は保存も学習利用もされない。消費は大きく、Pro 100 の週間枠は通常速度で約 5 時間分だ。",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、新版 Gemini エージェントを 4 か国で無料提供：電話、買い物、日程管理まで",
+      "summary": "Google は従来の Spark と Tasks を Gemini アプリ内の Agent タブに統合した。単一の継続会話でタスクをバックグラウンド実行し、店舗への電話での見積もり・予約、Google Pay での決済（米国のみ、予算上限設定可）、Gmail とカレンダーの朝の要約で未払い請求や予定の重複を知らせる。重要な操作にはワンタップ承認が要る。12 月 14 日から米国、カナダ、オーストラリア、韓国で無料提供が始まり、他国は来年初めの予定。Google にとって 7 か月で 3 代目の消費者向けエージェントだ。",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+      "source": "MacRumors",
+      "category": "ラボ"
+    },
+    {
+      "title": "DeepSeek、V4.1-Flash-1214 を発表：並列ツール呼び出し、MIT 公開、価格据え置き",
+      "summary": "DeepSeek は 12 月 14 日、deepseek-flash の背後のモデルを V4.1-Flash-1214 に切り替えた。Web、アプリ、API で同時提供され、API の呼び出し方と価格は据え置き（入力 100 万トークンあたり 0.15 ドルから）。並列ツール呼び出しでエージェントタスクの所要時間が大幅に短縮され、公式 Terminal-Bench 4.1 は 39.2 から 61.1 に上昇、computer use に推奨される初の DeepSeek モデルとなった。重みは MIT で Hugging Face と ModelScope に公開され、NVIDIA と Huawei Ascend 950DT の共同学習だと公表された。",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "source": "DeepSeek",
+      "category": "ラボ"
+    },
+    {
+      "title": "Claude、一言の説明からスマホのホーム画面ウィジェットを生成（ベータ）",
+      "summary": "Anthropic は 12 月 14 日、欲しいものを言葉で説明するだけで Claude が iPhone、iPad、Android のホーム画面ウィジェット（会議カード、カウントダウンのチェックリスト、店舗注文表など）を生成するベータ機能を発表した。接続済みアプリ 1 つを読み取り、アプリを閉じていても 15〜60 分ごとに自動更新する。Pro、Max、Ultra 向けで、生成と更新のたびに利用量を消費し、共有は未対応、金融・健康系コネクタの多くは使えない。",
+      "url": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
+      "source": "Neowin",
+      "category": "ラボ"
+    },
+    {
+      "title": "Fish Audio、Realtime1-Mini を公開：全二重音声エージェントの中核、アクティブ 3B で旗艦級",
+      "summary": "Fish Audio は 12 月 14 日、Realtime1-Mini を公開した。総 35B・アクティブ 3B の音声推論モデルが文字起こしを介さず生の音声を直接聞いて推論し、320 ミリ秒ごとに発話交代を判定する ATD モデルと組み合わさる。ホスト版は Artificial Analysis の音声対音声ランキングで 84.9 点・総合 5 位だが、この数字はホスト版全体のもので、自前運用にはストリーミング TTS が別途必要だ。重みは Fish Audio Community License v1.1 で、年商 50 万ドル超の商用やホストサービスには別途ライセンスが要る。",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "source": "Fish Audio",
+      "category": "開発者"
+    },
+    {
+      "title": "Genmo、Mochi 2 を発表：45B 世界モデルが双腕とヒューマノイドをゼロショット制御",
+      "summary": "Genmo は 45B のスパース MoE 世界モデル Mochi 2 を発表した。人間とロボット合わせて 70 種以上の身体で次フレーム予測だけを学習し、同一モデルがシミュレーションと制御を兼ねる。タスク専用データも後学習もなしに、双腕 YAM と Unitree G1 ヒューマノイドで把持・配置、注ぐ、折るといった作業をゼロショットでこなすという。MolmoSpaces 成功率 59.6%、NVIDIA B200 1 枚でリアルタイム推論と公表された。重み公開の有無は未定で、第三者による再現もまだない。",
+      "url": "https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model",
+      "source": "AlphaSignal",
+      "category": "研究"
+    },
+    {
+      "title": "ChatGPT、Chat と Work を単一会話に統合、Codex と枠を共有",
+      "summary": "OpenAI は 12 月 14 日から Plus、Pro、Business 向けに統合版を展開している。Chat と Work の 2 タブは廃止され、単一会話で簡単な質問からサイト構築、スライド作成、ファイル編集、Web 操作まで移行できる。推論の深さはスライダーで調整し、複雑なタスクでは自動で格上げされる（設定で無効化可）。ChatGPT と Codex は同一のトークン枠を共有し、Instant のテキストチャットは無制限のままだ。Enterprise は数週間後にベータで続く。",
+      "url": "https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge",
+      "source": "AI Tools This Week",
+      "category": "ラボ"
+    },
+    {
+      "title": "Amodei、『60 Minutes』で語る：AI モデル内部の仕組みは誰も分かっていない",
+      "summary": "Anthropic CEO の Dario Amodei は 12 月 13 日放送の CBS『60 Minutes』のインタビューで、業界の誰もモデル内部の仕組みを分かっていないと明言した。モデルは橋のように設計されるのではなく、植物のようにデータから育つもので、その不透明さが安全上の懸念の一因だという。再帰的自己改善が年々加速していること、政府規制の必要性にも触れ、現時点で公開できないほど危険なモデルはないと述べた。",
+      "url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/",
+      "source": "USA Today",
+      "category": "ラボ"
+    }
+  ]
+}

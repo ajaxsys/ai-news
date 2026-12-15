@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "WinPod：余った Windows PC をリモート MCP サーバーに——exe 1 つで Tailscale 経由でエージェントがデスクトップを操作（12 月 14 日 Hacker News）",
+      "summary": "オープンソース（MIT）の単一 Windows exe で、インストールも管理者権限も不要。Tailscale（tsnet）を内蔵し、Funnel 経由で MCP を提供、OAuth の pc:read / pc:control スコープでペアリングを制御する。エージェントはスクリーンショット、クリック、入力、スクロール、アプリ起動が可能。コンソール画面はキャプチャ対象から除外され、ペアリングコードを読み取られない。現状はメインディスプレイのみ・座標操作のみで、ロック画面や UAC は操作できない。",
+      "url": "https://github.com/shifatmasud/winpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "homelab-agent：70 ユーロの中古ミニ PC で常駐エージェント＋GPU 機でローカルモデル、ホームラボ全体をコード化（12 月 13 日更新）",
+      "summary": "オープンソース（MIT）の homelab-as-code 構成。安価な中古ミニ PC が Hermes Agent、n8n、Pi-hole、監視、Tailscale を 24 時間稼働させ、restic で毎夜暗号化バックアップ。隣の GPU 機は Qwen などのローカルモデルを 1 つの OpenAI 互換 API で提供する。全イメージは digest で固定され、新規 Ubuntu から 1 コマンドで環境全体を再構築できる。",
+      "url": "https://github.com/sjespersen/homelab-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "CubePod v0.8.4：長時間エージェントセッションごとに Kata microVM、空き時間は使用量ゼロへ休止しルートファイルシステムを永続化（12 月 10 日リリース）",
+      "summary": "オープンソース（Apache-2.0）、Kubernetes ネイティブのエージェント用サンドボックス基盤。各セッションにハードウェア分離された Kata microVM を割り当て、ルートファイルシステムとワークスペースは永続ブロックストレージに置く。空き時間は Pod を削除して CPU とメモリをゼロにし、再開時は任意のノードで再マウントする。プロジェクト側の説明では再開は約 1 秒、API は E2B 互換で、単一ノードなら Docker Compose でも自己ホストできる。",
+      "url": "https://github.com/cubeplexai/cubepod",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

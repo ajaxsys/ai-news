@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "WinPod: turn a spare Windows PC into a remote MCP server — one exe lets an agent drive the desktop over Tailscale (Show HN, Dec 14)",
+      "summary": "An open-source (MIT) single Windows exe with no install and no admin rights: it embeds Tailscale (tsnet), serves MCP over Funnel, and gates pairing with OAuth scopes pc:read and pc:control, so an agent can screenshot, click, type, scroll and open apps. The console window is excluded from screen capture so the agent cannot read the pairing code; v1 is primary-display, coordinate-based only, and cannot drive the lock screen or UAC prompts.",
+      "url": "https://github.com/shifatmasud/winpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "homelab-agent: a €70 used mini PC running an always-on agent plus a GPU box for local models, the whole homelab as code (updated Dec 13)",
+      "summary": "An open-source (MIT) homelab-as-code setup: a cheap used mini PC runs Hermes Agent, n8n, Pi-hole, monitoring and Tailscale around the clock, with nightly encrypted restic backups, while a second GPU machine serves Qwen and other local models behind one OpenAI-compatible API. Every image is pinned by digest, and a fresh Ubuntu box becomes the whole setup with one command.",
+      "url": "https://github.com/sjespersen/homelab-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "CubePod v0.8.4: a Kata microVM per long-lived agent session, hibernating to zero usage with a persistent root filesystem (released Dec 10)",
+      "summary": "An open-source (Apache-2.0), Kubernetes-native sandbox platform for agents: each long-lived session gets a hardware-isolated Kata microVM with its root filesystem and workspace on persistent block storage; when idle it hibernates by deleting the pod, dropping CPU and memory to zero, and resumes by re-mounting on any node. The project claims roughly one-second resume, offers an E2B-compatible API, and can self-host single-node via Docker Compose.",
+      "url": "https://github.com/cubeplexai/cubepod",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

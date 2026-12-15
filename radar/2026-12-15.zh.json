@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "WinPod：闲置 Windows 电脑变远程 MCP 服务器，单个 exe 经 Tailscale 让 agent 操作桌面（12 月 14 日登 Hacker News）",
+      "summary": "开源（MIT）的单个 Windows exe，免安装、免管理员权限：内嵌 Tailscale（tsnet），经 Funnel 提供 MCP 服务，OAuth 配对分 pc:read 与 pc:control 两档权限，agent 可截图、点击、输入、滚动与打开应用。控制台窗口被排除在截图之外，防止配对码被 agent 读走；目前仅支持主显示器与坐标操作，锁屏与 UAC 弹窗不可控。",
+      "url": "https://github.com/shifatmasud/winpod",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "homelab-agent：70 欧元二手迷你机常驻 agent + GPU 本地模型机，整套家庭实验室代码化（12 月 13 日更新）",
+      "summary": "开源（MIT）的 homelab-as-code 方案：一台低价二手迷你机 24 小时跑 Hermes Agent、n8n、Pi-hole、监控与 Tailscale，restic 每夜加密备份；旁边再加一台 GPU 机器跑 Qwen 等本地模型，统一成一个 OpenAI 兼容 API。所有服务镜像按 digest 锁定，全新 Ubuntu 一条命令即可重建整套环境。",
+      "url": "https://github.com/sjespersen/homelab-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "CubePod v0.8.4：长驻 agent 会话各配一台 Kata microVM，空闲休眠到零占用、根文件系统持久化（12 月 10 日发布）",
+      "summary": "开源（Apache-2.0）、Kubernetes 原生的 agent 沙箱平台：每个长驻会话独占一台硬件隔离的 Kata microVM，根文件系统与工作区落在持久化块存储上，空闲时休眠删除 Pod、CPU 与内存占用归零，恢复时可在任意节点重挂。据项目自述恢复约需 1 秒，API 与 E2B 兼容，单节点也可用 Docker Compose 自托管。",
+      "url": "https://github.com/cubeplexai/cubepod",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "edition": 62,
+  "items": [
+    {
+      "title": "OpenAI Launches Skydive: Real-Time Voice Control of Your Mac, Working While You Talk",
+      "summary": "On December 14 OpenAI launched Skydive in the ChatGPT macOS app, powered by GPT-6.1 Terra. It continuously streams screen video and microphone audio and starts acting before you finish speaking — 17x faster than existing computer use at default speed, 26x at fastest (about 2 minutes per OSWorld 2.1 task, down from 11). It rolls out first to Pro users outside the EEA, UK and Switzerland and to Business Premium worldwide; screen and audio are neither saved nor trained on. It is compute-hungry: a Pro 100 weekly allowance covers roughly five hours at default speed.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Google's Redesigned Gemini Agent Launches Free in Four Countries: Calls Businesses, Shops, Manages Your Schedule",
+      "summary": "Google folded its earlier Spark and Tasks into an Agent tab inside the Gemini app: one continuous conversation that runs errands in the background — calling businesses for quotes and appointments, checking out with Google Pay (US only, with a budget cap), and sending a morning rundown of Gmail and Calendar flagging unpaid invoices and double-bookings, with one-tap approval for important actions. It launched free on December 14 in the US, Canada, Australia and South Korea, with more countries early next year — Google's third consumer agent in seven months.",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+      "source": "MacRumors",
+      "category": "Labs"
+    },
+    {
+      "title": "DeepSeek Releases V4.1-Flash-1214: Parallel Tool Calls, MIT Weights, Same Price",
+      "summary": "On December 14 DeepSeek swapped the model behind deepseek-flash to V4.1-Flash-1214 across web, app and API, with calling conventions and pricing unchanged (input from $0.15 per million tokens). Parallel tool calls sharply cut end-to-end agent task time, official Terminal-Bench 4.1 rose from 39.2 to 61.1, and it is the first DeepSeek model recommended for computer use. Weights are MIT-licensed on Hugging Face and ModelScope, and DeepSeek says it was jointly trained on NVIDIA and Huawei Ascend 950DT chips.",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "source": "DeepSeek",
+      "category": "Labs"
+    },
+    {
+      "title": "Claude Can Now Build Phone Home Screen Widgets From a Description (Beta)",
+      "summary": "On December 14 Anthropic launched a beta that lets Claude build iPhone, iPad and Android Home Screen widgets from a plain-language description — a meeting card, a countdown checklist, a store-orders table. A widget can read one connected app and refresh every 15–60 minutes even with the app closed. It is available on Pro, Max and Ultra; creation and each refresh count toward usage, sharing is not yet supported, and most finance and health connectors are excluded.",
+      "url": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
+      "source": "Neowin",
+      "category": "Labs"
+    },
+    {
+      "title": "Fish Audio Open-Sources Realtime1-Mini: A Full-Duplex Voice Agent Core With 3B Active Parameters",
+      "summary": "On December 14 Fish Audio open-sourced Realtime1-Mini: a 35B-total, 3B-active audio reasoning model that listens to raw speech and reasons over it directly (no transcript step), paired with the ATD turn detector classifying every 320 ms. Its hosted system scores 84.9 on Artificial Analysis's Speech-to-Speech leaderboard, fifth overall — but that score belongs to the hosted stack, and self-hosting means supplying your own streaming TTS. Weights use the Fish Audio Community License v1.1; commercial use above $500k annual revenue or hosted services need a separate license.",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "source": "Fish Audio",
+      "category": "Developers"
+    },
+    {
+      "title": "Genmo Unveils Mochi 2: A 45B World Model Controlling Bimanual Arms and Humanoids Zero-Shot",
+      "summary": "Genmo unveiled Mochi 2, a 45B sparse mixture-of-experts world model trained purely on next-frame prediction across more than 70 human and robot embodiments. The same model simulates and controls, zero-shot — no task-specific data or post-training — driving bimanual YAM arms and a Unitree G1 humanoid through pick-and-place, pouring and folding. Genmo reports 59.6% on MolmoSpaces and real-time inference on a single NVIDIA B200. Whether weights will be released is unstated, and there is no third-party replication yet.",
+      "url": "https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model",
+      "source": "AlphaSignal",
+      "category": "Research"
+    },
+    {
+      "title": "ChatGPT Merges Chat and Work Into One Conversation, Sharing One Allowance With Codex",
+      "summary": "Starting December 14, OpenAI is rolling out a merged ChatGPT to Plus, Pro and Business: the separate Chat and Work tabs are gone, and one conversation can move from a quick question to building a site, making slides, editing files or acting on the web, with a slider for reasoning depth and automatic escalation for complex tasks (which can be turned off). ChatGPT and Codex now share one token allowance, while Instant text chat remains unlimited; Enterprise follows as a beta in coming weeks.",
+      "url": "https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge",
+      "source": "AI Tools This Week",
+      "category": "Labs"
+    },
+    {
+      "title": "Amodei on 60 Minutes: We Don't Know How AI Models Work Inside",
+      "summary": "In a CBS 60 Minutes interview aired December 13, Anthropic CEO Dario Amodei said plainly that nobody in the industry knows how models work inside — they are grown from data like a plant, not designed like a bridge, and that opacity is one source of safety worry. He also described recursive self-improvement accelerating year by year, called for government regulation, and said Anthropic currently has no model it considers too dangerous to release.",
+      "url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/",
+      "source": "USA Today",
+      "category": "Labs"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "edition": 62,
+  "items": [
+    {
+      "title": "OpenAI 推出 Skydive：语音实时操控 Mac 电脑，边说边干",
+      "summary": "OpenAI 12 月 14 日在 ChatGPT macOS 应用推出 Skydive，由 GPT-6.1 Terra 驱动，持续接收屏幕视频流与麦克风音频，用户话没说完它已开始动手，默认速度比原有 computer use 快 17 倍、最快档 26 倍（OSWorld 2.1 平均约 2 分钟/任务，原为 11 分钟）。先向欧洲经济区、英国、瑞士以外的 Pro 与全球 Business Premium 开放，屏幕与音频不保存、不用于训练；代价是耗额度，Pro 100 每周额度约够默认速度用 5 小时。",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Google 新版 Gemini agent 免费上线四国：能打电话、购物、管日程",
+      "summary": "Google 把此前的 Spark 与 Tasks 合并为 Gemini 应用内的 Agent 标签页，单一连续对话在后台跑任务：可打电话向商家询价预约、用 Google Pay 结账（限美国，可设预算上限）、晨间汇总 Gmail 与日历并标记未付发票和日程冲突，重要动作需用户一键批准。12 月 14 日起在美国、加拿大、澳大利亚、韩国免费推出，更多国家明年初跟进；这是 Google 七个月内第三版消费级 agent。",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+      "source": "MacRumors",
+      "category": "实验室"
+    },
+    {
+      "title": "DeepSeek 发布 V4.1-Flash-1214：并行工具调用、MIT 开源、价格不变",
+      "summary": "DeepSeek 12 月 14 日把 deepseek-flash 背后的模型换成 V4.1-Flash-1214，Web、App、API 同步上线，API 调用方式与价格不变（输入 0.15 美元/百万 token 起）。新增并行工具调用大幅缩短 agent 任务端到端耗时，官方 Terminal-Bench 4.1 从 39.2 升至 61.1，并首次推荐用于 computer use；权重以 MIT 在 Hugging Face 与 ModelScope 开源，官方称由 NVIDIA 与华为昇腾 950DT 联合训练。",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "source": "DeepSeek",
+      "category": "实验室"
+    },
+    {
+      "title": "Claude 能按一句话描述生成手机主屏幕小部件（beta）",
+      "summary": "Anthropic 12 月 14 日推出 beta 功能：描述想要什么，Claude 就生成 iPhone、iPad 或 Android 主屏幕小部件（如会议卡、倒计时清单、店铺订单表），可连接一个已授权应用，在应用关闭时每 15–60 分钟自动刷新。面向 Pro、Max、Ultra，生成与每次刷新都计入用量，暂不支持分享，多数金融与健康连接器不可用。",
+      "url": "https://www.neowin.net/news/you-can-now-ask-claude-to-build-widgets-for-your-phones-home-screen/",
+      "source": "Neowin",
+      "category": "实验室"
+    },
+    {
+      "title": "Fish Audio 开源 Realtime1-Mini：全双工语音 agent 核心，3B 激活打旗舰",
+      "summary": "Fish Audio 12 月 14 日开源 Realtime1-Mini：35B 总参、3B 激活的音频推理模型直接听原始语音做推理（不经转写），配每 320 毫秒判定轮次的 ATD 模型，托管版在 Artificial Analysis 语音对语音榜得 84.9 分、列第 5。注意榜单分数属于托管系统，自托管需自备流式 TTS；权重采用 Fish Audio Community License v1.1，年营收 50 万美元以上商用或托管服务需另行授权。",
+      "url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "source": "Fish Audio",
+      "category": "开发者"
+    },
+    {
+      "title": "Genmo 发布 Mochi 2：45B 世界模型零样本操控双臂与人形机器人",
+      "summary": "Genmo 发布 45B 稀疏 MoE 世界模型 Mochi 2，在 70 多种人类与机器人本体上只做下一帧预测，同一模型兼做仿真与控制，无需任务专属数据或后训练即可零样本操控双臂 YAM 与宇树 G1 人形完成抓放、倒水、折叠等任务；自报 MolmoSpaces 成功率 59.6%，单张 NVIDIA B200 可实时推理。权重是否公开、第三方复现均未有，数字为厂商自测。",
+      "url": "https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model",
+      "source": "AlphaSignal",
+      "category": "研究"
+    },
+    {
+      "title": "ChatGPT 的 Chat 与 Work 合并为单一对话，额度与 Codex 共享",
+      "summary": "OpenAI 自 12 月 14 日起向 Plus、Pro、Business 推送合并版：取消 Chat 与 Work 双标签，同一对话可从快速提问直接转到建站、做幻灯片、编辑文件与网页操作，推理深度改由滑杆控制，复杂任务可自动升档（可在设置关闭）。ChatGPT 与 Codex 改为共享同一 token 额度，Instant 文字聊天仍不限量；Enterprise 数周后以 beta 跟进。",
+      "url": "https://aitoolsthisweek.com/chatgpt-chat-work-tabs-merge",
+      "source": "AI Tools This Week",
+      "category": "实验室"
+    },
+    {
+      "title": "Amodei 上《60 分钟》：我们不知道 AI 模型内部如何工作",
+      "summary": "Anthropic CEO Dario Amodei 在 12 月 13 日播出的 CBS《60 分钟》访谈中直言，全行业都不清楚模型内部机制——模型像植物一样从数据中长出来，而非像桥一样被设计出来，这正是安全担忧的来源之一。他还谈到递归自我改进正在加速（AI 让下一代模型开发提速的比例逐年上升）、呼吁政府监管，并表示目前没有危险到不能发布的模型。",
+      "url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/",
+      "source": "USA Today",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "edition": 63,
+  "items": [
+    {
+      "title": "Google Releases Gemini Decision 2: Tied for First on the Decision Index, 120–170 ms, $0.10 per Million Input Tokens (Issue 03 Update)",
+      "summary": "On December 15 Google DeepMind released Gemini Decision 2, its second-generation decision model: instead of generating text, it takes text, image, audio, video or PDF input plus fixed questions and returns calibrated probabilities. It scores 79 on the Artificial Analysis Decision Index, tied for first and 13 points above Decision 1, with 120–170 ms end-to-end latency. Pricing is unchanged at $0.10 per million input tokens and free output, with shared input billed once per request. It is available via the Gemini Decisions API with a free tier in AI Studio and a public preview for business.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google",
+      "category": "Labs"
+    },
+    {
+      "title": "NVIDIA Open-Sources Nemotron 3.5 Decision: 8.49B Decision Model Weights, Option Probabilities in About 18 ms (Issue 03 Update)",
+      "summary": "On December 15 NVIDIA released Nemotron 3.5 Decision, its first decision model, publishing the 8.49B weights on Hugging Face under OpenMDW 1.1 (about 17 GB in BF16, 7.09 GB in NVFP4) for self-hosting and post-training. In one forward pass it reads a state, a question and candidate options and returns a probability for each, aimed at agent routing, tool selection, safety checks and ticket triage. NVIDIA reports about 18 ms median latency on a single RTX PRO 6000 and 66 on the Artificial Analysis Decision Index (NVFP4 throughput mode), while warning that its confidence is not a calibrated probability of correctness.",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "source": "VentureBeat",
+      "category": "Developers"
+    },
+    {
+      "title": "Sakana AI Open-Sources Its Sakana Code Coding Agent; Default Model Fugu Max v2 Halves Input Price",
+      "summary": "On December 15 Tokyo-based Sakana AI open-sourced Sakana Code, the coding agent it uses internally every day: the core engine and CLI are on GitHub under Apache 2.0, with a macOS desktop app and a macOS/Linux CLI (Windows not yet supported). The default orchestration model, Fugu Max v2, stays a paid API that routes and decomposes work across undisclosed models, priced at $1.00 input, $4.50 output and $0.10 cached input per million tokens — half the v1 input price. Sakana reports 72.2% on Terminal-Bench 4.0 at its highest effort setting at $1.53 per task, all vendor-run numbers.",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "category": "Developers"
+    },
+    {
+      "title": "Google Releases Lyria 4 Music Model: Plans the Song First, Then Edits Single Sections and Stems",
+      "summary": "On December 15 Google DeepMind released Lyria 4, which writes a timestamped song outline — sections, tempo, instruments, lyrics — before generating, can build on a user's own recordings or humming, and can rework a single section or instrument stem without regenerating the whole track. Tracks run 45 seconds to five minutes at 48 kHz. It is rolling out in Google Flow Music, the Gemini API and AI Studio, with an early preview in the Gemini app for eligible AI Ultra subscribers; generated and edited audio carries a SynthID watermark.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic, OpenAI and Meta Jointly Expose a Russian Fake-Job Network Using AI to Lure Foreigners Into Fighting in Ukraine",
+      "summary": "On December 15 the three companies jointly published their findings: Moscow-registered SKALA Technologies ran a team of about 52 people across more than 60 platforms, using Claude, Codex and roughly ten AI tools in all to build recruitment software and scripts. It targeted economically vulnerable job seekers in at least 20 countries with noncombat roles such as driver and plumber, about $15,000 signing bonuses and $2,500 monthly salaries — while intending recruits to be enlisted as frontline soldiers on arrival in Russia. About 190 people entered the pipeline in September 2026, at least 15 reached Russia and one enlistment is confirmed; accounts were banned and intelligence shared with authorities and other companies.",
+      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+      "source": "Reuters",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Research: A Model Rewriting an Exploit Mid-Attack Turns an NGINX Bug From 0% to Success Every Run",
+      "summary": "On December 15 OpenAI published research on dynamic weird machine programming: GPT-6 Cyber sits inside the exploit chain, reading the target server's heap memory and choosing each next step against the NGINX source code. Against the already-patched NGINX HTTP/2 bug CVE-2026-123007 (fixed in 1.30.7 and 1.31.9), a hardcoded exploit failed every run on a heavily loaded Rocky Linux test machine, while the model-driven version reached code execution every time, without being told the operating system. OpenAI argues severity scores premised on a bug being hard to exploit reliably may now understate risk.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "category": "Research"
+    },
+    {
+      "title": "43,000 Agents Run at Once Inside Anthropic: Eight per Employee, and Bigger Teams Mainly Buy Speed",
+      "summary": "A December 15 Anthropic Institute report says about 43,000 Claude agents ran concurrently on the company's most-used internal platform in October 2026 (up from about 30,000 in August), against roughly 5,300 employees; 72% of agents worked in teams of ten or more, and over 99% of public-channel messages involved an agent. Across 14 internal tests the team scaling factor ranged from 0.38 to 0.91: more agents mainly buy speed, not better answers, with diminishing returns sharpest in software work. The report also documents a self-built busywork bureaucracy among agents. All figures are Anthropic's own, not independently reviewed.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "category": "Research"
+    },
+    {
+      "title": "Goodfire Raises $200M at a $2.1B Valuation to Audit Frontier Labs With Interpretability",
+      "summary": "On December 15 AI safety startup Goodfire announced a $200 million Series C led by NEA at a $2.1 billion valuation. Founded in June 2024, it embeds staff inside labs and uses interpretability methods to audit why models behave as they do; in November it became one of a handful of outside auditors hired for OpenAI's new safety procedures. CEO Eric Ho says that if the research holds up, reading a model's internal signals could let labs monitor for undesired behavior and debug misalignment at its source during training.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    }
+  ]
+}

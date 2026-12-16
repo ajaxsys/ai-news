@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源的 headless 多机编排底座：每台机器跑一个小 Rust daemon，为 Codex、Claude Code 与 Hermes Agent 会话各维护一个持久 PTY，关掉终端或重启 daemon 也不丢会话。脚本、GUI 或另一个 agent 都经同一套版本化 JSON 契约派活、等状态、收通知与看 diff；远程走 NetBird 或 Tailscale（Linux）覆盖网络，无中央服务器。目前仍是 pre-1.0 实验阶段。",
+      "title": "pohunek：无界面的多机 coding agent 底座，每台机器一个 Rust daemon、统一 JSON 契约（12 月持续更新，MIT）",
+      "url": "https://github.com/zajca/pohunek"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源编排工具，支持 Claude Code、Antigravity 与 OpenCode：每个仓库的 agent 先写计划、经领队或人工批准后再动手，产出的 PR 由另一厂商的 agent 审查；桌面、浏览器、安卓手机与 CLI 共用同一 daemon。主机、笔记与密封密钥放在统一知识库里，agent 能使用密钥却读不到原文，多机之间可经中继或 Tailscale 配对。注意 worker 默认跳过权限确认，可在设置中关闭。",
+      "title": "agent-mesh：跨仓库跨机器的 agent 小队，计划先批、跨厂商互审 PR，密钥只用不读（12 月 14 日更新，Apache-2.0）",
+      "url": "https://github.com/Luisotee/agent-mesh"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "面向 macOS 与 Windows 的开源远程桌面：浏览器即可控制，跨网推荐走 Tailscale，也可自托管信令服务器。内置 MCP 服务器让 Claude Code、Codex 等 agent 读取屏幕元素树、截图、执行命令与传文件；被操作的电脑每次都会弹窗确认并标明是 AI，登录密码由 NexaDesk 代填、agent 本身看不到密码与验证码。",
+      "title": "NexaDesk：开源远程桌面自带 MCP，agent 经 Tailscale 操作获准的 Mac 与 Windows（12 月 16 日更新，AGPL-3.0）",
+      "url": "https://github.com/dollarkillerx/NexaDesk"
+    }
+  ]
+}

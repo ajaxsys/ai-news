@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source headless backbone for running coding agents across machines: a small Rust daemon on each host keeps a durable PTY per Codex, Claude Code or Hermes Agent session, surviving closed terminals and daemon restarts. Scripts, GUIs or another agent drive everything through one versioned JSON contract — dispatch work, wait on state, collect notifications, read diffs — over a NetBird or Tailscale (Linux) overlay with no central server. Still pre-1.0 and experimental.",
+      "title": "pohunek: a headless multihost backbone for coding agents, one Rust daemon per machine and one JSON contract (updated through December, MIT)",
+      "url": "https://github.com/zajca/pohunek"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source orchestrator for Claude Code, Antigravity and OpenCode: an agent in each repo writes a plan first, builds only after lead or human approval, and gets its PR reviewed by another vendor's agent, all steered from desktop, browser, Android or CLI against one daemon. Hosts, notes and sealed secrets live in one knowledge store that agents can use without reading, and machines pair over a relay or Tailscale. Note that workers skip permission prompts by default; that can be turned off.",
+      "title": "agent-mesh: an agent team across repos and machines — plan first, cross-vendor PR reviews, secrets used but never read (updated December 14, Apache-2.0)",
+      "url": "https://github.com/Luisotee/agent-mesh"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source remote desktop for macOS and Windows controllable from any browser, with Tailscale recommended across networks or a self-hosted signaling server. Its built-in MCP server lets agents such as Claude Code and Codex read the screen as an element tree, take screenshots, run commands and transfer files; the operated computer prompts on every AI connection and marks it as AI, while NexaDesk signs in with the saved password so the agent never sees passwords or one-time codes.",
+      "title": "NexaDesk: open-source remote desktop with built-in MCP, letting agents operate approved Macs and Windows PCs over Tailscale (updated December 16, AGPL-3.0)",
+      "url": "https://github.com/dollarkillerx/NexaDesk"
+    }
+  ]
+}

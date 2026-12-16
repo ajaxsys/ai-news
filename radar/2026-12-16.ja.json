@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "複数マシンでコーディングエージェントを動かすためのオープンソース基盤。各ホストの小さな Rust デーモンが Codex、Claude Code、Hermes Agent のセッションごとに永続 PTY を保持し、ターミナルを閉じてもデーモンを再起動してもセッションは残る。スクリプト、GUI、別のエージェントはすべて同一のバージョン付き JSON 契約で作業投入、状態待ち、通知収集、差分確認を行い、遠隔接続は NetBird または Tailscale（Linux）のオーバーレイ経由で中央サーバーは不要。現在は pre-1.0 の実験段階。",
+      "title": "pohunek：画面なしの複数マシン向けコーディングエージェント基盤。各マシンに Rust デーモン、統一 JSON 契約（12 月も更新中、MIT）",
+      "url": "https://github.com/zajca/pohunek"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Claude Code、Antigravity、OpenCode に対応するオープンソースのオーケストレーター。各リポジトリのエージェントがまず計画を書き、リードまたは人の承認後に実装し、PR は別ベンダーのエージェントがレビューする。操作はデスクトップ、ブラウザ、Android、CLI から同一デーモンに対して行う。ホスト、メモ、封印された秘密情報は一つの知識ストアに置かれ、エージェントは中身を読まずに利用でき、マシン同士はリレーまたは Tailscale でペアリングする。なお worker は既定で権限確認を省略するが、設定で無効化できる。",
+      "title": "agent-mesh：リポジトリとマシンをまたぐエージェントチーム。計画を先に承認、別ベンダーが PR をレビュー、秘密情報は使えても読めない（12 月 14 日更新、Apache-2.0）",
+      "url": "https://github.com/Luisotee/agent-mesh"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "macOS と Windows 向けのオープンソース遠隔デスクトップで、ブラウザから操作でき、ネットワークをまたぐ場合は Tailscale が推奨され、シグナリングサーバーの自己ホストも可能。内蔵 MCP サーバーにより Claude Code や Codex などのエージェントが画面を要素ツリーとして読み、スクリーンショット取得、コマンド実行、ファイル転送を行える。操作される側は AI 接続のたびに確認画面を表示し、保存済みパスワードは NexaDesk が代わりに入力するため、エージェント自身はパスワードやワンタイムコードを見られない。",
+      "title": "NexaDesk：MCP 内蔵のオープンソース遠隔デスクトップ。許可された Mac と Windows を Tailscale 経由でエージェントが操作（12 月 16 日更新、AGPL-3.0）",
+      "url": "https://github.com/dollarkillerx/NexaDesk"
+    }
+  ]
+}

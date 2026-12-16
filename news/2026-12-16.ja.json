@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "edition": 63,
+  "items": [
+    {
+      "title": "Google、Gemini Decision 2 を発表：意思決定指数で首位タイ、120〜170 ミリ秒、入力 100 万トークン 0.10 ドル（Issue 03 追跡更新）",
+      "summary": "Google DeepMind は 12 月 15 日、第 2 世代の意思決定モデル Gemini Decision 2 を発表した。テキストを生成せず、テキスト・画像・音声・動画・PDF の入力と固定の質問に対して校正済み確率を返す。Artificial Analysis Decision Index は 79 点で首位タイ（Decision 1 比 +13 点）、エンドツーエンド遅延は 120〜170 ミリ秒。価格は据え置きで入力 100 万トークンあたり 0.10 ドル、出力は無料、共有入力はリクエストごとに 1 回だけ課金される。Gemini Decisions API 経由で AI Studio に無料枠があり、企業向けは公開プレビューだ。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google",
+      "category": "ラボ"
+    },
+    {
+      "title": "NVIDIA、Nemotron 3.5 Decision を公開：8.49B 意思決定モデルの重みを公開、約 18 ミリ秒で選択肢の確率を返す（Issue 03 追跡更新）",
+      "summary": "NVIDIA は 12 月 15 日、初の意思決定モデル Nemotron 3.5 Decision を発表した。8.49B パラメータの重みを OpenMDW 1.1 で Hugging Face に公開し（BF16 約 17GB、NVFP4 約 7.09GB）、自前ホスティングと後学習が可能だ。状態・質問・候補を 1 回の順伝播で読み、各選択肢の確率を返す。用途はエージェントのルーティング、ツール選択、安全チェック、チケット仕分け。RTX PRO 6000 1 枚で中央値約 18 ミリ秒、Artificial Analysis Decision Index は 66 点（NVFP4 スループットモード）と公表されたが、信頼度は校正済みの正解確率ではないと注意喚起されている。",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "source": "VentureBeat",
+      "category": "開発者"
+    },
+    {
+      "title": "Sakana AI、コーディングエージェント Sakana Code を公開、既定モデル Fugu Max v2 は入力価格が半額に",
+      "summary": "東京の Sakana AI は 12 月 15 日、社内で日常的に使うコーディングエージェント Sakana Code を公開した。コアエンジンと CLI は Apache 2.0 で GitHub にあり、macOS デスクトップアプリと macOS/Linux CLI が提供される（Windows は未対応）。既定のオーケストレーションモデル Fugu Max v2 は非公開の有料 API で、未公表の複数モデルへタスクを振り分けて分解する。価格は入力 1.00、出力 4.50、キャッシュ入力 0.10 ドル／100 万トークンで、入力価格は v1 の半額だ。Terminal-Bench 4.0 最高設定で 72.2%、1 タスク 1.53 ドルという数字はすべて自社測定だ。",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "category": "開発者"
+    },
+    {
+      "title": "Google、音楽モデル Lyria 4 を発表：まず曲構成を計画し、区間やステムを部分編集",
+      "summary": "Google DeepMind は 12 月 15 日、Lyria 4 を発表した。生成前にタイムスタンプ付きの曲アウトライン（区間、テンポ、楽器、歌詞）を書き、ユーザー自身の録音や鼻歌を土台にでき、全体を作り直さず単一の区間や楽器ステムだけを直せる。曲長は 45 秒〜5 分、48kHz。即日 Google Flow Music、Gemini API、AI Studio で提供が始まり、Gemini アプリでは対象の AI Ultra 加入者向けに早期プレビューされる。生成・編集された音声には SynthID ウォーターマークが入る。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、OpenAI、Meta、AI で外国人をウクライナ参戦へ誘うロシア側の偽求人ネットワークを共同で暴露",
+      "summary": "3 社は 12 月 15 日、調査結果を共同で公表した。モスクワ登録の SKALA Technologies は約 52 人のチームで 60 超のプラットフォームを運用し、Claude、Codex など約 10 種の AI ツールで採用ソフトと台本を構築していた。運転手や配管工といった非戦闘職、約 1.5 万ドルの契約金、月給約 2500 ドルを餌に、少なくとも 20 か国の経済的に脆弱な求職者を狙い、実際にはロシア到着後に前線兵士として入隊させる意図だった。2026 年 9 月には約 190 人が手続きに入り、少なくとも 15 人がロシアに到着、1 人の入隊が確認された。関連アカウントは停止され、情報は当局や他社と共有された。",
+      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+      "source": "Reuters",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI 研究：攻撃の途中でモデルが exploit を書き換え、NGINX の脆弱性が 0% から毎回成功に",
+      "summary": "OpenAI は 12 月 15 日、dynamic weird machine programming の研究を発表した。GPT-6 Cyber が利用チェーンの中に入り、対象サーバーのヒープメモリを読みながら NGINX のソースコードと照らして次の一手を選ぶ。修正済みの NGINX HTTP/2 脆弱性 CVE-2026-123007（修正版 1.30.7 / 1.31.9）では、高負荷の Rocky Linux テスト機で固定の exploit が毎回失敗したのに対し、モデル駆動版は OS を教えられなくても毎回コード実行に到達した。「確実な悪用は難しい」前提の深刻度評価はリスクを過小評価しかねないと OpenAI は主張する。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 社内で 4.3 万体のエージェントが同時稼働：社員 1 人あたり 8 体、チーム拡大は主に速度を買う",
+      "summary": "Anthropic Institute の 12 月 15 日の報告によると、2026 年 10 月に同社の最頻用社内プラットフォームでは約 4.3 万体の Claude エージェントが同時に稼働していた（8 月は約 3 万体）。社員は約 5300 人で、72% のエージェントが 10 体以上のチームで協働し、公開チャンネルのメッセージの 99% 超がエージェント絡みだった。14 件の社内テストではチーム規模因子が 0.38〜0.91 で、エージェントを増やすことは主に速度を買い、より良い答えにはつながりにくく、ソフトウェア作業で収穫逓減が最も顕著だった。エージェントが自ら作った煩雑な手続きの busywork ループも記録されている。数値はすべて Anthropic 自身の測定で、独立した検証はない。",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "category": "研究"
+    },
+    {
+      "title": "Goodfire、2 億ドル調達で評価額 21 億ドル：解釈可能性でフロンティアラボを監査",
+      "summary": "AI 安全スタートアップ Goodfire は 12 月 15 日、NEA 主導の 2 億ドルのシリーズ C を発表し、評価額は 21 億ドルとなった。2024 年 6 月設立で、ラボ内部に人員を常駐させ、解釈可能性の手法でモデルがなぜそう振る舞うかを監査する。11 月には OpenAI の新しい安全手続きで雇われた数少ない外部監査者の 1 つになった。CEO の Eric Ho は、研究が順調ならモデルの内部信号を読むことで望ましくない振る舞いを監視し、学習中にミスアラインメントを源流でデバッグできると述べている。",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    }
+  ]
+}

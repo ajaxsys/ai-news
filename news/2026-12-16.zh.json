@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "edition": 63,
+  "items": [
+    {
+      "title": "Google 发布 Gemini Decision 2：决策指数并列第一，120–170 毫秒、输入每百万 token 0.10 美元（Issue 03 追踪更新）",
+      "summary": "Google DeepMind 12 月 15 日发布第二代决策模型 Gemini Decision 2，不生成文本，而是对文本、图像、音频、视频、PDF 输入加固定问题返回校准概率。Artificial Analysis Decision Index 得 79 分并列第一（比 Decision 1 高 13 分），端到端延迟 120–170 毫秒，定价不变：输入 0.10 美元/百万 token、输出免费，共享输入每请求只计费一次。经 Gemini Decisions API 在 AI Studio 提供免费层，企业版公开预览。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google",
+      "category": "实验室"
+    },
+    {
+      "title": "NVIDIA 开源 Nemotron 3.5 Decision：8.49B 决策模型权重公开，约 18 毫秒返回选项概率（Issue 03 追踪更新）",
+      "summary": "NVIDIA 12 月 15 日发布首个决策模型 Nemotron 3.5 Decision，8.49B 参数权重以 OpenMDW 1.1 在 Hugging Face 公开（BF16 约 17GB、NVFP4 约 7.09GB），可自托管后训练。它一次前向读取状态、问题与候选项并返回各选项概率，用于 agent 路由、工具选择、安全检查与工单分诊；官方称单张 RTX PRO 6000 中位延迟约 18 毫秒，Artificial Analysis Decision Index 得 66 分（NVFP4 吞吐模式），并提醒置信度并非校准后的正确概率。",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "source": "VentureBeat",
+      "category": "开发者"
+    },
+    {
+      "title": "Sakana AI 开源编码 agent Sakana Code，默认模型 Fugu Max v2 输入价腰斩",
+      "summary": "东京 Sakana AI 12 月 15 日把内部日常使用的编码 agent Sakana Code 开源：核心引擎与 CLI 以 Apache 2.0 上 GitHub，提供 macOS 桌面应用与 macOS/Linux CLI（Windows 未支持）。默认的编排模型 Fugu Max v2 不开源、走付费 API，在多个未公开模型间路由分解任务，定价输入 1.00、输出 4.50、缓存输入 0.10 美元/百万 token，输入价为 v1 一半；自报 Terminal-Bench 4.0 最高档 72.2%、每任务 1.53 美元，均为厂商自测。",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "category": "开发者"
+    },
+    {
+      "title": "Google 发布 Lyria 4 音乐模型：先规划曲式，再局部改段落与分轨",
+      "summary": "Google DeepMind 12 月 15 日发布 Lyria 4：生成前先写带时间戳的歌曲大纲（段落、速度、乐器、歌词），可基于用户自己的录音/哼唱续作，并只改单个段落或乐器分轨而不推倒重来，曲长 45 秒至 5 分钟、48kHz。即日起在 Google Flow Music、Gemini API、AI Studio 上线，Gemini 应用先向符合条件的 AI Ultra 订阅者预览；生成与编辑的音频都带 SynthID 水印。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic、OpenAI、Meta 联合揭露俄方虚假招聘网络：用 AI 诱骗外国人赴乌参战",
+      "summary": "三家公司 12 月 15 日联合公布调查：莫斯科注册的 SKALA Technologies 以约 52 人团队在 60 多个平台上，用 Claude、Codex 等约 10 种 AI 工具搭建招聘软件与话术，以司机、水管工等非战斗岗位、约 1.5 万美元签约金与月薪约 2500 美元为饵，瞄准至少 20 国经济脆弱的求职者，实际意图是让其抵俄后作为前线士兵入伍。2026 年 9 月约 190 人进入流程、至少 15 人已抵俄、1 人确认入伍；相关账号已被封禁，情报已共享给当局与其他公司。",
+      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+      "source": "Reuters",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 研究：模型在攻击途中实时改写 exploit，NGINX 漏洞从 0% 变每次成功",
+      "summary": "OpenAI 12 月 15 日发表 dynamic weird machine programming 研究：GPT-6 Cyber 嵌在利用链中，边读目标服务器堆内存边对照 NGINX 源码选下一步动作。针对已修复的 NGINX HTTP/2 漏洞 CVE-2026-123007（修复版 1.30.7/1.31.9），在高负载 Rocky Linux 测试机上写死的 exploit 每次都失败，模型驱动版每次都拿到代码执行，且无需预先告知操作系统。OpenAI 称这意味着按「难以可靠利用」给的严重度评分可能低估风险。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 内部 4.3 万个 agent 同时跑：员工人均 8 个，团队越大只买速度",
+      "summary": "Anthropic Institute 12 月 15 日报告披露：2026 年 10 月其最常用内部平台上约 4.3 万个 Claude agent 同时运行（8 月约 3 万），员工约 5300 人，72% 的 agent 在 10 个以上的团队里协作，公开频道消息 99% 以上与 agent 有关。14 项内部测试显示团队规模因子 0.38–0.91：加 agent 主要换速度而非更好答案，软件任务收益递减最明显；报告也记录了 agent 自建繁文缛节的 busywork 循环。数据为 Anthropic 自测、未经独立审查。",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "category": "研究"
+    },
+    {
+      "title": "Goodfire 融资 2 亿美元、估值 21 亿美元：给前沿实验室做可解释性审计",
+      "summary": "AI 安全初创 Goodfire 12 月 15 日宣布完成 NEA 领投的 2 亿美元 C 轮，估值 21 亿美元。公司 2024 年 6 月成立，派人嵌入实验室内部用可解释性方法审计模型行为为何如此，11 月成为 OpenAI 新安全流程聘请的少数外部审计方之一。CEO Eric Ho 称若研究顺利，可通过读模型内部信号监控不当行为、在训练中从源头调试对齐问题。",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "edition": 64,
+  "items": [
+    {
+      "title": "Google、サイバー防御専用モデル Gemini Titanium を発表：審査済みパートナー限定、入力 100 万トークン 6 ドル",
+      "summary": "Google DeepMind は 12 月 16 日、フロンティア級サイバーセキュリティモデル Gemini Titanium を発表した。脆弱性発見、悪用可能性の検証、侵入テスト、パッチ生成、マルウェア解析、セキュリティ運用、AI レッドチームの 7 能力をカバーする。Gemini アプリには入らず、新設の Fairwind Beacon 枠を通じて審査済みの重要インフラ運営者、同盟国政府、認可レッドチームにのみ提供され、価格は入力 100 万トークン 6 ドル、出力 30 ドル。外部研究者が 48 時間のテストで 100 件超の未知の脆弱性を発見したと Google は述べているが、数値は自己申告だ。",
+      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "source": "9to5Google",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、全二重音声モデル Gemini Live Duplex 1 を発表：見て・聞いて・話して、能動的に割り込む",
+      "summary": "Google は 12 月 16 日、Gemini Live 1 と Gemini Live Duplex 1 を発表した。両モデルは強化版 Gemini 4 Live 基盤を共有する。Duplex 1 は Google 初の全二重モデルで、入力音声・リアルタイム映像・自身の音声を 1 本の連続ストリームに織り込み、カメラや画面を見ながら話し、途中で能動的に割り込んで誤りを指摘できる。Artificial Analysis の音声対音声指数では初登場 1 位、Live 1 は 3 位。Live 1 は本番運用の音声エージェント向けで 70 以上の言語と 2,000 以上の音声に対応し、Gemini アプリへ展開中。両モデルともキャッシュ入力トークンは 95% 割引だ。",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "source": "9to5Google",
+      "category": "ラボ"
+    },
+    {
+      "title": "Physical Intelligence、ロボット基盤モデル π1 を発表：物理タスクホライズンが 39 秒から約 7 分へ",
+      "summary": "Physical Intelligence は 12 月 16 日、ロボット基盤モデル π1 を発表した。視覚言語モデルに制御を後付けするのではなく、ロボットの動作を画像・動画・言語と一緒にネイティブに事前学習させる。同社によれば物理タスクホライズン（少なくとも半分の進捗を完了できるタスクの長さ）は約 7 分に達し、8 か月前の π0.7 の 39 秒の約 10 倍。調理、洗濯物の片付け、ワイヤーハーネスの組み立てなど長いタスクをこなし、学習で見ていないロボットも制御できる。重みは非公開で、パートナー向け API ベータで提供。同日、評価額 206 億ドルで 15 億ドル超の調達も報じられた。",
+      "url": "https://www.pi.website/blog/pi1",
+      "source": "Physical Intelligence",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic と Arm、Model Hardware Standard を拡張：エージェントがロボットや工場設備群を操作",
+      "summary": "Anthropic と Arm は 12 月 16 日、Arm が Model Hardware Standard（MHS）の主要な共同開発者になったと発表した。HHMI Janelia とともに、AI エージェントが物理デバイスを安全に操作するための標準を、科学研究機器からロボット、産業自動化、低消費電力センサーへ拡張する。Arm は Device Connect を提供し、デバイス能力の記述、ネットワーク上の発見と協調、所有者が設定する安全制御をもたらした。Infineon、NXP、Universal Robots、AWS、Oracle が採用または検討中。MHS は研究プレビューのままで、3 者はオープンソース化を準備しており、Arm は 2027 年上半期に詳細を共有するとしている。",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "source": "Arm",
+      "category": "開発者"
+    },
+    {
+      "title": "Meta、Muse Video 2 と Muse Image 2 を発表：同期音声付き 30 秒動画、API は 1 秒 0.08 ドル",
+      "summary": "Meta は 12 月 16 日、動画モデル Muse Video 2 と画像モデル Muse Image 2 を発表し、Muse、Meta AI、Instagram、WhatsApp などのアプリへ展開を始めた。Video 2 は同期したネイティブ音声付きで最長 30 秒のクリップを生成でき、マルチショット生成、動画の延長、自然言語による動画編集に対応する。Image 2 は写実的な生成、単一画像の精密な編集、複数ターンでの同一性保持を強化した。両モデルとも Meta Model API から利用でき、価格は動画の入出力とも 1 秒 0.08 ドル、画像は 1 枚 0.01 ドル。生成物には不可視透かし Content Seal が付く。",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "source": "Meta",
+      "category": "ラボ"
+    },
+    {
+      "title": "Perplexity、研究モデル Hydra 1 Flash を公開：321B の重みを MIT ライセンスで、複数エージェントがチームで調査",
+      "summary": "Perplexity は 12 月 16 日、初のオープンウェイト研究モデル Hydra 1 Flash を発表した。智譜の GLM-5.3-Flash（321B MoE、トークンごとに 288 エキスパート中 8 つが活性化）を基盤に、大規模な非同期マルチエージェント強化学習のみで後学習させた。重みは MIT ライセンスで Hugging Face に公開され（FP8 で約 328GB）、Rust のハーネスも併せてオープンソース化された。第三者 Vals AI の Legal Research Bench v2 ではオープンウェイトモデル中 1 位（55.77%、1 タスク 0.09 ドル）。API 価格は基盤モデルと同じ入力 100 万トークン 0.15 ドル、出力 0.50 ドルだ。",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "Hugging Face",
+      "category": "開発者"
+    },
+    {
+      "title": "Replit、オープンソースのコーディングエージェント Cline を買収：コードは Apache 2.0 のまま、ホスト型アカウントは 1 月 15 日終了",
+      "summary": "Replit は 12 月 16 日、オープンソースの AI コーディングエージェント Cline の買収を発表した。同社にとって 4 件目で最大の買収となり、金額は非公開、Cline の全チームが即座に合流する。Cline のダウンロード数は 1,500 万を超え、Samsung、SAP、Oracle などのエンジニアリングチームが利用している。ローカルおよびオンプレミス展開の能力が、Replit のクラウド基盤の企業向け側を補う。コードは Apache 2.0 でオープンソースのままだが、Cline のホスト型アカウントは新規登録を終了し、既存のクレジットと ClinePass サブスクリプションは 2027 年 1 月 15 日までしか使えない。",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "source": "Replit",
+      "category": "開発者"
+    },
+    {
+      "title": "エージェント安全企業 Cyera、10 億ドル調達で評価額 200 億ドル：エージェントの各ステップをリアルタイム承認",
+      "summary": "サイバーセキュリティスタートアップ Cyera は 12 月 16 日、Cyberstarts 主導の 10 億ドルの資金調達を発表し、評価額は今年 6 月の 120 億ドルから 200 億ドルに上がった。Goldman Sachs、Accel、Sequoia、Blackstone などが参加した。2021 年にイスラエルの 8200 部隊出身者が設立し、企業向けプラットフォーム Omni がエージェントの動作をリアルタイムで監視・承認し、特定のデータに対して動いてよいかを判断する。新機能 Agent Guardian は実行時の可視性と制御を提供する。",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google、FTC と 10 億ドルで和解：学校と保護者が検索内の AI をすべてオフにできる",
+      "summary": "Google は 12 月 16 日、米連邦取引委員会（FTC）と 10 億ドルの和解に合意した。児童オンラインプライバシー保護法（COPPA）のもとで過去最大の制裁金だ。FTC は、Google が保護者の同意なく 13 歳未満の子どもに Gemini を提供したと主張した。和解により、世界中の K-12 学校管理者は今後数か月以内に AI Overviews、AI Mode、Lens のない検索版を選べるようになり、保護者も Family Link 経由で子どものアカウントに同じ設定をして Gemini を無効化できる。",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    }
+  ]
+}

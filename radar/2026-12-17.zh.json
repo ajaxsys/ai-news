@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "ColliePWA v1.33.0：经 Tailscale 在手机上指挥终端里的 coding agent，提示变按钮、支持推送与语音（12 月 17 日发版，MIT）",
+      "summary": "自托管的手机 PWA，把 Herdr、tmux 等终端复用器里的 Claude Code、Codex、OpenCode 会话搬到手机上：agent 的提问变成可点按钮，可从手机新建 agent 与 git worktree、查看 diff、接收推送提醒并用语音回复。只经 tailscale serve 在自己的 tailnet 内访问；项目明确警告不要用 funnel，因为它本质上是远程 shell。",
+      "url": "https://github.com/AltanS/collie",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Arden：Mac 与 iPhone 本地优先个人 agent 全栈开源，自托管中继、SQLite 加 Markdown 记忆（12 月 16 日 Show HN，Apache-2.0）",
+      "summary": "桌面应用、SwiftUI iPhone 应用、本地服务器、CLI 与自托管中继同在一个仓库，agent 服务器只监听 127.0.0.1，状态存 SQLite、记忆存本地 Markdown wiki。任务可跨重启持续运行，自动化可按日程或邮件、日历变化触发；可连接 ChatGPT 登录、各家模型 API 或本地 llama.cpp，iPhone 同步经自托管中继端到端加密。目前仅支持 Apple Silicon。",
+      "url": "https://github.com/arden-hq/arden",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "圈外 · Berrry OS：e-ink 手机上的 AI 优先操作系统，agent 在设备上写 JS 即时生成应用（12 月更新，MIT）",
+      "summary": "整个界面是一个可边运行边修改的 JavaScript 文件夹：在 e-ink 手机的终端里向设备上的 coding agent 提需求，它写出一个 JS 文件，应用随即出现在屏幕上，无需构建或重启。同一套应用已扩展到 Android、iPad 与 iPhone、越狱 Kindle、Mac 乃至无操作系统的 PC，Claude Code、Codex 与 Antigravity 可直接在设备上运行。仍是个人项目，粗糙但可直接安装试用。",
+      "url": "https://github.com/Berrry-Computer/berrry-os",
+      "source": "GitHub",
+      "outside": true
+    }
+  ]
+}

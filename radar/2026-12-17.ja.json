@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "ColliePWA v1.33.0：Tailscale 経由でスマホからターミナル内の coding agent を操作、プロンプトはボタン化、プッシュ通知と音声入力に対応（12月17日リリース、MIT）",
+      "summary": "セルフホスト型のスマホ向け PWA で、Herdr や tmux などのターミナルマルチプレクサで動く Claude Code、Codex、OpenCode のセッションをスマホに表示します。agent の質問はタップできるボタンになり、スマホから新しい agent や git worktree の作成、diff の確認、プッシュ通知の受信、音声での返信ができます。アクセスは tailscale serve による自分の tailnet 内のみで、実質リモートシェルであるため funnel は使わないようプロジェクトが明示的に警告しています。",
+      "url": "https://github.com/AltanS/collie",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Arden：Mac と iPhone 向けローカルファースト個人 agent のフルスタックをオープンソース化、セルフホスト中継と SQLite＋Markdown メモリ（12月16日 Show HN、Apache-2.0）",
+      "summary": "デスクトップアプリ、SwiftUI の iPhone アプリ、ローカルサーバー、CLI、セルフホスト中継が一つのリポジトリに入っています。agent サーバーは 127.0.0.1 のみで待ち受け、状態は SQLite、メモリはローカルの Markdown wiki に保存されます。タスクは再起動をまたいで継続し、自動化はスケジュールやメール・カレンダーの変化で起動します。ChatGPT サインイン、各社のモデル API、ローカルの llama.cpp に接続でき、iPhone 同期は自前の中継経由でエンドツーエンド暗号化されます。現時点では Apple Silicon のみ対応です。",
+      "url": "https://github.com/arden-hq/arden",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "コア外 · Berrry OS：e-ink スマホ向け AI ファースト OS、端末上の agent が JS を書くとアプリが即座に現れる（12月更新、MIT）",
+      "summary": "UI 全体が実行中に編集できる JavaScript ファイルのフォルダです。e-ink スマホのターミナルで端末上の coding agent に地図やチェックリスト、ゲームを頼むと、JS ファイルを一つ書いてアプリがその場に現れ、ビルドも再起動も不要です。同じアプリが Android、iPad と iPhone、脱獄 Kindle、Mac、さらには OS のない PC でも動き、Claude Code、Codex、Antigravity が端末上で直接実行できます。個人プロジェクトで粗さはありますが、すぐにインストールして試せます。",
+      "url": "https://github.com/Berrry-Computer/berrry-os",
+      "source": "GitHub",
+      "outside": true
+    }
+  ]
+}

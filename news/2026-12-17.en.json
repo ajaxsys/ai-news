@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "edition": 64,
+  "items": [
+    {
+      "title": "Google Releases Gemini Titanium, a Cyber-Defense-Only Model for Vetted Partners at $6 per Million Input Tokens",
+      "summary": "On December 16 Google DeepMind released Gemini Titanium, a frontier cybersecurity model covering seven capabilities: vulnerability discovery, exploitation validation, penetration testing, patching, malware reverse engineering, security operations and AI red-teaming. It will not appear in the Gemini app; access is limited to vetted critical-infrastructure operators, allied governments and authorized red teams through the new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output tokens. Google says outside researchers found more than 100 previously unknown vulnerabilities in a 48-hour test, a self-reported figure.",
+      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "source": "9to5Google",
+      "category": "Labs"
+    },
+    {
+      "title": "Google Releases Gemini Live Duplex 1, a Full-Duplex Voice Model That Sees, Listens, Talks and Interjects",
+      "summary": "On December 16 Google released Gemini Live 1 and Gemini Live Duplex 1, sharing an upgraded Gemini 4 Live foundation. Duplex 1 is Google's first full-duplex model, weaving incoming audio, live video and its own speech into one continuous stream so it can watch a camera or screen while talking and proactively interject to catch mistakes; it debuts at #1 on the Artificial Analysis Speech-to-Speech Index, with Live 1 at #3. Live 1 targets production voice agents with 70+ languages and 2,000+ voices and is rolling out in the Gemini app; both models give a 95% discount on cached input tokens.",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "source": "9to5Google",
+      "category": "Labs"
+    },
+    {
+      "title": "Physical Intelligence Releases π1 Robot Foundation Model: Physical Task Horizon Jumps From 39 Seconds to Nearly 7 Minutes",
+      "summary": "On December 16 Physical Intelligence released π1, a robot foundation model that pre-trains robot actions natively alongside images, video and language instead of bolting control onto a vision-language model. The company says its physical task horizon — the task length at which it still completes at least half the progress — reaches nearly 7 minutes, about 10 times the 39 seconds of π0.7 from eight months ago, handling long tasks like cooking, putting away laundry and assembling wiring harnesses, and controlling robots never seen in training. Weights stay private, offered to partners via an API beta; the same day brought reports of a round of over $1.5 billion at a $20.6 billion valuation.",
+      "url": "https://www.pi.website/blog/pi1",
+      "source": "Physical Intelligence",
+      "category": "Research"
+    },
+    {
+      "title": "Anthropic and Arm Extend the Model Hardware Standard So Agents Can Operate Robot and Factory Fleets",
+      "summary": "On December 16 Anthropic and Arm announced that Arm is now a lead co-developer of the Model Hardware Standard (MHS), joining HHMI Janelia to extend the standard for AI agents safely operating physical devices from scientific instruments to robotics, industrial automation and low-power sensors. Arm contributed Device Connect, bringing device-capability descriptions, network discovery and coordination, and owner-set safety controls; Infineon, NXP, Universal Robots, AWS and Oracle are adopting or exploring it. MHS remains in research preview, the three parties are preparing to open-source it, and Arm says it will share more in the first half of 2027.",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "source": "Arm",
+      "category": "Developers"
+    },
+    {
+      "title": "Meta Releases Muse Video 2 and Muse Image 2: 30-Second Clips With Synced Audio, API at $0.08 per Second",
+      "summary": "On December 16 Meta released the Muse Video 2 video model and Muse Image 2 image model, rolling them out in Muse, Meta AI and apps including Instagram and WhatsApp. Video 2 generates clips up to 30 seconds with synchronized native audio, supporting multi-shot generation, clip extension and natural-language video editing; Image 2 improves realistic generation, precise single-image editing and multi-turn identity preservation. Both are available through the Meta Model API at $0.08 per second of input and output video and $0.01 per image, with generated media carrying the invisible Content Seal watermark.",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "source": "Meta",
+      "category": "Labs"
+    },
+    {
+      "title": "Perplexity Open-Sources Hydra 1 Flash Research Model: 321B MIT Weights, Agents Researching as a Team",
+      "summary": "On December 16 Perplexity released Hydra 1 Flash, its first open-weight research model, post-trained from Zhipu's GLM-5.3-Flash (a 321B MoE activating 8 of 288 experts per token) using only large-scale asynchronous multi-agent reinforcement learning. The weights are on Hugging Face under the MIT license (about 328 GB in FP8), with the Rust harness open-sourced alongside. On third-party Vals AI's Legal Research Bench v2 it ranks first among open-weight models at 55.77% and $0.09 per task; API pricing matches the base model at $0.15 per million input tokens and $0.50 per million output tokens.",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "Hugging Face",
+      "category": "Developers"
+    },
+    {
+      "title": "Replit Acquires Open-Source Coding Agent Cline: Code Stays Apache 2.0, Hosted Accounts End January 15",
+      "summary": "On December 16 Replit announced it has acquired Cline, the open-source AI coding agent, in its fourth and largest acquisition; terms were not disclosed and the entire Cline team joins immediately. Cline has over 15 million downloads and is used by engineering teams at Samsung, SAP and Oracle; its local and on-premises deployment complements Replit's cloud platform on the enterprise side. The code stays open source under Apache 2.0, but Cline's hosted accounts have closed to new sign-ups, and existing credits and ClinePass subscriptions work only until January 15, 2027.",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "source": "Replit",
+      "category": "Developers"
+    },
+    {
+      "title": "Agent-Safety Company Cyera Raises $1B at a $20B Valuation to Approve Every Agent Action in Real Time",
+      "summary": "On December 16 cybersecurity startup Cyera announced a $1 billion round led by Cyberstarts at a $20 billion valuation, up from $12 billion in June, with Goldman Sachs, Accel, Sequoia and Blackstone among the participants. Founded in 2021 by former members of Israel's Unit 8200, its enterprise platform Omni monitors and approves agent actions in real time, deciding whether an agent may act on a given piece of data, while the new Agent Guardian adds runtime visibility and control.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Google Settles With the FTC for $1B: Schools and Parents Can Switch Off All AI in Search",
+      "summary": "On December 16 Google agreed to a $1 billion settlement with the U.S. Federal Trade Commission, the largest penalty to date under the Children's Online Privacy Protection Act (COPPA). The FTC alleged Google pushed Gemini to children under 13 without parental consent; under the settlement, K-12 administrators worldwide will in the coming months be able to choose a Search version without AI Overviews, AI Mode or Lens, and parents can do the same for their children's accounts via Family Link and disable Gemini.",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    }
+  ]
+}

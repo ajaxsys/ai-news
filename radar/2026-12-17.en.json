@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "ColliePWA v1.33.0: drive terminal coding agents from your phone over Tailscale, with tappable prompts, push alerts and voice (released Dec 17, MIT)",
+      "summary": "A self-hosted phone PWA that surfaces Claude Code, Codex and OpenCode sessions running in Herdr, tmux and other terminal multiplexers: agent prompts become tappable buttons, and you can start new agents and git worktrees, view diffs, get push alerts and reply by voice from your phone. It is reachable only inside your tailnet via tailscale serve; the project explicitly warns never to use funnel, since it is effectively a remote shell.",
+      "url": "https://github.com/AltanS/collie",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Arden: open-source local-first personal agent stack for Mac and iPhone, with self-hosted relay and SQLite plus Markdown memory (Show HN Dec 16, Apache-2.0)",
+      "summary": "Desktop app, SwiftUI iPhone app, local server, CLI and self-hosted relay in one repo. The agent server listens only on 127.0.0.1, state lives in SQLite and memory in a local Markdown wiki. Tasks keep running across restarts, automations trigger on schedules or mail and calendar changes, and it connects to ChatGPT sign-in, major model APIs or local llama.cpp, with end-to-end encrypted iPhone sync over a relay you host yourself. Apple Silicon only for now.",
+      "url": "https://github.com/arden-hq/arden",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Outside the core · Berrry OS: an AI-first OS for an e-ink phone where the on-device agent writes JS and the app appears instantly (updated in December, MIT)",
+      "summary": "The entire UI is a folder of JavaScript files you can edit while it runs: ask the coding agent in the e-ink phone's terminal for a map, checklist or game, it writes one JS file, and the app appears with no build step or restart. The same apps now run on Android, iPad and iPhone, jailbroken Kindles, Macs and even a PC with no OS, with Claude Code, Codex and Antigravity running on the device. Still a personal project with sharp edges, but installable today.",
+      "url": "https://github.com/Berrry-Computer/berrry-os",
+      "source": "GitHub",
+      "outside": true
+    }
+  ]
+}

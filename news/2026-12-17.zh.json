@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "edition": 64,
+  "items": [
+    {
+      "title": "Google 发布网络防御专用模型 Gemini Titanium：只给审查通过的伙伴，输入每百万 token 6 美元",
+      "summary": "Google DeepMind 12 月 16 日发布前沿网络安全模型 Gemini Titanium，覆盖漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营与 AI 红队七项能力。模型不进 Gemini 应用，只通过新设的 Fairwind Beacon 层提供给审查通过的关键基础设施运营者、同盟国政府与授权红队，定价输入 6 美元、输出 30 美元每百万 token。Google 称外部研究者在 48 小时测试中发现 100 多个未知漏洞，数字为官方自报。",
+      "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "source": "9to5Google",
+      "category": "实验室"
+    },
+    {
+      "title": "Google 发布全双工语音模型 Gemini Live Duplex 1：能同时看、听、说，还能主动插话",
+      "summary": "Google 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者共享升级版 Gemini 4 Live 基础。Duplex 1 是 Google 首个全双工模型，把入站音频、实时视频与自身语音织成一条连续流，边看摄像头或屏幕边说话，还能中途主动插话纠错；Artificial Analysis 语音对语音指数首秀第一，Live 1 第三。Live 1 面向生产级语音 agent，支持 70 多种语言、2000 多种声音，正推向 Gemini 应用；两者缓存输入 token 均享 95% 折扣。",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "source": "9to5Google",
+      "category": "实验室"
+    },
+    {
+      "title": "Physical Intelligence 发布机器人基础模型 π1：物理任务时域从 39 秒跃升到近 7 分钟",
+      "summary": "Physical Intelligence 12 月 16 日发布机器人基础模型 π1，把机器人动作与图像、视频、语言一起原生预训练，而非在视觉语言模型上外挂控制。官方称其物理任务时域（能完成至少一半进度的任务长度）达近 7 分钟，是 8 个月前 π0.7 的 39 秒的约 10 倍，能做烹饪、收拾衣物、装配线束等长任务，还能控制训练中没见过的机器人。权重不公开，经 API beta 向伙伴提供；同日有报道称公司以 206 亿美元估值融资超 15 亿美元。",
+      "url": "https://www.pi.website/blog/pi1",
+      "source": "Physical Intelligence",
+      "category": "研究"
+    },
+    {
+      "title": "Anthropic 与 Arm 扩展 Model Hardware Standard：让 agent 操作机器人与工厂设备群",
+      "summary": "Anthropic 与 Arm 12 月 16 日宣布，Arm 成为 Model Hardware Standard（MHS）的主要共同开发者，与 HHMI Janelia 一起把这套让 AI agent 安全操作物理设备的标准从科研仪器扩展到机器人、工业自动化与低功耗传感器。Arm 贡献了 Device Connect，带来设备能力描述、网络发现与协调、所有者设定的安全控制；Infineon、NXP、Universal Robots、AWS、Oracle 正在采用或探索。MHS 仍处研究预览，三方正准备将其开源，Arm 称 2027 年上半年分享更多。",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "source": "Arm",
+      "category": "开发者"
+    },
+    {
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2：30 秒带同步音频视频，API 每秒 0.08 美元",
+      "summary": "Meta 12 月 16 日发布视频模型 Muse Video 2 与图像模型 Muse Image 2，开始在 Muse、Meta AI 及 Instagram、WhatsApp 等应用中推送。Video 2 可生成最长 30 秒、带同步原生音频的片段，支持多镜头生成、视频延长与自然语言改片；Image 2 强化写实生成、单图精确编辑与多轮身份保持。两者均可经 Meta Model API 调用，定价视频输入输出均 0.08 美元/秒、图像 0.01 美元/张，生成内容带不可见水印 Content Seal。",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "source": "Meta",
+      "category": "实验室"
+    },
+    {
+      "title": "Perplexity 开源研究模型 Hydra 1 Flash：321B 权重 MIT 公开，多 agent 组队做研究",
+      "summary": "Perplexity 12 月 16 日发布首个开源权重研究模型 Hydra 1 Flash，基于智谱 GLM-5.3-Flash（321B MoE、每 token 激活 288 个专家中的 8 个），只用大规模异步多 agent 强化学习后训练，权重以 MIT 许可在 Hugging Face 公开（FP8 约 328GB），Rust 工具链一并开源。第三方 Vals AI 的 Legal Research Bench v2 上它是开源权重模型第一（55.77%、每任务 0.09 美元）；API 定价输入 0.15 美元、输出 0.50 美元每百万 token，与基座相同。",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "Hugging Face",
+      "category": "开发者"
+    },
+    {
+      "title": "Replit 收购开源编码 agent Cline：代码保持 Apache 2.0，托管账户 1 月 15 日停用",
+      "summary": "Replit 12 月 16 日宣布收购开源 AI 编码 agent Cline，这是其第四次也是最大的一次收购，金额未披露，Cline 全队立即加入。Cline 下载量超 1500 万，被 Samsung、SAP、Oracle 等工程团队使用；其本地与私有化部署能力将补上 Replit 云平台的企业侧。代码继续以 Apache 2.0 开源，但 Cline 托管账户已关闭新注册，现有额度与 ClinePass 订阅只能用到 2027 年 1 月 15 日。",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "source": "Replit",
+      "category": "开发者"
+    },
+    {
+      "title": "agent 安全公司 Cyera 融资 10 亿美元、估值 200 亿美元：实时审批 agent 的每一步",
+      "summary": "网络安全初创 Cyera 12 月 16 日宣布完成 Cyberstarts 领投的 10 亿美元融资，估值升至 200 亿美元，高于今年 6 月的 120 亿美元，高盛、Accel、Sequoia、Blackstone 等参投。公司 2021 年由以色列 8200 部队前成员创立，企业平台 Omni 实时监控并审批 agent 动作、判断 agent 能否对某份数据动手，新功能 Agent Guardian 提供运行时的可见性与控制。",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Google 与 FTC 达成 10 亿美元和解：学校与家长可关掉搜索里的全部 AI",
+      "summary": "Google 12 月 16 日与美国联邦贸易委员会（FTC）达成 10 亿美元和解，这是儿童在线隐私保护法（COPPA）下迄今最大罚单。FTC 指控 Google 未经家长同意就把 Gemini 推给 13 岁以下儿童；和解后，全球 K-12 学校管理员未来数月内可选择无 AI Overviews、AI Mode 与 Lens 的搜索版本，家长也能经 Family Link 为孩子账户做同样设置并禁用 Gemini。",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    }
+  ]
+}

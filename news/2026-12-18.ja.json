@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "edition": 65,
+  "items": [
+    {
+      "title": "Mistral、オープンウェイト Mistral 5 Nano と Flash を発表：422B の Flash は DeepSeek 最新モデルと同格、Nano は H100 1 枚で動作",
+      "summary": "Mistral は 12 月 17 日、オープンウェイトモデル Mistral 5 Nano（総 95B パラメータ、活性化約 7B）と Flash（422B、24B 活性化）のプレビューを発表した。NVIDIA と共同でゼロから事前学習し、コンテキストは 100 万トークン。Flash は Artificial Analysis 智能指数で 40.4 と、DeepSeek の最新オープンモデルと同格で、Nano は H100 1 枚で動作する。ウェイトは改変 MIT ライセンスで、ホスティング事業者と大企業には別途契約が必要。API 入力価格は Flash が 100 万トークン 0.21 ドル、Nano が 0.105 ドル。",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、Claude Conjectures を公開：AI が見つけた生物学の手がかり 270 件のカタログ、検証に最大 1 億ドルの助成",
+      "summary": "Anthropic は 12 月 17 日、Claude Conjectures を公開した。Claude エージェント群が公開ゲノム・タンパク質データを掘り、社内科学者が絞り込んだ生物学の手がかり 270 件のカタログで、学術・非営利チームによる実験検証に最大 1 億ドルを助成する。1 件あたりまず現金 12 万ドルと Claude クレジット 10 万ドル。うち 4 件には予備的な実験証拠があり 18 件が検証中、残りは未確認で、一部は誤りか既知の可能性があると Anthropic 自身が明言している。",
+      "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+      "source": "Reuters",
+      "category": "研究"
+    },
+    {
+      "title": "Perplexity、セキュリティ判断モデル Guardian 1 Decider を発表：入力 100 万トークン 0.02 ドルでログとエージェントセッションを走査（Issue 03 追跡更新）",
+      "summary": "Perplexity はサイバーセキュリティ専用の判断モデル Guardian 1 Decider を発表した。ログ、エージェントセッション、信頼できないコンテンツに英語の yes/no 質問を添えて送ると確率が返り、コード側で閾値と比較して許可・遮断・エスカレーションを決める。Decisions API、Batch API、OpenRouter 経由で提供され、入力は 100 万トークン 0.02 ドル、出力は無料、コンテキストは 256K。社内ベンチマーク SecDetect では 0.9229 と、Decider v1.3 の 0.8736、Jev 1.14 の 0.8164 を上回るが、いずれも自己申告の数値だ。",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "source": "Perplexity",
+      "category": "開発者"
+    },
+    {
+      "title": "Databricks、40 億ドル調達で評価額 2360 億ドル、企業コンテキスト層 Unity Ontology をオープンソース化",
+      "summary": "Databricks は 12 月 16 日、売上ランレートが 80 億ドルを突破し前年比 70% 超成長したと発表し、あわせて TPG 主導で評価額 2360 億ドルの 40 億ドル戦略的調達を公表した。資金は常駐型自律エージェント Genie と企業コンテキスト層 Unity Ontology に投じられる。Unity Ontology は Unity Catalog OSS の一部としてオープンソース化され、企業が業務セマンティクスと権限ガバナンスを自社で握ったまま、MCP 経由で任意ベンダーのエージェントを接続できる。",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "source": "Databricks",
+      "category": "開発者"
+    },
+    {
+      "title": "Meta、Muse Realtime Voice を開発者に開放：1 分 0.02 ドル、会話しながら裏でエージェントに仕事を委任",
+      "summary": "Meta は 12 月 17 日、Muse の音声を支える speech-to-speech モデル Muse Realtime Voice を Meta Model API 経由で開発者に開放し、LiveKit と Pipecat でも同時提供を開始した。価格はセッション 1 分 0.02 ドル、秒単位課金。モデル自体は会話を担い、調べもの・推論・実行は Muse テキストモデルか開発者自身のエージェントに非同期で委任する。プリセット音声は 200 種超、重点検証言語は普通話・日本語を含む 11 言語、Artificial Analysis の音声対音声指数は 87。",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "source": "Meta AI Research",
+      "category": "開発者"
+    },
+    {
+      "title": "Google、EmbeddingGemma for Biomedicine を発表：医療画像と臨床テキストを同一ベクトル空間へ、オフライン動作可",
+      "summary": "Google は 12 月 17 日、オープン埋め込みモデル EmbeddingGemma for Biomedicine を発表した。医療画像、臨床テキスト、単一細胞の遺伝子発現を同一の 768 次元ベクトル空間に写像し、プライベートなオフライン検索・分類・エージェント応用を可能にする。テキスト専用は 2.7 億パラメータ、画像込みは 4.4 億、ウェイトは約 550MB と 880MB、端末向け圧縮版は 200MB 未満、コンテキストは 8192 トークン。Hugging Face、Gemini プラットフォーム、Kaggle で HAI-DEF 条項のもと提供され、Google は臨床グレードではなく導入前の検証が必要だと明言している。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google Blog",
+      "category": "研究"
+    },
+    {
+      "title": "米 4 州、AI 企業 9 社を提訴：独立した安全確認が済むまで高リスクモデルの学習と公開の停止を求める",
+      "summary": "ロードアイランド、ケンタッキー、ニューハンプシャー、ニューメキシコの 4 州司法長官は 12 月 16 日、OpenAI、Anthropic、Google、Meta、SpaceX に加え Alibaba、DeepSeek、Moonshot AI、Z.ai の計 9 開発者をロードアイランド連邦地裁に提訴した。賠償は求めず、独立した第三者が十分な安全性を確認するまで高リスク AI の学習と公開を止め、内部プロセスを監視者に開き、安全インシデントとニアミスを公開するよう求める差止命令が狙いだ。被告側はまだ正式に回答していない。",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+      "source": "Al Jazeera",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、NVIDIA チップ購入に約 170 億ドルの債務調達を協議と報道、5000 億ドル融資プラットフォームの第 1 号案件",
+      "summary": "Bloomberg は 12 月 16 日、Anthropic が Goldman Sachs、Apollo、Blackstone と約 170 億ドルの債務調達を協議しており、NVIDIA チップの購入に充てる計画だと報じた。成立すれば、NVIDIA が 8 月に発表した 5000 億ドルの外部資本プラットフォームの第 1 号案件となり、NVIDIA が金額の約 4 分の 1 に残価支持を提供する可能性がある。協議は初期段階で規模も構造も変わり得て、関係各社は確認していない。",
+      "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006",
+      "source": "Channel News Asia",
+      "category": "ラボ"
+    }
+  ]
+}

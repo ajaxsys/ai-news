@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "edition": 65,
+  "items": [
+    {
+      "title": "Mistral 发布开放权重 Mistral 5 Nano 与 Flash：422B 与 DeepSeek 最新模型同档，Nano 单卡 H100 可跑",
+      "summary": "Mistral 12 月 17 日预览开放权重模型 Mistral 5 Nano（95B 总参数、约 7B 激活）与 Flash（422B、24B 激活），与 NVIDIA 合作从零预训练，1M 上下文，Flash 在 Artificial Analysis 智能指数 40.4，与 DeepSeek 最新开放模型同档；Nano 可在单张 H100 上运行。权重采用修改版 MIT 许可，托管服务与大公司需另行授权，API 输入价 Flash 每百万 token 0.21 美元、Nano 0.105 美元。",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 发布 Claude Conjectures：270 条 AI 生物学猜想开放目录，最高 1 亿美元资助验证",
+      "summary": "Anthropic 12 月 17 日发布 Claude Conjectures，公开 270 条由 Claude agent 群在公开基因组与蛋白质数据中挖掘、经内部科学家筛选的生物学猜想，并承诺最高 1 亿美元资助学术与非营利团队实验验证，每项先给 12 万美元现金加 10 万美元 Claude 额度。目录中 4 条已有初步实验室证据、18 条在测，其余未证实，Anthropic 明言部分可能为假或已被人知。",
+      "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+      "source": "Reuters",
+      "category": "研究"
+    },
+    {
+      "title": "Perplexity 发布安全决策模型 Guardian 1 Decider：每百万输入 token 0.02 美元扫日志与 agent 会话（Issue 03 追踪更新）",
+      "summary": "Perplexity 发布网络安全专用决策模型 Guardian 1 Decider，把日志、agent 会话或不可信内容连同英文是非问题一起送入，返回概率供代码按阈值放行、拦截或升级。经 Decisions API、Batch API 与 OpenRouter 提供，输入每百万 token 0.02 美元、输出免费，256K 上下文；其内部基准 SecDetect 得分 0.9229，高于 Decider v1.3 的 0.8736 与 Jev 1.14 的 0.8164，均为官方自报。",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "source": "Perplexity",
+      "category": "开发者"
+    },
+    {
+      "title": "Databricks 融资 40 亿美元、估值 2360 亿美元，并把企业上下文层 Unity Ontology 开源",
+      "summary": "Databricks 12 月 16 日宣布年化收入运行率突破 80 亿美元、同比增长逾 70%，同时完成 40 亿美元战略融资，估值 2360 亿美元，由 TPG 领投。资金投向常驻自主 agent Genie 与企业上下文层 Unity Ontology；后者作为 Unity Catalog OSS 的一部分开源，让企业把业务语义与权限治理掌握在自己手里，再经 MCP 接任意厂商的 agent。",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "source": "Databricks",
+      "category": "开发者"
+    },
+    {
+      "title": "Meta 把 Muse Realtime Voice 开给开发者：每分钟 0.02 美元，边聊边把活派给后台 agent",
+      "summary": "Meta 12 月 17 日把 Muse 语音背后的 speech-to-speech 模型 Muse Realtime Voice 开放到 Meta Model API，并同步上线 LiveKit 与 Pipecat，每分钟会话 0.02 美元、按秒计费。模型负责对话本身，查资料、推理与执行动作异步派给 Muse 文本模型或开发者自己的 agent；200 多种预设声音、11 种重点验证语言（含普通话与日语），Artificial Analysis 语音对语音指数 87。",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "source": "Meta AI Research",
+      "category": "开发者"
+    },
+    {
+      "title": "Google 发布 EmbeddingGemma for Biomedicine：医学影像与临床文本同一向量空间，可离线跑",
+      "summary": "Google 12 月 17 日发布开放嵌入模型 EmbeddingGemma for Biomedicine，把医学影像、临床文本与单细胞基因表达映射到同一 768 维向量空间，支持私有离线检索、分类与 agent 应用。纯文本版 2.7 亿参数、图文版 4.4 亿，权重约 550MB 与 880MB，端侧压缩版不到 200MB，8192 token 上下文；经 Hugging Face、Gemini 平台与 Kaggle 按 HAI-DEF 条款提供，Google 明言非临床级、部署前须自行验证。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google Blog",
+      "category": "研究"
+    },
+    {
+      "title": "美国四州起诉九家 AI 公司：要求法院暂停高风险模型训练与发布，直到独立核查安全",
+      "summary": "罗德岛、肯塔基、新罕布什尔与新墨西哥四州总检察长 12 月 16 日在罗德岛联邦法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 以及阿里、DeepSeek、月之暗面、Z.ai 等九家开发商，不求赔偿，只求禁令：暂停高风险 AI 的训练与发布，直到独立第三方核查其足够安全，并要求开放内部流程、公开安全事件与险情。被告尚未正式回应。",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+      "source": "Al Jazeera",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 据报谈判约 170 亿美元债务买 NVIDIA 芯片，为其 5000 亿美元融资平台首单",
+      "summary": "Bloomberg 12 月 16 日报道，Anthropic 正与高盛、Apollo、Blackstone 谈判约 170 亿美元债务融资，用于购买 NVIDIA 芯片，若成行将是 NVIDIA 今年 8 月宣布的 5000 亿美元外部资本平台首笔交易，NVIDIA 或为约四分之一金额提供残值支持。谈判仍在早期，规模与结构可能变化，各方均未确认。",
+      "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006",
+      "source": "Channel News Asia",
+      "category": "实验室"
+    }
+  ]
+}

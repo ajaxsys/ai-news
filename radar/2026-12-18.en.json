@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Tell it by voice or text to open apps, click, scroll and type. The model can be a ChatGPT sign-in, your own API key, your own OpenAI-compatible server, or Ollama plus Whisper running entirely offline. Speech recognition runs on the machine by default on Mac and Windows; it asks before sending, buying or deleting, and can be set to approve every click.",
+      "title": "Opensky 0.9.1: an open-source desktop agent you drive by voice or text on Mac, Windows and Linux, with a fully local mode (created December 14, MIT)",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "Varys is not an agent itself; it turns a Mac plus connected phones, speakers and cameras into senses and a voice for Claude Code or Codex, so you can ask questions out loud, hear session status and reply by voice. Routines can fire on real-life events, such as a webcam seeing you sit down and reading new email aloud, or a spare phone seeing you enter the living room and starting a playlist. Listening happens on your own machine, and an MCP server lets other sessions speak and look through it.",
+      "title": "Outside the core · Varys: ears, eyes and a voice for the coding agent you already have, with routines fired by events at home (Show HN, December 16)",
+      "url": "https://github.com/JanyKoulen/Varys"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Peer-to-peer remote control built on Rust and iroh: Windows, macOS and Linux can control one another, Android and iOS act as controllers, and a self-hosted relay covers cases where direct connections fail. A one-click Skill lets Claude Code and Codex run commands, transfer files, take screenshots and operate desktop software across computers; macOS, Linux and iOS are still in beta.",
+      "title": "remote-control v1.3.5: account-free cross-platform remote desktop and terminal, with agents running commands, moving files and operating desktops across computers (released December 16, AGPL-3.0)",
+      "url": "https://github.com/Peteroooooooo/remote-control"
+    }
+  ]
+}

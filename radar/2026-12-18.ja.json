@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "音声やテキストで指示すると、アプリの起動、クリック、スクロール、入力を行います。モデルは ChatGPT ログイン、自前の API キー、自前の OpenAI 互換サーバー、または Ollama と Whisper による完全オフライン構成から選べます。Mac と Windows では音声認識が既定で端末内処理となり、送信・購入・削除の前には確認が入り、クリックごとに承認する設定もできます。",
+      "title": "Opensky 0.9.1：音声やテキストで Mac・Windows・Linux を操作するオープンソースのデスクトップエージェント、完全ローカル動作も可能（12月14日に公開、MIT）",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "Varys 自体はエージェントではなく、Mac と接続したスマートフォン、スピーカー、カメラを Claude Code や Codex の感覚器官と発声手段に変えます。声で質問し、セッションの状態を聞き、音声で返答できます。ウェブカメラが着席を検知して新着メールを読み上げたり、余ったスマートフォンがリビングへの入室を検知してプレイリストを再生したりと、実生活の出来事で定型タスクを起動できます。待ち受けは自分のマシン上で行われ、他のセッション向けに MCP サーバーも備えています。",
+      "title": "番外編 · Varys：既存のコーディングエージェントに耳・目・声を与え、家庭内の出来事で定型タスクを起動（12月16日に Show HN）",
+      "url": "https://github.com/JanyKoulen/Varys"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Rust と iroh によるピアツーピア遠隔操作で、Windows、macOS、Linux 同士が互いに操作でき、Android と iOS は操作側として使えます。直接接続できない場合は自前の中継サーバーも利用できます。Skill を導入すると Claude Code と Codex が複数台のコンピューターでコマンド実行、ファイル転送、スクリーンショット取得、デスクトップソフトの操作を行えます。macOS、Linux、iOS は現在ベータ版です。",
+      "title": "remote-control v1.3.5：アカウント不要のクロスプラットフォーム遠隔デスクトップとターミナル、エージェントが複数台のコンピューターでコマンド実行・ファイル転送・デスクトップ操作（12月16日公開、AGPL-3.0）",
+      "url": "https://github.com/Peteroooooooo/remote-control"
+    }
+  ]
+}

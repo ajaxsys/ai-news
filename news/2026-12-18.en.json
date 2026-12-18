@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "edition": 65,
+  "items": [
+    {
+      "title": "Mistral Releases Open-Weight Mistral 5 Nano and Flash: 422B Flash Matches DeepSeek's Latest, Nano Runs on One H100",
+      "summary": "On December 17 Mistral previewed the open-weight Mistral 5 Nano (95B total parameters, about 7B active) and Flash (422B, 24B active), pretrained from scratch with NVIDIA, both with 1M-token context. Flash scores 40.4 on the Artificial Analysis Intelligence Index, on par with DeepSeek's latest open model; Nano runs on a single H100. Weights ship under a modified MIT license requiring separate terms for hosting services and large companies; API input prices are $0.21 per million tokens for Flash and $0.105 for Nano.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Publishes Claude Conjectures: An Open Catalog of 270 AI Biology Leads With Up to $100M to Test Them",
+      "summary": "On December 17 Anthropic launched Claude Conjectures, an open catalog of 270 biology leads mined by teams of Claude agents from public genomic and protein data and screened by its own scientists, with up to $100 million in grants for academic and nonprofit teams to test them experimentally — $120,000 in cash plus $100,000 in Claude credits per project to start. Four entries have preliminary lab evidence and 18 are being tested; the rest are unconfirmed, and Anthropic says some may prove false or already known.",
+      "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+      "source": "Reuters",
+      "category": "Research"
+    },
+    {
+      "title": "Perplexity Releases Guardian 1 Decider, a Security Decision Model Scanning Logs and Agent Sessions at $0.02 per Million Input Tokens (Issue 03 Tracking Update)",
+      "summary": "Perplexity released Guardian 1 Decider, a decision model for cybersecurity: send a log, an agent session or untrusted content with a plain-English yes-or-no question and get back a probability your code compares against a threshold to allow, block or escalate. It is available via the Decisions API, Batch API and OpenRouter at $0.02 per million input tokens with free output and a 256K context. On Perplexity's internal SecDetect benchmark it scores 0.9229 AUPRC, ahead of Decider v1.3 at 0.8736 and Jev 1.14 at 0.8164, all self-reported.",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "source": "Perplexity",
+      "category": "Developers"
+    },
+    {
+      "title": "Databricks Raises $4B at a $236B Valuation and Open-Sources Unity Ontology, Its Enterprise Context Layer",
+      "summary": "On December 16 Databricks said its revenue run-rate passed $8 billion, growing more than 70% year over year, alongside a $4 billion strategic funding round at a $236 billion valuation led by TPG. The capital goes to Genie, its always-on autonomous agent, and Unity Ontology, an enterprise context layer being open-sourced as part of Unity Catalog OSS so companies keep business semantics and access governance in their own hands while connecting agents from any vendor over MCP.",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+      "source": "Databricks",
+      "category": "Developers"
+    },
+    {
+      "title": "Meta Opens Muse Realtime Voice to Developers at $0.02 a Minute, Talking While a Backend Agent Works",
+      "summary": "On December 17 Meta opened Muse Realtime Voice, the speech-to-speech model behind voice in Muse, to developers through the Meta Model API and partners LiveKit and Pipecat, at $0.02 per minute of session time billed per second. The model owns the conversation and asynchronously delegates lookups, reasoning and actions to a Muse text model or the developer's own agent. It offers 200+ preset voices and 11 extensively verified languages including Mandarin and Japanese, scoring 87 on the Artificial Analysis Speech-to-Speech Index.",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "source": "Meta AI Research",
+      "category": "Developers"
+    },
+    {
+      "title": "Google Releases EmbeddingGemma for Biomedicine: Medical Images and Clinical Text in One Embedding Space, Runnable Offline",
+      "summary": "On December 17 Google released EmbeddingGemma for Biomedicine, an open embedding model mapping medical images, clinical text and single-cell gene expression into one shared 768-dimensional space for private, offline search, classification and agentic applications. The text-only encoder is 270M parameters and the text-plus-image version 440M, at roughly 550MB and 880MB of weights with on-device builds under 200MB and an 8,192-token context. It is available on Hugging Face, the Gemini platform and Kaggle under HAI-DEF terms; Google states it is not clinical-grade and needs validation before deployment.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google Blog",
+      "category": "Research"
+    },
+    {
+      "title": "Four US States Sue Nine AI Companies, Asking a Court to Pause High-Risk Model Training and Releases Until Independent Safety Checks",
+      "summary": "On December 16 the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico sued nine developers — OpenAI, Anthropic, Google, Meta and SpaceX, plus Alibaba, DeepSeek, Moonshot AI and Z.ai — in federal court in Rhode Island, seeking no damages but an injunction: halt training and release of high-risk AI until independent third parties verify it is reasonably safe, open internal processes to monitors, and publicly disclose safety incidents and near misses. The companies had not formally responded.",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+      "source": "Al Jazeera",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Reportedly in Talks on About $17B of Debt to Buy NVIDIA Chips, the First Deal From NVIDIA's $500B Financing Platform",
+      "summary": "Bloomberg reported on December 16 that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone to raise about $17 billion in debt to buy NVIDIA chips, which would be the first transaction from the $500 billion outside-capital platform NVIDIA announced in August, with NVIDIA potentially providing residual-value support on roughly a quarter of the amount. Talks are at an early stage, size and structure may change, and none of the parties has confirmed.",
+      "url": "https://www.channelnewsasia.com/business/anthropic-in-talks-17-billion-financing-buy-nvidia-chips-source-says-6721006",
+      "source": "Channel News Asia",
+      "category": "Labs"
+    }
+  ]
+}

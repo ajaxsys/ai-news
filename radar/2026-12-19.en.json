@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "SCOPE v0.3.0: Codex, Claude Code and Antigravity dispatch subagents to each other, phone control over Tailscale (updated Dec 17, MIT)",
+      "summary": "A self-hosted multi-device agent platform unifying Codex, Claude Code and Antigravity (agy) across local and SSH remote hosts. v0.3.0 adds cross-model subagent orchestration: the three can spawn and supervise each other, subtasks run in off-repo git worktrees, and approvals can be delegated to the parent agent. An outbound-only peer federation drives another SCOPE instance's hosts with no SSH key exchange. Phone access runs over Tailscale Serve or Cloudflare with zero inbound ports.",
+      "url": "https://github.com/securityCFS/SCOPE",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "ShellTeam: turn one VPS into a multi-agent cockpit for Claude Code, Codex, Antigravity and Pi (published Dec 17, AGPL-3.0)",
+      "summary": "A self-hosted agent command center installed natively on your own Linux VPS, no Docker required, where agents operate the whole box directly: installing packages, managing services, running servers. Four agents run in parallel slots and can be steered or interrupted mid-task, and apps they build get live URLs on the same machine. Access options include localhost plus Tailscale (recommended), a free HTTPS URL, or your own domain.",
+      "url": "https://github.com/sebderhy/shellteam",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "phone-agent: let Claude Code operate a remote Android phone through your own relay, no adb or third-party cloud (open-sourced Dec 15, MIT)",
+      "summary": "An accessibility-service app on the phone keeps a WebSocket to a relay server you run yourself, through a Tailscale Funnel or Cloudflare tunnel, while the coding agent gets MCP tools to list elements, tap, type, swipe and screenshot from anywhere the phone has internet. There is no prebuilt APK: paste one sentence to your agent and it builds the app locally, signs it with your own key, installs it once over USB and wires up MCP. Payments, transfers and sending messages require an Approve card on the phone, with a Stop button always on screen.",
+      "url": "https://github.com/smy383/phone-agent",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

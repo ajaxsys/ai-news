@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "edition": 66,
+  "items": [
+    {
+      "title": "Google 发布轻量模型 Gemini Helium，放弃版本号改用元素命名，取代一个月前的 Gemini 4 Hydrogen",
+      "summary": "Google 12 月 19 日发布轻量模型 Gemini Helium 并放弃版本号、改用元素命名：Gemini 应用默认切到 Helium，AI Pro/Ultra 默认仍为 Gemini 4 Pro，Deep Think 以「Gemini 4 Pro with Deep Think」形式延续。Google 称 Helium 相比 Hydrogen 速度与成本大幅改善，agent 型任务性能也有提升。",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "category": "实验室"
+    },
+    {
+      "title": "Meta 开放权重 Muse Glimmer 1.5：30B 本地 agent 模型，24GB 显卡的 PC 与 Mac 可跑",
+      "summary": "Meta 12 月 18 日发布 30B 参数开放权重模型 Muse Glimmer 1.5，256K 上下文、支持 128 种语言，可在配备 24GB 以上显存 GPU 的 PC 或 Mac 上本地运行，也可向 Muse Spark 蒸馏。定位是接 MCP 服务器的本地 agent 用途。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 给 ChatGPT 加全双工实时视频通话：GPT-Live-1.2 边看摄像头边聊，可随时打断",
+      "summary": "OpenAI 12 月 18 日为 ChatGPT Voice 加入由 GPT-Live-1.2 驱动的全双工实时视频对话，模型实时理解摄像头画面并可被随时打断。先向 Plus、Pro、Business、Enterprise 与 Edu 用户开放，免费版稍后跟进。",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Thinking Machines 实时模型 TML-Interaction-Small 限定预览：音视频文本每 0.2 秒一轮全双工处理",
+      "summary": "Mira Murati 的 Thinking Machines 12 月 17 日开启全双工多模态模型 TML-Interaction-Small 限定预览，语音、视频与文本以 0.2 秒间隔处理，是约七个月前公布构想的产品化，计划数周内扩到数千名用户。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 研究：Codex 自主做的研究决策 7 个月涨 16 倍，43% 研究者说不清自己的 agent 干了什么",
+      "summary": "OpenAI 12 月 18 日发布 agent 介导研究的人类监督测量：Codex 做出的研究设计决策从 2026 年 4 月到 11 月增长 16 倍；对 94 名研究者、540 道题的调查显示，43% 的回答表示不清楚自己的 agent 做了什么，监督与理解的维持成为核心课题。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI",
+      "category": "研究"
+    },
+    {
+      "title": "FTC 与司法部：AI 反向收购式挖人也要过反垄断审查，堵大厂绕开并购监管的路",
+      "summary": "美国 FTC 与司法部 12 月 18 日表示，围绕 AI 人才与许可的反向收购（reverse acquihire）同样需要接受反垄断审查，意在堵住大公司以雇人加授权方式实质收购创业公司、绕开并购监管的通道。",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "category": "实验室"
+    },
+    {
+      "title": "Meta 把 Muse 里的兴趣数据共享给旗下应用做广告定向，隐私争议再起",
+      "summary": "Axios 12 月 19 日报道，Meta 计划把 AI 助手 Muse 中获得的用户兴趣信息共享给旗下其他应用用于广告定向，The Verge 亦跟进报道，隐私层面的争议随之升温。",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "source": "Axios",
+      "category": "实验室"
+    },
+    {
+      "title": "Robinhood 上线 agent 交易连接：Claude 连接器加 ChatGPT、Grok 插件直连证券账户",
+      "summary": "Robinhood 12 月 18 日发布 Claude 连接器以及 ChatGPT 与 Grok 插件，推进 agent 型 AI 交易，金融账户与 AI agent 的直连在大型券商层面正式落地。",
+      "url": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
+      "source": "The Verge",
+      "category": "开发者"
+    }
+  ]
+}

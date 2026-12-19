@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "SCOPE v0.3.0：Codex、Claude Code 与 Antigravity 跨模型互派子 agent，手机经 Tailscale 指挥多台机器（12 月 17 日更新，MIT）",
+      "summary": "自托管的多设备 agent 协作台，把本机与 SSH 远程主机上的 Codex、Claude Code 与 Antigravity（agy）统一到一个界面。v0.3.0 新增跨模型子 agent 编排：三者可互相派活与监工，子任务在仓库外 git worktree 隔离，审批可委托父 agent；另有纯出站的 peer 联邦，可驱动另一台 SCOPE 的主机而无需交换 SSH 密钥。手机访问经 Tailscale Serve 或 Cloudflare，零入站端口。",
+      "url": "https://github.com/securityCFS/SCOPE",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "ShellTeam：把一台 VPS 变成多 coding agent 驾驶舱，Claude Code、Codex、Antigravity 与 Pi 同屏并行（12 月 17 日公开，AGPL-3.0）",
+      "summary": "自托管的 agent 指挥台，装在自己的 Linux VPS 上、原生运行无需 Docker，agent 直接操作整台机器：装包、管服务、跑服务器。四个 agent 可并行分槽、任务中途转向或打断，构建出的应用在同一台机器上直接生成可访问的网址。访问方式可选 localhost 加 Tailscale 私网（推荐）、免费 HTTPS 网址或自有域名。",
+      "url": "https://github.com/sebderhy/shellteam",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "phone-agent：让 Claude Code 经自建中继操作远处的安卓手机，无需 adb 与第三方云（12 月 15 日开源，MIT）",
+      "summary": "手机装一个无障碍服务应用，经 Tailscale Funnel 或 Cloudflare 隧道与自建中继服务器保持 WebSocket 连接，coding agent 通过 MCP 工具读取界面元素、点击、输入、滑动与截屏，手机在任何有网的地方都可被操作。没有预制 APK：把一句话粘给 agent，它在本机编译、用你的密钥签名、USB 安装一次并接好 MCP。付款、转账或发消息前手机弹出批准卡，运行中常驻停止按钮。",
+      "url": "https://github.com/smy383/phone-agent",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

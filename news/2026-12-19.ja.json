@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "edition": 66,
+  "items": [
+    {
+      "title": "Google、軽量モデル Gemini Helium を発表：バージョン番号をやめ元素名へ、1 か月前の Gemini 4 Hydrogen を置換",
+      "summary": "Google は 12 月 19 日、軽量モデル Gemini Helium を発表し、バージョン番号をやめて元素名に移行した。Gemini アプリのデフォルトは Helium、AI Pro/Ultra は引き続き Gemini 4 Pro がデフォルトで、Deep Think は「Gemini 4 Pro with Deep Think」として継続する。Helium は Hydrogen 比で速度とコストが大幅に改善し、エージェント型タスクの性能も上がったと Google は主張する。",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "category": "ラボ"
+    },
+    {
+      "title": "Meta、オープンウェイト Muse Glimmer 1.5 を公開：30B ローカルエージェントモデル、24GB GPU の PC と Mac で動作",
+      "summary": "Meta は 12 月 18 日、30B パラメータのオープンウェイトモデル Muse Glimmer 1.5 を公開した。256K コンテキスト、128 言語対応で、24GB 以上の GPU を積んだ PC や Mac でローカル実行でき、Muse Spark への蒸留も可能。MCP サーバーと連携するローカルエージェント用途を前面に出す。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI、ChatGPT に全二重ライブ映像会話を追加：GPT-Live-1.2 がカメラを見ながら会話し、いつでも割り込み可能",
+      "summary": "OpenAI は 12 月 18 日、GPT-Live-1.2 による全二重ライブ映像会話を ChatGPT Voice に追加した。カメラ映像をリアルタイムに理解しながら、いつでも割り込める会話ができる。まず Plus、Pro、Business、Enterprise、Edu が対象で、無料版は後日対応する。",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Thinking Machines、リアルタイムモデル TML-Interaction-Small の限定プレビュー開始：音声・映像・テキストを 0.2 秒間隔で全二重処理",
+      "summary": "Mira Murati 率いる Thinking Machines は 12 月 17 日、全二重マルチモーダルモデル TML-Interaction-Small の限定プレビューを開始した。音声・映像・テキストを 0.2 秒間隔で処理し、約 7 か月前に示した構想の製品化で、数週間で数千人規模に拡大する予定だ。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI 研究：Codex が下した研究判断は 7 か月で 16 倍、研究者の 43% が自分のエージェントの行動を把握できず",
+      "summary": "OpenAI は 12 月 18 日、エージェント介在型研究における人間の監督の測定を公開した。Codex が下した研究設計上の判断は 2026 年 4 月から 11 月で 16 倍に増加し、研究者 94 名・540 問の調査では、自分のエージェントが何をしたか分からないという回答が 43% に上った。監督と理解の維持が核心的課題だと結論づけている。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI",
+      "category": "研究"
+    },
+    {
+      "title": "FTC と司法省：AI のリバース・アクイハイヤーも反トラスト審査の対象、大手が買収規制を迂回する抜け道を封鎖",
+      "summary": "FTC と司法省は 12 月 18 日、AI 人材とライセンスを巡るリバース・アクイハイヤーも反トラスト審査の対象になると表明した。大手が雇用とライセンスの組み合わせでスタートアップを実質買収し、買収規制を迂回する抜け道を塞ぐ狙いだ。",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "category": "ラボ"
+    },
+    {
+      "title": "Meta、Muse で得た関心情報を傘下アプリの広告ターゲティングに共有、プライバシー論争が再燃",
+      "summary": "Axios は 12 月 19 日、Meta が AI アシスタント Muse で得たユーザーの関心情報を傘下の他アプリに共有し、広告ターゲティングに使う方針だと報じた。The Verge も追随し、プライバシー面の論点が再燃している。",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "source": "Axios",
+      "category": "ラボ"
+    },
+    {
+      "title": "Robinhood、エージェント型取引の接続を開始：Claude コネクタと ChatGPT・Grok プラグインが証券口座に直結",
+      "summary": "Robinhood は 12 月 18 日、Claude 向けコネクタと ChatGPT・Grok 向けプラグインを公開し、エージェント型 AI 取引を推進する。金融口座への AI エージェント直結が大手ブローカーで本格化した。",
+      "url": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
+      "source": "The Verge",
+      "category": "開発者"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "SCOPE v0.3.0：Codex、Claude Code、Antigravity が互いにサブエージェントを派遣、スマホから Tailscale 経由で複数マシンを操作（12月17日更新、MIT）",
+      "summary": "セルフホスト型のマルチデバイス・エージェント基盤で、ローカルと SSH リモートホスト上の Codex、Claude Code、Antigravity（agy）を一つの画面に統合します。v0.3.0 ではモデル横断のサブエージェント編成を追加し、三者が互いにタスクを委任・監督でき、サブタスクはリポジトリ外の git worktree で隔離され、承認は親エージェントへ委任できます。送信専用のピア連携では SSH 鍵を交換せずに別の SCOPE のホストを操作でき、スマホアクセスは Tailscale Serve または Cloudflare 経由で受信ポート不要です。",
+      "url": "https://github.com/securityCFS/SCOPE",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "ShellTeam：VPS 1台をマルチエージェントのコックピットに、Claude Code、Codex、Antigravity、Pi を並行運用（12月17日公開、AGPL-3.0）",
+      "summary": "自分の Linux VPS にネイティブインストールするセルフホスト型エージェント指揮台で、Docker は不要、エージェントがマシン全体を直接操作してパッケージ導入、サービス管理、サーバー実行を行います。4つのエージェントを並行スロットで走らせ、タスク途中で方向転換や中断ができ、構築したアプリは同じマシン上でそのままアクセス可能な URL になります。アクセス方法は localhost＋Tailscale のプライベート網（推奨）、無料 HTTPS URL、独自ドメインから選べます。",
+      "url": "https://github.com/sebderhy/shellteam",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "phone-agent：自前リレー経由で Claude Code が遠くの Android スマホを操作、adb も第三者クラウドも不要（12月15日オープンソース化、MIT）",
+      "summary": "スマホ側のユーザー補助サービスアプリが Tailscale Funnel または Cloudflare トンネル経由で自前リレーサーバーと WebSocket を維持し、コーディングエージェントは MCP ツールで画面要素の取得、タップ、入力、スワイプ、スクリーンショットを行えます。既製 APK はなく、一文をエージェントに貼るとローカルでビルドし、自分の鍵で署名して USB で一度だけインストールし、MCP まで接続します。支払い、送金、メッセージ送信の前にはスマホに承認カードが出て、実行中は停止ボタンが常時表示されます。",
+      "url": "https://github.com/smy383/phone-agent",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

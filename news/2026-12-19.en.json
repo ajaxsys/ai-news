@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "edition": 66,
+  "items": [
+    {
+      "title": "Google Releases Lightweight Gemini Helium, Dropping Version Numbers for Element Names to Replace Month-Old Gemini 4 Hydrogen",
+      "summary": "On December 19 Google released the lightweight Gemini Helium and dropped version numbers in favor of element names: the Gemini app now defaults to Helium, AI Pro and Ultra still default to Gemini 4 Pro, and Deep Think continues as Gemini 4 Pro with Deep Think. Google claims large speed and cost improvements over Hydrogen, along with better performance on agentic tasks.",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica",
+      "category": "Labs"
+    },
+    {
+      "title": "Meta Releases Open-Weight Muse Glimmer 1.5: A 30B Local Agent Model for PCs and Macs With 24GB GPUs",
+      "summary": "On December 18 Meta released Muse Glimmer 1.5, a 30B-parameter open-weight model with a 256K context and support for 128 languages, runnable locally on PCs or Macs with GPUs of 24GB or more, with distillation into Muse Spark also supported. It is positioned for local agent use connected to MCP servers.",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "category": "Developers"
+    },
+    {
+      "title": "OpenAI Adds Full-Duplex Live Video Chat to ChatGPT: GPT-Live-1.2 Watches the Camera While Talking and Can Be Interrupted Anytime",
+      "summary": "On December 18 OpenAI added full-duplex live video conversation powered by GPT-Live-1.2 to ChatGPT Voice, understanding camera footage in real time while remaining interruptible at any moment. It rolls out first to Plus, Pro, Business, Enterprise and Edu users, with the free tier to follow.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Thinking Machines Opens Limited Preview of Real-Time Model TML-Interaction-Small: Full-Duplex Audio, Video and Text Every 0.2 Seconds",
+      "summary": "Mira Murati's Thinking Machines opened a limited preview of TML-Interaction-Small on December 17, a full-duplex multimodal model processing voice, video and text at 0.2-second intervals — the productization of a concept shown about seven months earlier, set to expand to thousands of users within weeks.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Study: Research Decisions Made by Codex Rose 16-Fold in Seven Months, and 43% of Researchers Cannot Say What Their Agent Did",
+      "summary": "On December 18 OpenAI published a study measuring human oversight of agent-mediated research: research-design decisions made by Codex grew 16-fold from April to November 2026, and in a survey of 94 researchers across 540 questions, 43% of answers said they did not know what their agent had done, making sustained oversight and understanding the central challenge.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "OpenAI",
+      "category": "Research"
+    },
+    {
+      "title": "FTC and DOJ: AI Reverse Acquihires Must Go Through Antitrust Review, Closing the Loophole Around Merger Oversight",
+      "summary": "On December 18 the FTC and the Department of Justice said reverse acquihires built around AI talent and licensing deals must also go through antitrust review, aiming to close the channel by which large companies effectively acquire startups through hiring-plus-license arrangements while bypassing merger oversight.",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "category": "Labs"
+    },
+    {
+      "title": "Meta to Share Interest Data From Muse With Its Other Apps for Ad Targeting, Renewing Privacy Debate",
+      "summary": "Axios reported on December 19 that Meta plans to share user interest information gathered in its AI assistant Muse with its other apps for advertising targeting, with The Verge following up as privacy concerns mount.",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "source": "Axios",
+      "category": "Labs"
+    },
+    {
+      "title": "Robinhood Launches Agentic Trading Connections: A Claude Connector Plus ChatGPT and Grok Plugins Linked Directly to Brokerage Accounts",
+      "summary": "On December 18 Robinhood released a Claude connector along with ChatGPT and Grok plugins to push agentic AI trading, bringing direct connections between AI agents and financial accounts to a major brokerage.",
+      "url": "https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading",
+      "source": "The Verge",
+      "category": "Developers"
+    }
+  ]
+}

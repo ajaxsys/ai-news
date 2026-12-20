@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "edition": 67,
+  "items": [
+    {
+      "title": "Anthropic's Next Opus Will Block LLM Pretraining Research, and Public Models Are Trained to Improve More Slowly at AI R&D",
+      "summary": "On December 18 Anthropic announced that starting with its next Opus model, Claude will visibly block LLM pretraining research (data, tokenizers, architectures, optimizers and scaling, at all model sizes), with blocked requests falling back to an earlier model. Training changes since Claude Fable 5.2 also make public models improve more slowly at LLM R&D, aiming to keep them from advancing substantially beyond Claude Opus 5.5. The company is also delaying its next major pretraining run by at least six weeks; internal research models are unrestricted.",
+      "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
+      "source": "Channel News Asia",
+      "category": "Labs"
+    },
+    {
+      "title": "NVIDIA Releases Open-Weight Nemotron-Labs Cascade-3: A 30B MoE Activating Only 3B, Built for Agentic Coding",
+      "summary": "On December 18 NVIDIA released the open-weight Nemotron-Labs Cascade-3-30B-A3B on Hugging Face: roughly 30B total parameters with about 3B active per token, a hybrid Mamba/MoE/attention architecture and a context of about 1M tokens. Trained with Cascade RL and multi-domain on-policy distillation across nearly one million agent environments, it scores 75.7 on SWE Verified and 85.3 on Terminal-Bench 2.1 by NVIDIA's own numbers, under the OpenMDW 1.1 license.",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face",
+      "category": "Developers"
+    },
+    {
+      "title": "Prime Intellect Releases INTELLECT-4: A 284B MIT Open-Weight Model Trained as a Recursive Agent That Runs for Days",
+      "summary": "On December 18 Prime Intellect released INTELLECT-4: a 284B MoE with 13B active parameters, a 1M-token context and an MIT license, post-trained from DeepSeek-V4-Flash-Base natively as a recursive language model co-trained with the Prime Agent harness, with single rollouts running up to 48 hours. The training stack (prime-rl, verifiers) is open-sourced alongside; the free tier collects traces to train the next version.",
+      "url": "https://aifrontierpost.com/articles/prime-intellect-intellect-4-open-weights-284b-dec18/",
+      "source": "AI Frontier Post",
+      "category": "Developers"
+    },
+    {
+      "title": "OpenAI Models Write a Kernel for Etched's New Chip From Documentation Alone, Hitting 97% of the Performance Ceiling in 28 Hours",
+      "summary": "OpenAI said on December 18 that its models, given only documentation for Etched's architecture and programming model (absent from their training data), wrote a numerically accurate Kimi-K3 Gated MLA kernel from scratch and optimized it to 97% of roofline in 28 hours, and lifted DeepSeek-V3.1 decode throughput by 116% at concurrency 256. The figures are OpenAI-reported, with no third-party reproduction yet.",
+      "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+      "source": "Interesting Engineering",
+      "category": "Research"
+    },
+    {
+      "title": "World AI Cooperation Organization WAICO Begins Substantive Operations in Shanghai, Chen Jie Named First Secretary-General",
+      "summary": "The China-led World Artificial Intelligence Cooperation Organization (WAICO) held its council's first plenary session in Shanghai on December 19, adopting its rules of procedure and secretariat regulations and appointing Chen Jie as its first secretary-general and Ma Zhaoxu as inaugural council chair, marking its entry into substantive operation. China offered to help members deploy sovereign large models, build high-quality corpora and open-source ecosystems, and provide financing and training.",
+      "url": "https://www.ict.go.ke/node/1236",
+      "source": "Kenya ICT Ministry",
+      "category": "Labs"
+    },
+    {
+      "title": "DeepSeek Updates Open-Source 3FS to vnext With a Systems Paper: Over 100 Trillion Tokens a Day, About 1 EiB Stored",
+      "summary": "On December 18 DeepSeek moved the default branch of its open-source distributed file system 3FS to vnext and published a 15-page systems paper: vnext adds erasure coding (production KVCache uses 10+2 with disk utilization above 95%) and a dedicated KVCache client. The paper says its clusters serve over 100 trillion tokens a day and store about 1 EiB across multiple 3FS deployments, with a 300-node, roughly 100 PiB SSD cache pool averaging 6.3 TiB/s read bandwidth and 95.0%–97.6% cache hit rates.",
+      "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper",
+      "source": "Pandaily",
+      "category": "Developers"
+    },
+    {
+      "title": "DeepMind Interpretability Lead Neel Nanda Resigns Warning of an 'AI Chernobyl', Joins METR",
+      "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, resigned on December 18, saying the field is not making progress fast enough on understanding and controlling models while AI moves too fast, and warning of an 'AI Chernobyl' incident that could turn public and regulatory opinion. He is joining the independent evaluator METR and argues for slowing AI development while speeding up safety research.",
+      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+      "source": "Gizmodo",
+      "category": "Labs"
+    },
+    {
+      "title": "Google's Cogentic Multi-Agent System Produces New Math Results: Approximate Nash Equilibrium Improved From 1/3 to 1/5",
+      "summary": "On December 18 Google Research published a batch of recent mathematics and theoretical computer science results from Cogentic, its multi-agent proof-discovery system built on Gemini 4 Argon, Carbon and Neon, including a polynomial-time algorithm for a 1/5-approximate Nash equilibrium (previously 1/3, recently about 0.31; called the largest improvement in nearly 20 years). Results were verified by domain experts or machine-checked end to end in Lean 4; the system itself is not publicly available.",
+      "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
+      "source": "OfficeChai",
+      "category": "Research"
+    }
+  ]
+}

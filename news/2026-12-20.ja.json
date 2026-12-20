@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "edition": 67,
+  "items": [
+    {
+      "title": "Anthropic、次期 Opus で LLM 事前学習研究を遮断へ。公開モデルは AI 研究開発での上達を意図的に抑制",
+      "summary": "Anthropic は 12 月 18 日、次期 Opus モデルから LLM 事前学習の研究（データ、トークナイザー、アーキテクチャ、オプティマイザー、スケーリング。全モデル規模が対象）を可視的に遮断し、遮断されたリクエストは旧モデルへフォールバックさせると発表した。Claude Fable 5.2 以降の学習変更により公開モデルの LLM 研究開発能力の伸びも抑え、Claude Opus 5.5 を大きく超えない水準に保つ狙い。次回の大規模事前学習も最低 6 週間延期し、内部研究用モデルは制限対象外とする。",
+      "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
+      "source": "Channel News Asia",
+      "category": "ラボ"
+    },
+    {
+      "title": "NVIDIA、オープンウェイト Nemotron-Labs Cascade-3 を公開：30B MoE で活性化は 3B、エージェント型コーディング特化",
+      "summary": "NVIDIA は 12 月 18 日、オープンウェイトモデル Nemotron-Labs Cascade-3-30B-A3B を Hugging Face で公開した。総パラメータ約 30B、トークンあたりの活性化は約 3B で、Mamba/MoE/attention のハイブリッド構成、コンテキストは約 1M。約 100 万のエージェント環境で Cascade RL とマルチドメインのオン・ポリシー蒸留を行い、NVIDIA の自社測定で SWE Verified 75.7、Terminal-Bench 2.1 85.3。ライセンスは OpenMDW 1.1。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face",
+      "category": "開発者"
+    },
+    {
+      "title": "Prime Intellect、INTELLECT-4 を公開：284B・MIT のオープンウェイト、数日走る再帰エージェントとして訓練",
+      "summary": "Prime Intellect は 12 月 18 日、INTELLECT-4 を公開した。284B の MoE で活性化 13B、コンテキスト 1M、MIT ライセンス。DeepSeek-V4-Flash-Base を後学習し、再帰型言語モデルとして Prime Agent ハーネスと共同訓練され、単一の rollout は最長 48 時間走る。学習スタック prime-rl と verifiers も併せてオープンソース化され、無料枠では次版の学習用に軌跡が収集される。",
+      "url": "https://aifrontierpost.com/articles/prime-intellect-intellect-4-open-weights-284b-dec18/",
+      "source": "AI Frontier Post",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI のモデル、ドキュメントだけで Etched の新チップ向けカーネルを作成し 28 時間で理論上限の 97% に到達",
+      "summary": "OpenAI は 12 月 18 日、自社モデルが Etched チップのアーキテクチャとプログラミングモデルのドキュメントだけ（当該アーキテクチャは学習データに含まれていない）から、数値的に正確な Kimi-K3 Gated MLA カーネルをゼロから書き、28 時間で roofline の 97% まで最適化したと発表した。DeepSeek-V3.1 の decode スループットは同時実行数 256 で 116% 向上したという。数値はいずれも OpenAI の自社報告で、第三者の再現はまだない。",
+      "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+      "source": "Interesting Engineering",
+      "category": "研究"
+    },
+    {
+      "title": "世界人工知能協力機構 WAICO、上海で実質運営を開始。初代事務総長に陳杰氏",
+      "summary": "中国主導の世界人工知能協力機構（WAICO）は 12 月 19 日、上海で理事会の初回全体会議を開き、議事規則と事務局条例を採択、陳杰氏を初代事務総長、馬朝旭氏を理事会初代議長に任命して実質運営の段階に入った。中国側は加盟国への主権大モデルの展開、高品質コーパスとオープンソース生態系の構築、融資と研修の提供を申し出た。",
+      "url": "https://www.ict.go.ke/node/1236",
+      "source": "Kenya ICT Ministry",
+      "category": "ラボ"
+    },
+    {
+      "title": "DeepSeek、オープンソース 3FS を vnext に更新しシステム論文を公開：1 日 100 兆トークン超、約 1 EiB を保存",
+      "summary": "DeepSeek は 12 月 18 日、オープンソースの分散ファイルシステム 3FS のデフォルトブランチを vnext に切り替え、15 ページのシステム論文を公開した。vnext では消去符号（本番 KVCache は 10+2、ディスク利用率 95% 超）と専用 KVCache クライアントを追加。論文によるとクラスタは 1 日 100 兆トークン超を処理し、複数の 3FS で合計約 1 EiB を保存。300 ノード・約 100 PiB SSD のキャッシュプールは読み取り帯域平均 6.3 TiB/s、キャッシュヒット率 95.0%–97.6% という。",
+      "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper",
+      "source": "Pandaily",
+      "category": "開発者"
+    },
+    {
+      "title": "DeepMind の解釈可能性責任者 Neel Nanda 氏が辞任し「AI チェルノブイリ」を警告、METR へ移籍",
+      "summary": "Google DeepMind の機構的解釈可能性チームを 3 年率いた Neel Nanda 氏が 12 月 18 日に辞任した。モデルを理解・制御する進展が遅すぎる一方で AI の発展は速すぎるとし、世論と規制を一変させる「AI チェルノブイリ」級の事故を警告。独立評価機関 METR に移り、AI 開発の減速と安全研究の加速を訴える。",
+      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+      "source": "Gizmodo",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google の Cogentic マルチエージェント、数学の新成果を複数提示：近似ナッシュ均衡を 1/3 から 1/5 へ",
+      "summary": "Google Research は 12 月 18 日、Gemini 4 Argon/Carbon/Neon ベースのマルチエージェント証明発見システム Cogentic による直近数か月の数学・理論計算機科学の成果群を公開した。多項式時間で 1/5 近似ナッシュ均衡を計算するアルゴリズム（従来最良は 1/3、直近で約 0.31。約 20 年で最大の改善と主張）を含む。成果は分野の専門家による検証か Lean 4 での端到端の機械検査を経ており、システム自体は公開されていない。",
+      "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
+      "source": "OfficeChai",
+      "category": "研究"
+    }
+  ]
+}

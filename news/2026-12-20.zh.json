@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "edition": 67,
+  "items": [
+    {
+      "title": "Anthropic 下一代 Opus 将封锁 LLM 预训练研究，公开模型被训练得在 AI 研发上进步更慢",
+      "summary": "Anthropic 12 月 18 日宣布，下一代 Opus 模型起将可见地封锁 LLM 预训练研究（数据、tokenizer、架构、优化器、scaling，覆盖所有模型规模），被封请求回退到旧模型；自 Claude Fable 5.2 起的训练改动也让公开模型在 LLM 研发上进步更慢，目标是不大幅超过 Claude Opus 5.5。公司同时把下一次大预训练推迟至少六周，内部研究模型不受限制。",
+      "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
+      "source": "Channel News Asia",
+      "category": "实验室"
+    },
+    {
+      "title": "NVIDIA 开放权重 Nemotron-Labs Cascade-3：30B MoE 只激活 3B，专攻 agent 编程",
+      "summary": "NVIDIA 12 月 18 日在 Hugging Face 发布开放权重模型 Nemotron-Labs Cascade-3-30B-A3B：总参数约 30B、每 token 激活约 3B，Mamba/MoE/attention 混合架构，上下文约 1M。用近 100 万个 agent 环境做 Cascade RL 与多域在线蒸馏，官方称 SWE Verified 75.7、Terminal-Bench 2.1 85.3，OpenMDW 1.1 许可。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "Hugging Face",
+      "category": "开发者"
+    },
+    {
+      "title": "Prime Intellect 发布 INTELLECT-4：284B MIT 开放权重，训练成能跑数天的递归 agent",
+      "summary": "Prime Intellect 12 月 18 日发布 INTELLECT-4：284B MoE、激活 13B、1M 上下文、MIT 许可，基于 DeepSeek-V4-Flash-Base 做后训练，原生按递归语言模型方式与 Prime Agent harness 共同训练，单次 rollout 可跑最长 48 小时。训练栈 prime-rl、verifiers 一并开源，免费档会收集轨迹用于训练下一版。",
+      "url": "https://aifrontierpost.com/articles/prime-intellect-intellect-4-open-weights-284b-dec18/",
+      "source": "AI Frontier Post",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 模型只看文档为 Etched 新芯片写 kernel，28 小时达到理论性能上限的 97%",
+      "summary": "OpenAI 12 月 18 日称，其模型仅凭 Etched 芯片的架构与编程模型文档（该架构不在训练数据内），从零写出数值准确的 Kimi-K3 Gated MLA kernel 并优化到 roofline 的 97%，耗时 28 小时；对 DeepSeek-V3.1 的 decode 吞吐在并发 256 时提升 116%。数字为 OpenAI 自报，无第三方复现。",
+      "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+      "source": "Interesting Engineering",
+      "category": "研究"
+    },
+    {
+      "title": "世界人工智能合作组织 WAICO 在上海进入实质运行，陈杰任首任秘书长",
+      "summary": "中国主导的世界人工智能合作组织（WAICO）12 月 19 日在上海举行理事会首次全体会议，通过议事规则与秘书处条例，任命陈杰为首任秘书长、马朝旭为理事会首任主席，标志其进入实质运行阶段；中方提出帮成员国部署主权大模型、建高质量语料与开源生态并提供融资培训。",
+      "url": "https://www.ict.go.ke/node/1236",
+      "source": "Kenya ICT Ministry",
+      "category": "实验室"
+    },
+    {
+      "title": "DeepSeek 更新开源 3FS 到 vnext 并公布系统论文：日均超 100 万亿 token、存约 1 EiB",
+      "summary": "DeepSeek 12 月 18 日把开源分布式文件系统 3FS 默认分支切到 vnext 并发布 15 页系统论文：新增纠删码（生产 KVCache 用 10+2、磁盘利用率超 95%）与专用 KVCache 客户端；论文称其集群日均服务超 100 万亿 token、多套 3FS 合计存约 1 EiB，300 节点约 100 PiB SSD 缓存池读带宽平均 6.3 TiB/s、缓存命中率 95.0%–97.6%。",
+      "url": "https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper",
+      "source": "Pandaily",
+      "category": "开发者"
+    },
+    {
+      "title": "DeepMind 可解释性负责人 Neel Nanda 辞职警告「AI 切尔诺贝利」，转投 METR",
+      "summary": "领导 Google DeepMind 机制可解释性团队三年的 Neel Nanda 12 月 18 日辞职，称行业在理解与控制模型上进展太慢、AI 发展太快，警告可能出现一场让公众与监管转向的「AI 切尔诺贝利」式事故；他将加入独立评测机构 METR，主张给 AI 发展降速、给安全研究加速。",
+      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+      "source": "Gizmodo",
+      "category": "实验室"
+    },
+    {
+      "title": "Google Cogentic 多 agent 系统给出多项数学新结果：近似纳什均衡从 1/3 推进到 1/5",
+      "summary": "Google Research 12 月 18 日公布多 agent 证明发现系统 Cogentic（基于 Gemini 4 Argon/Carbon/Neon）近几个月的一批数学与理论计算机结果，包括多项式时间计算 1/5 近似纳什均衡（此前最好 1/3、近期约 0.31，称近 20 年最大改进）；结果经领域专家核验或在 Lean 4 中端到端机器检查，系统本身未开放。",
+      "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
+      "source": "OfficeChai",
+      "category": "研究"
+    }
+  ]
+}

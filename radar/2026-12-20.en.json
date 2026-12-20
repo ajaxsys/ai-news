@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "AgentDeck: steer local Claude Code, Codex, Antigravity and other ACP agents from your phone over an end-to-end encrypted relay (Show HN, Dec 19)",
+      "summary": "A background daemon on your computer starts on boot; scan its QR code to start, steer and approve sessions from your phone without leaving a terminal open. It speaks ACP to many coding agents, the relay only forwards ciphertext and can be self-hosted, and completions and approval requests arrive as push notifications.",
+      "url": "https://github.com/mantou132/AgentDeck",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Patchbay: a read-only live map of Claude Code and Codex sessions, subagents and tool calls from local transcripts (Show HN, Dec 19, MIT)",
+      "summary": "A single dependency-free Node process reads the session transcripts already on your computer and lists the last 24 hours of sessions by project, drawing prompts, lead agents, subagents and tool calls as a graph. Runs can be replayed at 1x to 256x and a Patterns view scans 60 days for repeated work; it binds to loopback only and sends nothing out.",
+      "url": "https://github.com/ktataa/patchbay",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Gesit: eyes and hands for the AI app you already use, seeing the screen and clicking via MCP, asking before risky steps (Product Hunt, Dec 18, MIT)",
+      "summary": "This open-source desktop layer can be driven by MCP apps such as Claude Code, Codex, OpenCode and Antigravity CLI, or by an API key or local vision model, with speech transcribed on-device. Browser work is limited to tabs placed in an Agent tab group; Linux is the tested platform, with early Windows and Mac builds.",
+      "url": "https://github.com/azvyae/gesit",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

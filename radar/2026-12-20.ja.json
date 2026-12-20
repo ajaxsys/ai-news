@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "AgentDeck：エンドツーエンド暗号化リレー経由で、スマホからローカルの Claude Code、Codex、Antigravity など ACP エージェントを操作（12月19日 Hacker News）",
+      "summary": "コンピュータ上の常駐デーモンが起動時に立ち上がり、QR コードでペアリングすれば、ターミナルを開いたままにせずスマホからセッションの開始、誘導、承認ができます。ACP で複数のコーディングエージェントに対応し、リレーは暗号文を転送するだけでセルフホストも可能、完了や承認待ちはプッシュ通知で届きます。",
+      "url": "https://github.com/mantou132/AgentDeck",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Patchbay：ローカルの transcript を読み取り専用で読み、Claude Code と Codex のセッション、サブエージェント、ツール呼び出しをリアルタイム地図化（12月19日 Hacker News、MIT）",
+      "summary": "依存関係のない単一の Node プロセスが既存のセッション記録を読み、直近24時間のセッションをプロジェクト別に並べ、プロンプト、リードエージェント、サブエージェント、ツール呼び出しをグラフで表示します。各実行は1倍から256倍速で再生でき、Patterns 表示では60日分の繰り返し作業を洗い出します。ループバックのみで待ち受け、外部へは何も送信しません。",
+      "url": "https://github.com/ktataa/patchbay",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Gesit：既存の AI アプリに目と手を付け、MCP 経由で画面確認、クリック、入力を行い、危険な手順の前に確認（12月18日 Product Hunt、MIT）",
+      "summary": "オープンソースのデスクトップ層で、Claude Code、Codex、OpenCode、Antigravity CLI などの MCP アプリから利用でき、API キーやローカル視覚モデルにも対応し、音声は端末上で文字化されます。ブラウザ操作は Agent タブグループに入れたタブだけに限られ、実測済みは Linux 中心で、Windows と Mac は初期ビルドです。",
+      "url": "https://github.com/azvyae/gesit",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

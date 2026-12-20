@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "AgentDeck：手机经端到端加密中继指挥本机 Claude Code、Codex 与 Antigravity 等 ACP agent（12 月 19 日登 Hacker News）",
+      "summary": "本机常驻 daemon 开机自启，手机扫码配对后即可新建、引导与批复会话，无需留着终端窗口。它走 ACP 统一接入多款 coding agent，中继只转发密文，也可自托管中继；任务完成与待批复都会推送到手机。",
+      "url": "https://github.com/mantou132/AgentDeck",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Patchbay：只读本机 transcript，把 Claude Code 与 Codex 的会话、子 agent 与工具调用画成实时地图（12 月 19 日登 Hacker News，MIT）",
+      "summary": "单个无依赖 Node 进程读取本机已有的会话记录，在浏览器里按项目列出近 24 小时会话状态，并把提示、主 agent、子 agent 与工具调用连成图。它还能按 1 倍到 256 倍速回放每次提示，并扫描近 60 天反复出现的工作；只绑本地回环、不向外发数据。",
+      "url": "https://github.com/ktataa/patchbay",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Gesit：给现有 AI 应用装上眼睛和手，经 MCP 看屏、点击与输入，危险步骤先请示（12 月 18 日上线 Product Hunt，MIT）",
+      "summary": "开源桌面层可被 Claude Code、Codex、OpenCode、Antigravity CLI 等 MCP 应用调用，也可接 API 密钥或本地视觉模型；语音在本机转成文字。浏览器操作只限放进 Agent 标签组的页面，目前以 Linux 实测为主，Windows 与 Mac 为早期构建。",
+      "url": "https://github.com/azvyae/gesit",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "Run a fleet of bots with your own subscription — Claude Code, Grok, Agy, Codex and more — across desktop, mobile and remote runtimes.",
+   "stars_week": 19558,
+   "stars_total": 199102,
+   "category": "Multi-Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Decepticon",
+   "repo": "BitterSecurity/Decepticon",
+   "summary": "An autonomous hacking agent for red teams.",
+   "stars_week": 9491,
+   "stars_total": 21149,
+   "category": "Security Audit",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "hyperframes",
+   "repo": "heygen-com/hyperframes",
+   "summary": "An open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4.",
+   "stars_week": 9437,
+   "stars_total": 111069,
+   "category": "AI Video",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "skills",
+   "repo": "mattpocock/skills",
+   "summary": "Skills for real engineers, straight from the author's .agents directory.",
+   "stars_week": 7773,
+   "stars_total": 353885,
+   "category": "Agent Tools",
+   "url": "https://github.com/mattpocock/skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "Makes your AI agent think like the laziest senior dev in the room: the best code is the code you never wrote.",
+   "stars_week": 5590,
+   "stars_total": 217218,
+   "category": "Agent Tools",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "context-mode",
+   "repo": "mksglu/context-mode",
+   "summary": "A free, local plugin that keeps tool output out of your coding agent's context window, with sandboxing and SQLite FTS5 search for 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and more, with zero telemetry.",
+   "stars_week": 4725,
+   "stars_total": 43256,
+   "category": "Agent Tools",
+   "url": "https://github.com/mksglu/context-mode",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "Big AI models on any consumer hardware: one-click install for Windows, Linux and Mac, with an inference engine supporting all Intel, AMD, Nvidia and Apple hardware.",
+   "stars_week": 4537,
+   "stars_total": 66910,
+   "category": "Inference",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "Magnitude",
+   "repo": "magnitudedev/magnitude",
+   "summary": "An open source inference engine that spreads models across your GPU, RAM and SSD so they run on everyday Macs and PCs, on Apple Silicon, NVIDIA, AMD, Intel or just a CPU.",
+   "stars_week": 4510,
+   "stars_total": 23415,
+   "category": "Inference",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "claude-code-best-practice",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "summary": "From vibe coding to agentic engineering — practice makes Claude perfect.",
+   "stars_week": 4495,
+   "stars_total": 74461,
+   "category": "Agent Tools",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "stars_week": 4287,
+   "stars_total": 6970,
+   "category": "AI Video",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "GitHub"
+  }
+ ]
+}

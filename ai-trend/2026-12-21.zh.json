@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "用自己的订阅运行一支机器人舰队：支持 Claude Code、Grok、Agy、Codex 等，可在桌面、移动端与远程运行时使用。",
+   "stars_week": 19558,
+   "stars_total": 199102,
+   "category": "多 Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Decepticon",
+   "repo": "BitterSecurity/Decepticon",
+   "summary": "面向红队的自主黑客 Agent。",
+   "stars_week": 9491,
+   "stars_total": 21149,
+   "category": "安全审计",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "hyperframes",
+   "repo": "heygen-com/hyperframes",
+   "summary": "开源 AI 视频编辑器：可编辑自己的素材，也可用 Claude Code、Codex 或免费的 Studio 应用创建与重制任意视频；写 HTML，渲染 MP4。",
+   "stars_week": 9437,
+   "stars_total": 111069,
+   "category": "AI 视频",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "skills",
+   "repo": "mattpocock/skills",
+   "summary": "给真正工程师准备的技能集，直接来自作者的 .agents 目录。",
+   "stars_week": 7773,
+   "stars_total": 353885,
+   "category": "Agent 工具",
+   "url": "https://github.com/mattpocock/skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "让 AI Agent 像房间里最懒的资深开发者那样思考：最好的代码，是你从未写过的代码。",
+   "stars_week": 5590,
+   "stars_total": 217218,
+   "category": "Agent 工具",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "context-mode",
+   "repo": "mksglu/context-mode",
+   "summary": "免费的本地插件，把工具输出挡在编程 Agent 的上下文窗口之外：沙盒加 SQLite FTS5 搜索，上下文字节减少 99%；支持 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 等，零遥测。",
+   "stars_week": 4725,
+   "stars_total": 43256,
+   "category": "Agent 工具",
+   "url": "https://github.com/mksglu/context-mode",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "在普通消费级硬件上跑大 AI 模型：Windows、Linux、Mac 一键安装，推理引擎支持 Intel、AMD、Nvidia 与 Apple 的全部硬件。",
+   "stars_week": 4537,
+   "stars_total": 66910,
+   "category": "推理框架",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "Magnitude",
+   "repo": "magnitudedev/magnitude",
+   "summary": "开源推理引擎：把模型摊到 GPU、内存与 SSD 上，让它在日常的 Mac 与 PC 上跑起来，支持 Apple Silicon、NVIDIA、AMD、Intel，乃至纯 CPU。",
+   "stars_week": 4510,
+   "stars_total": 23415,
+   "category": "推理框架",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "claude-code-best-practice",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "summary": "从 vibe coding 到 Agent 工程：实践出真知，让 Claude 臻于完善。",
+   "stars_week": 4495,
+   "stars_total": 74461,
+   "category": "Agent 工具",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "summary": "用代码生成电影感发布影片与动态设计，由你的编程 Agent 执导。",
+   "stars_week": 4287,
+   "stars_total": 6970,
+   "category": "AI 视频",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "GitHub"
+  }
+ ]
+}

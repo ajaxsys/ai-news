@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "edition": 68,
+  "items": [
+    {
+      "title": "OpenAI 宣称证明千禧年难题 BSD 猜想的秩等式：896 页论文加 Lean 形式化，MIT 数学家复核通过",
+      "summary": "OpenAI 未公开模型生成的 896 页论文 12 月 19 日晚间（UTC 20 日凌晨）公开，宣称证明了有理数域上所有椭圆曲线的 BSD 猜想秩等式（Clay 百万美元奖金所指版本），并附 Lean 形式化证明；MIT 的 Andrew Sutherland 独立复核 48 项检查全部通过，但同行评审尚未开始，更精细的首项系数公式在一般情形下仍未解决。",
+      "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+      "source": "Scientific American",
+      "category": "研究"
+    },
+    {
+      "title": "美国参议院一致通过 AI 芯片出口管制打包法案：许可证、位置验证与盟友设备管制三合一",
+      "summary": "参议院 12 月 20 日凌晨一致同意通过 S.6088《出口管制现代化法》，打包 AI Overwatch、Chip Security 与 MATCH 三法：先进 AI 芯片出口中国等受关注国家须逐批许可并让国会审查、芯片须带位置验证等防转运机制、盟友须同步管制半导体制造设备（含 ASML 的 DUV 浸没式光刻机）；法案已送众议院，最快周一以需三分之二多数的快速程序表决，尚未成为法律。",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "source": "Reuters",
+      "category": "实验室"
+    },
+    {
+      "title": "美国把三家日本公司列入实体清单，NVIDIA 投资的 Ubitus 中招，经产省 170 亿日元 Blackwell 计划受阻",
+      "summary": "美国商务部 12 月 18 日生效的规则新增 47 个实体，东京的 Ubitus、Visual Technology 与 NHP Solution 被指把先进半导体与服务器转给未经授权的最终用户，今后采购美国物项须许可且推定拒绝；Ubitus 2024 年获 NVIDIA 投资、正用经产省补助在京都舞鹤等地建 Blackwell GPU 云，公司 12 月 19 日称已启动内部调查并将寻求除名。",
+      "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access",
+      "source": "Nikkei Asia",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 芯片抵押贷款被要求从 5 年缩到 3 年，Broadcom 为自研芯片 Jalapeño 兜底数百亿美元融资",
+      "summary": "FT 12 月 20 日援引知情人士称，贷款方对 OpenAI 芯片抵押融资要求期限短至 3 年（惯例 5 年）、租赁到期前全额偿还；与 Broadcom 合研的自研芯片 Jalapeño 部署需数百亿美元融资，Broadcom 已同意兜底大部，neocloud 运营商未来或需 NVIDIA 背书。OpenAI 计划 2030 年前投入 6000 亿美元，9 月末现金约 1300 亿美元、2026 年预计消耗约 450 亿美元；OpenAI 拒绝置评。",
+      "url": "https://www.tradingview.com/news/binance_news:d080a3523094b:0-lenders-push-openai-to-shorten-chip-backed-loan-terms-as-credit-doubts-build/",
+      "source": "Financial Times via TradingView",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 开源类 Rust 验证语言 Rattle：证明一路做到 x86 机器码，明确警告勿上生产",
+      "summary": "Anthropic 12 月 17 日在 GitHub 以 Apache 2.0 开源 Rattle：类 Rust 依赖类型语言加证明助手 AnTT 与 x86/Linux 形式化模型，让 AI 写的代码连同数学证明一起被机器检查到可执行字节；已验证的 zlib 演示比 libdeflate 快约 1.5 倍、还附带 23 万条以上由 Lean 翻译的 Mathlib 定理。但官方标注研究预览、不维护、不接受贡献、未审计且已知有漏洞，明确警告勿用于生产。",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Anthropic / GitHub",
+      "category": "开发者"
+    },
+    {
+      "title": "TypeSafe 发布 Jev 1.16：首个长期支持决策模型，保到 2028 年底、年底前半价（Issue 03 追踪更新）",
+      "summary": "决策模型 Jev 1.16 于 12 月 16 日发布，为 TypeSafe 首个 LTSafe 长期支持版，保证至少支持到 2028 年 12 月 16 日、退役提前 12 个月通知；12 月 31 日前半价每百万输入 token 0.021 美元，之后恢复 0.042 美元，输出免费。注意 jev-latest 别名尚未指向 1.16，须显式指定 jev-1.16.0；262K 长上下文与图像输入仍为实验开关。",
+      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/?amp=1",
+      "source": "MarkTechPost",
+      "category": "开发者"
+    },
+    {
+      "title": "韩国 DALPHA 融资 3500 万美元 A 轮，做预测人类行为的「社会世界模型」",
+      "summary": "首尔企业 AI 初创 DALPHA 12 月 21 日宣布完成 3500 万美元 A 轮（约 470 亿韩元，累计约 603 亿韩元），KRAFTON、联想创投、未来资产创投等参投；其 Social World Models 从真实行为、交易与情境数据学习，预测定价、选址、上新等决策下人群与市场的反应，并与 KAIST 两间实验室合作研究架构与评测。",
+      "url": "https://dalpha.so/blog/dalpha-seriesa-news",
+      "source": "DALPHA",
+      "category": "实验室"
+    },
+    {
+      "title": "Palo Alto Networks 收购 Clutch Security：给企业里的 AI agent 及其凭证建身份图谱",
+      "summary": "Palo Alto Networks 12 月 17 日宣布收购非人类身份安全公司 Clutch Security（金额未披露，外界估约 5 亿美元），Clutch 能发现企业内 AI agent 并映射其 API 密钥、令牌与账号关系——其研究称一台开发者笔记本上 4 个编码 agent 就用了 29 个带凭证工具、88 份凭证、横跨 12 个服务。交易预计其 2027 财年第三季度完成，之后并入 Prisma AIRS 与 Idira。",
+      "url": "https://www.prismacloud.io/blog/ai-security/prisma-airs-clutch-security/",
+      "source": "Palo Alto Networks",
+      "category": "开发者"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "自分のサブスクリプションでボットの艦隊を運用するツール。Claude Code、Grok、Agy、Codex などに対応し、デスクトップ・モバイル・リモートランタイムで使える。",
+   "stars_week": 19558,
+   "stars_total": 199102,
+   "category": "マルチエージェント",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "Decepticon",
+   "repo": "BitterSecurity/Decepticon",
+   "summary": "レッドチーム向けの自律型ハッキングエージェント。",
+   "stars_week": 9491,
+   "stars_total": 21149,
+   "category": "セキュリティ監査",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "hyperframes",
+   "repo": "heygen-com/hyperframes",
+   "summary": "オープンソースの AI 動画エディター。自分の素材を編集できるほか、Claude Code、Codex、無料の Studio アプリで動画を作成・リメイクできる。HTML を書いて MP4 にレンダリングする。",
+   "stars_week": 9437,
+   "stars_total": 111069,
+   "category": "AI動画",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "skills",
+   "repo": "mattpocock/skills",
+   "summary": "本物のエンジニア向けのスキル集。作者の .agents ディレクトリからそのまま公開されている。",
+   "stars_week": 7773,
+   "stars_total": 353885,
+   "category": "エージェントツール",
+   "url": "https://github.com/mattpocock/skills",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "Ponytail",
+   "repo": "DietrichGebert/ponytail",
+   "summary": "AI エージェントに、部屋でいちばん怠け者のシニア開発者のように考えさせる。最良のコードは、書かなかったコードである。",
+   "stars_week": 5590,
+   "stars_total": 217218,
+   "category": "エージェントツール",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "context-mode",
+   "repo": "mksglu/context-mode",
+   "summary": "ツール出力をコーディングエージェントのコンテキストウィンドウの外に保つ、無料のローカルプラグイン。サンドボックスと SQLite FTS5 検索により、コンテキスト内のバイト数を 99% 削減する。Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI などに対応し、テレメトリは一切ない。",
+   "stars_week": 4725,
+   "stars_total": 43256,
+   "category": "エージェントツール",
+   "url": "https://github.com/mksglu/context-mode",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Strata",
+   "repo": "Niko1221/Strata",
+   "summary": "一般向けハードウェアで大きな AI モデルを動かす。Windows・Linux・Mac 向けワンクリックインストールで、推論エンジンは Intel、AMD、Nvidia、Apple の全ハードウェアに対応する。",
+   "stars_week": 4537,
+   "stars_total": 66910,
+   "category": "推論フレームワーク",
+   "url": "https://github.com/Niko1221/Strata",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "Magnitude",
+   "repo": "magnitudedev/magnitude",
+   "summary": "モデルを GPU・メモリ・SSD に分散させ、日常使いの Mac や PC で動かすオープンソース推論エンジン。Apple Silicon、NVIDIA、AMD、Intel、さらには CPU のみにも対応する。",
+   "stars_week": 4510,
+   "stars_total": 23415,
+   "category": "推論フレームワーク",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "claude-code-best-practice",
+   "repo": "shanraisshan/claude-code-best-practice",
+   "summary": "バイブコーディングからエージェントエンジニアリングへ。実践が Claude を完璧にする。",
+   "stars_week": 4495,
+   "stars_total": 74461,
+   "category": "エージェントツール",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "summary": "コードから映画のようなローンチフィルムとモーションデザインを生成し、コーディングエージェントが監督する。",
+   "stars_week": 4287,
+   "stars_total": 6970,
+   "category": "AI動画",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "GitHub"
+  }
+ ]
+}

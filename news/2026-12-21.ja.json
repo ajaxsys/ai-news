@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "edition": 68,
+  "items": [
+    {
+      "title": "OpenAI、ミレニアム懸賞問題 BSD 予想のランク等式の証明を主張：896 ページの論文と Lean 形式化、MIT の数学者が再検証に合格",
+      "summary": "OpenAI の未公開モデルが生成した 896 ページの論文が 12 月 19 日夜（UTC 20 日未明）に公開され、有理数体上のすべての楕円曲線について BSD 予想のランク等式（Clay の 100 万ドル懸賞が求める版）の証明を主張し、Lean による形式化も添付された。MIT の Andrew Sutherland 氏が独立に再検証し 48 件の検査すべてに合格したが、査読はまだ始まっておらず、より精密な最高次係数の公式は一般の場合に未解決のままである。",
+      "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+      "source": "Scientific American",
+      "category": "研究"
+    },
+    {
+      "title": "米上院、AI チップ輸出統制のパッケージ法案を全会一致で可決：許可制・位置検証・同盟国の装置統制を一体化",
+      "summary": "上院は 12 月 20 日未明、S.6088「輸出統制近代化法」を全会一致の同意手続きで可決した。AI Overwatch 法、Chip Security 法、MATCH 法の 3 法を束ねたもので、中国など懸念国への先端 AI チップ輸出は議会審査付きの許可制となり、チップには位置検証などの転用防止機構が義務付けられ、同盟国には ASML の DUV 液浸露光装置を含む半導体製造装置の統制の同調が求められる。法案は下院へ送られ、最速で月曜日に 3 分の 2 の賛成を要する迅速手続きで採決される見通しで、まだ法律にはなっていない。",
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "source": "Reuters",
+      "category": "ラボ"
+    },
+    {
+      "title": "米国、日本企業 3 社をエンティティリストに追加。NVIDIA 出資の Ubitus が対象となり、経産省支援の 170 億円 Blackwell 計画に暗雲",
+      "summary": "米商務省の 12 月 18 日発効の規則で 47 団体がエンティティリストに追加され、東京の Ubitus、Visual Technology、NHP Solution は先端半導体とサーバーを無許可の最終使用者へ転用したとして、今後の米国品目の調達は許可制かつ原則不許可となった。Ubitus は 2024 年に NVIDIA の出資を受け、経産省の補助で京都・舞鶴などに Blackwell GPU クラウドを構築中。同社は 12 月 19 日、社内調査を開始しリストからの削除を求めると発表した。",
+      "url": "https://asia.nikkei.com/economy/trade-war/us-adds-3-japan-based-companies-to-trade-blacklist-to-prevent-chip-access",
+      "source": "Nikkei Asia",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI のチップ担保ローン、5 年から 3 年への短縮を要求される。Broadcom が自社開発チップ Jalapeño 向け数百億ドルの融資を裏付け",
+      "summary": "FT が 12 月 20 日、事情に詳しい関係者の話として報じたところでは、OpenAI とチップ担保融資を交渉する貸し手は、従来の 5 年ではなく最短 3 年の期間と、機器リース満了前の全額返済を求めている。Broadcom と共同開発した自社チップ Jalapeño の展開には数百億ドルの融資が必要で、Broadcom がその大半を裏付けることに同意したとされ、ネオクラウド事業者は将来 NVIDIA の信用補完を必要とする可能性もある。OpenAI は 2030 年までに 6000 億ドルの支出を計画し、9 月末の現金は約 1300 億ドル、2026 年の現金消耗は約 450 億ドルの見通し。OpenAI はコメントを控えた。",
+      "url": "https://www.tradingview.com/news/binance_news:d080a3523094b:0-lenders-push-openai-to-shorten-chip-backed-loan-terms-as-credit-doubts-build/",
+      "source": "Financial Times via TradingView",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、Rust 風の検証言語 Rattle をオープンソース化：x86 機械語まで証明、ただし本番利用は明確に警告",
+      "summary": "Anthropic は 12 月 17 日、Rattle を GitHub で Apache 2.0 として公開した。Rust 風の依存型言語に証明支援系 AnTT と x86/Linux の形式モデルを組み合わせ、AI が書いたコードを数学的証明ごと実行可能バイトまで機械検査できる。デモには libdeflate の約 1.5 倍速い検証済み zlib や、Lean から翻訳された 23 万件超の Mathlib 定理が含まれる。ただし公式には研究プレビューで、保守されず、貢献も受け付けず、セキュリティ監査も未実施で既知の穴があり、本番利用は明確に警告されている。",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "Anthropic / GitHub",
+      "category": "開発者"
+    },
+    {
+      "title": "TypeSafe、Jev 1.16 を公開：初の長期サポート意思決定モデル、2028 年末まで保証・年末まで半額（Issue 03 追跡更新）",
+      "summary": "意思決定モデル Jev 1.16 が 12 月 16 日に公開された。TypeSafe 初の LTSafe 長期サポート版で、少なくとも 2028 年 12 月 16 日まで保証され、廃止は 12 か月前に通知される。12 月 31 日までは半額の入力 100 万トークンあたり 0.021 ドル、その後は 0.042 ドルに戻り、出力は無料。なお jev-latest エイリアスはまだ 1.16 を指していないため、jev-1.16.0 を明示的に指定する必要がある。262K の長文脈と画像入力は実験的なオプトインのままである。",
+      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/?amp=1",
+      "source": "MarkTechPost",
+      "category": "開発者"
+    },
+    {
+      "title": "韓国の DALPHA、3500 万ドルのシリーズ A を調達。人間の行動を予測する「ソーシャル・ワールドモデル」を開発",
+      "summary": "ソウルのエンタープライズ AI スタートアップ DALPHA は 12 月 21 日、3500 万ドル（約 470 億ウォン、累計約 603 億ウォン）のシリーズ A 調達を発表した。KRAFTON、Legend Capital、未来アセットベンチャー投資などが参加。同社の Social World Models は実際の行動・取引・文脈データから学習し、価格設定、出店、新製品投入といった意思決定に対する人々と市場の反応を予測する。KAIST の 2 研究室とアーキテクチャや評価ベンチマークの共同研究も進めている。",
+      "url": "https://dalpha.so/blog/dalpha-seriesa-news",
+      "source": "DALPHA",
+      "category": "ラボ"
+    },
+    {
+      "title": "Palo Alto Networks、Clutch Security を買収へ：企業内 AI エージェントとその認証情報の身元グラフを構築",
+      "summary": "Palo Alto Networks は 12 月 17 日、非人間アイデンティティセキュリティの Clutch Security を買収すると発表した（金額は非公表、外部推定では約 5 億ドル）。Clutch は企業内の AI エージェントを発見し、それらが使う API キー、トークン、アカウントの関係をマッピングする。同社の調査では、開発者のノート PC 1 台で 4 つのコーディングエージェントが 12 サービスにまたがる 88 件の認証情報を持つ 29 のツールを使用していた。取引は Palo Alto Networks の 2027 会計年度第 3 四半期に完了見込みで、その後 Prisma AIRS と Idira に統合される。",
+      "url": "https://www.prismacloud.io/blog/ai-security/prisma-airs-clutch-security/",
+      "source": "Palo Alto Networks",
+      "category": "開発者"
+    }
+  ]
+}

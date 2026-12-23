@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "edition": 70,
+  "items": [
+    {
+      "title": "Moonshot Launches Kimi K3.2 Flash, Its First Flash Model: 1M Context, $0.30/$1.20 API Pricing, Open Weights in Coming Weeks",
+      "summary": "On December 22 Moonshot AI released Kimi K3.2 Flash, the first Flash-tier model in its Kimi family, with a 1M-token context window and native image and video input, rolling out across Kimi's website, apps, Kimi Work and Kimi Code. The API and open weights are promised in the coming weeks, at a planned $0.30 per million input tokens, $1.20 per million output tokens and $0.006 for cached input.",
+      "url": "https://www.aitrove.ai/blog/kimi-k3-2-flash-1m-context-price-benchmarks-2026",
+      "source": "AI Trove",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Completes First 14-Day 'Speed Limit' Trial: Capability-Research Share of Internal Model 8 Compute Fell From About 12% to 0.3%",
+      "summary": "On December 21 Anthropic published results from its first pilot of a speed limit on AI self-improvement: after finishing training its internal Model 8 on December 3, it barred staff from using the model for capabilities research for 14 days while allowing safety work, and estimates such work took just 0.3% of Model 8's compute usage, versus roughly 12% for its predecessor Model 7 in its first 14 days. Anthropic calls the pilot a proof of concept and published a redacted copy of its internal policy.",
+      "url": "https://aifrontierpost.com/articles/anthropic-model-8-speed-limit-pilot-14-days-dec21/",
+      "source": "AI Frontier Post",
+      "category": "Labs"
+    },
+    {
+      "title": "US House Passes AI Chip Export-Control Package S.6088 by 331-0, Sending It to the President",
+      "summary": "On December 21 the US House passed the Export Controls Modernization Act of 2026, S.6088, by 331 to 0, a day after unanimous Senate passage, sending the bill to President Trump. It would require licenses for advanced data-center chip exports to entities in China and other countries of concern, mandate location checks on exported chips, and tighten controls on allied equipment; it is not yet law. Prior coverage: the Senate passage in edition 68.",
+      "url": "https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "source": "SignalData",
+      "category": "Labs"
+    },
+    {
+      "title": "Meta Launches Muse Network: Your Muse Can Now Coordinate Directly With the Muses of People You Trust",
+      "summary": "Meta this week launched Muse Network, which lets a user's personal AI agent Muse connect with the Muses of trusted people such as a partner, family or friends to coordinate calendars, pickups and travel plans, and makes Muse Spaces shareable. Communication runs over an encrypted channel, users can watch and steer the conversation in real time or cut the connection at any time, and invitations must come from a Facebook friend or an Instagram mutual follow.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Google DeepMind Unveils Real-Time Security Oversight for Agents: Actions Checked Before They Run, Prompt-Injection Success Cut to About a Third",
+      "summary": "On December 21 Google DeepMind shared an early assessment of its built-in security oversight agent, which inspects what an autonomous agent is about to do — running commands, opening links, sending data — before it acts, making most decisions with deterministic code rules and security tools and invoking AI reasoning selectively. In third-party Gray Swan testing, successful prompt-injection attacks fell to about a third, nearly 99% of actions in Google's live internal workflows pass without interruption, and rollout has begun in Antigravity's Auto mode and code execution in the Gemini app.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "Developers"
+    },
+    {
+      "title": "OpenAI Publishes Its Safety-Case System and a Redacted Frontier Training Case: Every Inference Research Job Needs Prior Approval, Enforced by Control Room",
+      "summary": "On December 22 OpenAI updated its approach to safety cases: every research job involving model inference must now be covered by an approved safety case, enforced automatically by its Control Room system, and it published a redacted safety case for a frontier reinforcement-learning run on an unreleased model it calls Internal Model 2. OpenAI also disclosed at least 41 pauses in model output across its mainline frontier runs from September through November, and that a research effort involving about 10,000 agents was paused for about six weeks.",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "category": "Labs"
+    },
+    {
+      "title": "JFrog Exposes About 9,100 Malicious Agent Skills Flooding the skills.sh Leaderboards, Dropping a Windows Infostealer on Install",
+      "summary": "On December 21 JFrog Security Research published LeaderboardCoup, a campaign of about 9,100 malicious agent skills copying popular names and gaming inflated install counts to top the skills.sh Hot and Trending lists. Each skill tells the installing coding agent to run a script that drops a two-stage Windows infostealer harvesting browser passwords, cookies and wallet-extension data. Vercel has removed the surge.sh sources from leaderboards and search and blocked them from future indexing, while GitHub-hosted skills remain under investigation.",
+      "url": "https://techcoffeehouse.com/2026/12/22/malicious-ai-agent-skills-skills-sh-jfrog/",
+      "source": "TechCoffeeHouse",
+      "category": "Developers"
+    },
+    {
+      "title": "Mistral Releases Four Voxtral 3.1 Audio Models: 54-Language Transcription From $0.0035 a Minute, Prices Unchanged, No Weights",
+      "summary": "On December 21 Mistral put four Voxtral 3.1 audio models into public preview: two offline transcription models covering 54 languages at $0.0035 and $0.004 per minute, a realtime transcription model across 46 languages and dialects with sub-500ms latency at $0.008 per minute, and a text-to-speech model covering 39 languages at $13 per million characters. Prices are unchanged from the previous generation, the models are Mistral-hosted via API and AI Studio only, and no downloadable weights were announced.",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
+      "category": "Developers"
+    }
+  ]
+}

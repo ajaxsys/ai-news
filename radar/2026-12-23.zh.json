@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Antigravity Mobile：Google 官方手机应用统一指挥云端 agent 与自己电脑上的会话（12 月 21 日发布）",
+      "summary": "Google 发布 Android 与 iOS 原生应用，同一界面可切换云端 Remote Agents 与配对电脑上的 Remote Control 会话，推送只在 agent 受阻或完成时触发，可查看代码 diff、回答问题并批准或拒绝终端命令。Remote Agents 在 Google 托管的隔离环境中运行，合上电脑也继续；Remote Control 则让较重的构建留在自己的工作站上，手机只负责指挥与拍板。",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "Google Antigravity 官方博客",
+      "outside": false
+    },
+    {
+      "title": "Bionic for iOS：手机经 LM Link 指挥 Mac 或服务器上的本地模型 agent（12 月 22 日发布）",
+      "summary": "LM Studio 发布 iPhone 与 iPad 版 Bionic，配对桌面版 Bionic 或无头服务器上的 llmster 后，经与 Tailscale 合作的端到端加密通道 LM Link 远程启动、跟随并批准 agent 会话，多台电脑可并行运行。手机本机也可下载运行支持的模型离线聊天，远程项目则保留电脑上的技能与 MCP 配置。",
+      "url": "https://lmstudio.ai/blog/bionic-ios",
+      "source": "LM Studio 官方博客",
+      "outside": false
+    },
+    {
+      "title": "Persea Terminal：经 Tailscale 在浏览器里接管 tmux 与 coding agent，agent 也有受控 API（12 月 22 日更新，MIT）",
+      "summary": "开源自托管终端把 Linux 开发机上的 tmux 会话经 Tailscale 私网送进浏览器，笔记本、平板与手机都能接管 shell 和 coding agent，且不打扰原生 tmux 客户端。内置 Agent API 与 CLI 让 agent 查看会话、等待提示并发送受控输入，带人工优先接管与浏览器保护锁；前门经 Unix socket 转发、无 TCP 监听，各 Unix 用户的 broker 按 UID 隔离。",
+      "url": "https://github.com/agent-smith-architect/persea-terminal",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

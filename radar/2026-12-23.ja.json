@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Antigravity Mobile：クラウド上のエージェントと手元のコンピューターのセッションをスマホから一括で指揮（12月21日公開）",
+      "summary": "Google が Android と iOS 向けネイティブアプリを公開し、クラウドの Remote Agents とペアリング済みコンピューター上の Remote Control セッションを一つの画面で切り替えられる。通知はエージェントが止まったときと完了したときだけ届き、コード差分の確認、質問への回答、ターミナルコマンドの承認・拒否もできる。Remote Agents は Google 管理の隔離環境で動き、ノートパソコンを閉じても継続する一方、Remote Control では重いビルドを手元のワークステーションに残せる。",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "Google Antigravity 公式ブログ",
+      "outside": false
+    },
+    {
+      "title": "Bionic for iOS：LM Link 経由で Mac やサーバー上のローカルモデル・エージェントをスマホから指揮（12月22日公開）",
+      "summary": "LM Studio が iPhone と iPad 向け Bionic を公開した。デスクトップ版 Bionic やヘッドレスサーバー上の llmster とペアリングすると、Tailscale と共同開発したエンドツーエンド暗号化の LM Link 経由で、複数台のコンピューター上のエージェント・セッションを並行して開始・追跡・承認できる。スマホ単体でも対応モデルをダウンロードしてオフラインで会話でき、リモートプロジェクトではコンピューター側のスキルや MCP 設定がそのまま使える。",
+      "url": "https://lmstudio.ai/blog/bionic-ios",
+      "source": "LM Studio 公式ブログ",
+      "outside": false
+    },
+    {
+      "title": "Persea Terminal：Tailscale 経由でブラウザから tmux とコーディングエージェントを操作、制御付き Agent API も搭載（12月22日更新、MIT）",
+      "summary": "オープンソースのセルフホスト型ターミナルが、Linux 開発機の tmux セッションを Tailscale のプライベートネットワーク経由でブラウザに届け、ノートパソコン、タブレット、スマホからシェルやコーディングエージェントを操作できる。ネイティブの tmux クライアントの接続も妨げない。内蔵の Agent API と CLI でエージェントはセッション確認、プロンプト待ち、制御付き入力ができ、人間の操作を優先する引き継ぎとブラウザ側の保護ロックも備える。入口は Unix ソケット経由で TCP リスナーを持たず、各 Unix ユーザーのブローカーは UID ごとに隔離される。",
+      "url": "https://github.com/agent-smith-architect/persea-terminal",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

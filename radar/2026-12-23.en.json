@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "title": "Antigravity Mobile: Google's phone app steers both cloud agents and sessions on your own computer (released Dec 21)",
+      "summary": "Google shipped native Android and iOS apps with one switcher for cloud Remote Agents and paired Remote Control sessions on your own machines; push notifications fire only when an agent is blocked or finished, and you can inspect diffs, answer questions, and approve or deny terminal commands. Remote Agents run in isolated Google-managed environments and keep going with the laptop closed, while Remote Control keeps heavier builds on your workstation.",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "Google Antigravity blog",
+      "outside": false
+    },
+    {
+      "title": "Bionic for iOS: drive local-model agents on your Mac or server from your phone over LM Link (released Dec 22)",
+      "summary": "LM Studio released Bionic for iPhone and iPad; paired with desktop Bionic or llmster on a headless server, it starts, follows, and approves agent sessions over LM Link, an end-to-end encrypted transport built with Tailscale, across multiple computers in parallel. The phone can also download supported models and chat offline, while remote projects keep the skills and MCP setup from your computer.",
+      "url": "https://lmstudio.ai/blog/bionic-ios",
+      "source": "LM Studio blog",
+      "outside": false
+    },
+    {
+      "title": "Persea Terminal: take over tmux and coding agents in the browser over Tailscale, with a guarded Agent API (updated Dec 22, MIT)",
+      "summary": "This open-source, self-hosted terminal brings tmux sessions from a Linux devbox into the browser over your private Tailscale network, so laptops, tablets, and phones can drive shells and coding agents without disturbing native tmux clients. A built-in Agent API and CLI let agents inspect sessions, wait for prompts, and send guarded input with human-wins takeover and browser protection locks; the front door forwards over a Unix socket with no TCP listener, and each Unix user's broker is isolated by UID.",
+      "url": "https://github.com/agent-smith-architect/persea-terminal",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

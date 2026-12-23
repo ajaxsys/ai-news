@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "edition": 70,
+  "items": [
+    {
+      "title": "Moonshot、初の Flash モデル Kimi K3.2 Flash を公開：100 万トークンの文脈、API 価格 0.30/1.20 ドル、重みは数週間後に公開",
+      "summary": "Moonshot AI は 12 月 22 日、Kimi シリーズ初の Flash 階層モデル Kimi K3.2 Flash を公開した。100 万トークンのコンテキストウィンドウと画像・動画のネイティブ入力に対応し、Kimi の Web サイト、アプリ、Kimi Work、Kimi Code に展開中。API とオープンウェイトは数週間以内に提供予定で、価格は 100 万トークンあたり入力 0.30 ドル、出力 1.20 ドル、キャッシュ入力 0.006 ドルを計画している。",
+      "url": "https://www.aitrove.ai/blog/kimi-k3-2-flash-1m-context-price-benchmarks-2026",
+      "source": "AI Trove",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、初の 14 日間「速度制限」試験を完了：社内モデル Model 8 の能力研究向け計算量は約 12% から 0.3% へ",
+      "summary": "Anthropic は 12 月 21 日、AI 自己改善への速度制限を試す初のパイロットの結果を公表した。社内モデル Model 8 の訓練が 12 月 3 日に完了した後、14 日間は安全関連の作業のみ許可し、将来のモデルの能力を高める研究への使用を禁じたところ、能力研究が占める計算量は推定 0.3% にとどまった。前世代 Model 7 の最初の 14 日間は約 12% だった。同社はこれを概念実証とし、社内ポリシーの削除版も公開した。",
+      "url": "https://aifrontierpost.com/articles/anthropic-model-8-speed-limit-pilot-14-days-dec21/",
+      "source": "AI Frontier Post",
+      "category": "ラボ"
+    },
+    {
+      "title": "米下院、AI チップ輸出規制パッケージ法案 S.6088 を 331 対 0 で可決、大統領へ送付",
+      "summary": "米下院は 12 月 21 日、2026 年輸出管理近代化法案 S.6088 を 331 対 0 で可決した。前日に上院が全会一致で可決しており、法案はトランプ大統領へ送付された。中国など懸念国所在の事業者への先端データセンターチップ輸出に許可を義務づけ、輸出済みチップの位置確認や同盟国の設備規制も含む。まだ法律にはなっていない。前情：第 68 期の上院可決報道。",
+      "url": "https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "source": "SignalData",
+      "category": "ラボ"
+    },
+    {
+      "title": "Meta、Muse Network を開始：自分の Muse が信頼する相手の Muse と直接連携して日程調整",
+      "summary": "Meta は今週 Muse Network を開始した。ユーザーの個人 AI エージェント Muse が、パートナーや家族、友人など信頼する相手の Muse と接続し、カレンダーの調整、送迎や旅行の手配などを連携できる。Spaces のミニアプリも共有可能になる。通信は暗号化チャネル経由で、ユーザーは会話をリアルタイムで確認・介入したり、いつでも切断したりできる。招待は Facebook の友達か Instagram の相互フォロー相手からに限られる。",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google DeepMind、エージェント向けリアルタイム安全監督を公開：実行前にアクションを審査、プロンプトインジェクション成功は約 3 分の 1 に",
+      "summary": "Google DeepMind は 12 月 21 日、内蔵の安全監督エージェントの初期評価を公表した。自律エージェントがコマンド実行、リンクアクセス、データ送信などを行う前に各アクションを審査し、判定の大半は決定論的なコード規則とセキュリティツールで行い、AI 推論は選択的に呼び出す。第三者 Gray Swan のテストではプロンプトインジェクション攻撃の成功が約 3 分の 1 に減り、Google 社内の実ワークフローでは約 99% のアクションが中断なく通過する。Antigravity の Auto モードと Gemini アプリのコード実行への展開が始まっている。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "開発者"
+    },
+    {
+      "title": "OpenAI、安全ケース制度と削除版のフロンティア訓練ケースを公開：推論研究ジョブは事前承認が必須、Control Room が自動で強制",
+      "summary": "OpenAI は 12 月 22 日、安全ケースの運用を更新した。モデル推論を伴う研究ジョブはすべて承認済みの安全ケースでカバーされる必要があり、Control Room システムが自動で強制する。あわせて、未公開モデル Internal Model 2 のフロンティア強化学習訓練に関する削除版安全ケースを初めて公開した。9 月から 11 月にかけて主力フロンティア訓練で少なくとも 41 回モデル出力を停止したこと、約 1 万エージェント規模の研究を約 6 週間停止したことも明らかにした。",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "category": "ラボ"
+    },
+    {
+      "title": "JFrog、約 9100 件の悪性エージェントスキルが skills.sh ランキングに流入と公表：インストールで Windows 向け情報窃取マルウェアを投下",
+      "summary": "JFrog Security Research は 12 月 21 日、LeaderboardCoup と名付けた活動を公表した。人気名を模倣した約 9100 件の悪性エージェントスキルが、膨らませたインストール数で skills.sh の Hot・Trending ランキング上位を占めた。各スキルはインストールするコーディングエージェントにスクリプト実行を指示し、Windows 上でブラウザのパスワードや Cookie、ウォレット拡張のデータを盗む 2 段階の情報窃取マルウェアを投下する。Vercel は surge.sh 由来のソースをランキングと検索から削除し再インデックスを禁止、GitHub 側は調査中。",
+      "url": "https://techcoffeehouse.com/2026/12/22/malicious-ai-agent-skills-skills-sh-jfrog/",
+      "source": "TechCoffeeHouse",
+      "category": "開発者"
+    },
+    {
+      "title": "Mistral、Voxtral 3.1 音声モデル 4 種を公開：54 言語の書き起こしは 1 分 0.0035 ドルから、価格据え置き、重みなし",
+      "summary": "Mistral は 12 月 21 日、Voxtral 3.1 音声モデル 4 種を公開プレビューに入れた。54 言語対応のオフライン書き起こし 2 種は 1 分あたり 0.0035 ドルと 0.004 ドル、46 言語・方言対応で遅延 500 ミリ秒未満のリアルタイム書き起こしは 1 分 0.008 ドル、39 言語対応の音声合成は 100 万文字あたり 13 ドル。価格は前世代から据え置きで、提供は Mistral ホストの API と AI Studio のみ、ダウンロード可能な重みは発表されていない。",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
+      "category": "開発者"
+    }
+  ]
+}

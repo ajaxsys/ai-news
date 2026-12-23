@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "edition": 70,
+  "items": [
+    {
+      "title": "Moonshot 发布 Kimi K3.2 Flash：首款 Flash 模型，100 万上下文、API 定价 0.30/1.20 美元，权重数周后开源",
+      "summary": "Moonshot AI 12 月 22 日发布首款 Flash 档模型 Kimi K3.2 Flash，100 万 token 上下文、原生图片与视频输入，已在 Kimi 网站、App、Kimi Work 与 Kimi Code 上线；API 与开放权重数周后推出，计划定价每百万 token 输入 0.30 美元、输出 1.20 美元、缓存输入 0.006 美元。",
+      "url": "https://www.aitrove.ai/blog/kimi-k3-2-flash-1m-context-price-benchmarks-2026",
+      "source": "AI Trove",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 完成首次 14 天「限速」试验：内部模型 Model 8 用于能力研究的算力占比从约 12% 降到 0.3%",
+      "summary": "Anthropic 12 月 21 日公布首个 AI 自我改进限速试点结果：内部模型 Model 8 于 12 月 3 日训完后 14 天内只准做安全工作、不准做提升未来模型能力的研究，估算能力研究占其算力用量仅 0.3%，而前代 Model 7 首 14 天约为 12%；公司称这是概念验证，并公开了删节版内部政策。",
+      "url": "https://aifrontierpost.com/articles/anthropic-model-8-speed-limit-pilot-14-days-dec21/",
+      "source": "AI Frontier Post",
+      "category": "实验室"
+    },
+    {
+      "title": "美国众议院 331 比 0 通过 AI 芯片出口管制打包法案 S.6088，送交总统签署",
+      "summary": "美国众议院 12 月 21 日以 331 比 0 通过《2026 年出口管制现代化法案》S.6088，前一天参议院已一致通过，法案现送交总统特朗普；内容包括向中国等受关注国家实体出口先进数据中心芯片须取得许可证、已出口芯片位置验证与盟友设备管制，尚未成为法律。前情：第 68 期参议院通过报道。",
+      "url": "https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "source": "SignalData",
+      "category": "实验室"
+    },
+    {
+      "title": "Meta 推出 Muse Network：让你的 Muse 与信任之人的 Muse 直接协作排日程",
+      "summary": "Meta 本周上线 Muse Network，用户的个人 AI agent Muse 可与伴侣、家人、朋友等信任之人的 Muse 连接，互相协调日历、安排接送与旅行等事务，Spaces 小应用也可分享；双方通信走加密通道，用户可实时旁观、干预或随时断开，邀请须来自 Facebook 好友或 Instagram 互关对象。",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Google DeepMind 发布 agent 实时安全监督系统：动作执行前审查，提示注入攻击成功率降至约三分之一",
+      "summary": "Google DeepMind 12 月 21 日公布内置安全监督 agent 的早期评估：它在自主 agent 执行命令、访问链接、发送数据前逐项审查，以确定性代码规则与安全工具做多数判定、选择性调用 AI 推理；第三方 Gray Swan 测试中提示注入攻击成功次数降至约三分之一，内部工作流近 99% 动作无打扰通过，已开始在 Antigravity Auto 模式与 Gemini 应用代码执行中推出。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "category": "开发者"
+    },
+    {
+      "title": "OpenAI 公开安全案例制度与删节版前沿训练案例：所有推理研究任务须先获批，Control Room 自动执行",
+      "summary": "OpenAI 12 月 22 日更新其安全案例做法：每个涉及模型推理的研究任务都须有获批的安全案例，由 Control Room 系统自动强制执行，并首次公开一份未发布模型 Internal Model 2 前沿强化学习训练的删节版案例；公司还披露 9 至 11 月主线训练至少 41 次暂停模型输出，以及约一万个 agent 的研究曾暂停约六周。",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "category": "实验室"
+    },
+    {
+      "title": "JFrog 揭露约 9100 个恶意 agent 技能涌入 skills.sh 排行榜，安装即投放 Windows 窃密程序",
+      "summary": "JFrog 安全研究 12 月 21 日公布 LeaderboardCoup 行动：约 9100 个仿冒热门名称的恶意 agent 技能靠刷高安装量冲上 skills.sh 热榜，技能指示编码 agent 运行脚本，在 Windows 上投放窃取浏览器密码、Cookie 与钱包扩展数据的两阶段窃密程序；Vercel 已移除 surge.sh 来源并封禁其再索引，GitHub 侧仍在调查。",
+      "url": "https://techcoffeehouse.com/2026/12/22/malicious-ai-agent-skills-skills-sh-jfrog/",
+      "source": "TechCoffeeHouse",
+      "category": "开发者"
+    },
+    {
+      "title": "Mistral 发布 Voxtral 3.1 四款音频模型：54 种语言转写每分钟 0.0035 美元起，价格不变、无权重",
+      "summary": "Mistral 12 月 21 日把四款 Voxtral 3.1 音频模型放入公开预览：两款离线转写覆盖 54 种语言、每分钟 0.0035 与 0.004 美元，实时转写 46 种语言与方言、延迟低于 500 毫秒、每分钟 0.008 美元，TTS 覆盖 39 种语言、每百万字符 13 美元；价格与上一代相同，仅托管 API 与 AI Studio 提供，未发布可下载权重。",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "source": "Mistral AI",
+      "category": "开发者"
+    }
+  ]
+}

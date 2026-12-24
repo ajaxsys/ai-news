@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "MASP：Claude Code、OpenCode、Codex が互いを把握し、部屋とツールを共有するセルフホスト型エージェント中央駅（12月23日に Hacker News 掲載、Apache-2.0）",
+      "summary": "オープンソースの Multi Agent Spaces Protocol は、ローカルで1つのプロセスを動かし、同時実行中の Claude Code、OpenCode、Codex のセッションを自動で同じ空間に参加させる。各セッションは他が何をしているか把握でき、共有ルームで会話や作業の引き継ぎ、安全なシークレットの受け渡し、いずれかのホストが持つ MCP ツールの呼び出しができる。状態はローカルに留まり、ダッシュボードとエージェント別利用量表示を備え、導入は npx コマンド1つで済む。",
+      "url": "https://github.com/kfhfardin/masp",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Tim-Agent：QRコードを読み取るだけで、アプリ不要でスマホのブラウザからパソコンのコーディングエージェントを引き継ぐ（12月21日更新、MIT）",
+      "summary": "オープンソースのローカルハブが、Claude Code、Codex、Gemini などの公式 CLI の実ターミナルを LAN または Tailscale 経由でスマホのブラウザへ届ける。QRコードを読み取れば同じセッションを引き継げ、タッチ操作向けキーボードと複数修飾キーの選択を備える。スマホのスクリーンショットや文書を CLI エージェントへ直接アップロードでき、パソコンとスマホの双方向引き継ぎでもセッションは途切れない。すべて自分のマシンで動き、クラウドサーバーも API キーも不要。",
+      "url": "https://github.com/tim-today/tim-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "oMLX 0.8.9：Prefill Accelerator V2 が小さな GPU や2台目の Mac に長文プロンプトのプリフィルを分担させる（12月23日公開）",
+      "summary": "Apple Silicon 向けローカル推論サーバー oMLX が 0.8.9 を公開し、Prefill Accelerator V2 を搭載した。レイヤーストリーミングにより、10GB の NVIDIA GPU や補助 Mac が大規模モデルのプリフィル層の大半を実行でき、メンテナーの測定では長文プロンプトのプリフィルがほぼ2倍速くなった。層は補助機のメモリや高速 SSD から GPU メモリへ流れるように入れ替わり、出力は変わらず、新しい設定も不要。NVIDIA 補助側は 0.1.11 への更新が必要。",
+      "url": "https://github.com/jundot/omlx",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

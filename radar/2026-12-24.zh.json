@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "MASP：自托管的 agent 中央站，Claude Code、OpenCode 与 Codex 互知彼此、共用房间与工具（12 月 23 日登 Hacker News，Apache-2.0）",
+      "summary": "开源的 Multi Agent Spaces Protocol 在本机跑一个进程，把同时运行的 Claude Code、OpenCode 与 Codex 会话自动接入同一空间：每个会话能看到其他会话在做什么，在共享房间里对话与交接工作，安全传递密钥，并调用任一宿主已有的 MCP 工具。状态留在本地，带仪表盘与按 agent 统计的用量，安装只需一条 npx 命令。",
+      "url": "https://github.com/kfhfardin/masp",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Tim-Agent：扫码即在手机浏览器接管电脑上的 coding agent，无需装应用（12 月 21 日更新，MIT）",
+      "summary": "开源的本地中枢把 Claude Code、Codex、Gemini 等官方 CLI 的真实终端经局域网或 Tailscale 送到手机浏览器，扫二维码即可接管同一会话，带为触屏优化的按键与多修饰键选择。手机拍的截图与文档可直接上传给命令行 agent，电脑与手机之间双向交接，会话不中断；全程跑在自己的机器上，无需云服务器与 API 密钥。",
+      "url": "https://github.com/tim-today/tim-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "oMLX 0.8.9：Prefill Accelerator V2 让小显存 GPU 或第二台 Mac 分担长提示词预填充（12 月 23 日发布）",
+      "summary": "Apple Silicon 本地推理服务器 oMLX 发布 0.8.9，Prefill Accelerator V2 通过层流式传输，让一张 10GB 的 NVIDIA 显卡或一台辅助 Mac 承担大模型的大部分预填充层，维护者实测长提示词预填充接近翻倍。模型层从辅助机的内存或高速 SSD 流式轮换进显存，输出不变，也无需新增设置；NVIDIA 辅助端需更新到 0.1.11。",
+      "url": "https://github.com/jundot/omlx",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

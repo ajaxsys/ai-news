@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "title": "MASP: a self-hosted grand central where Claude Code, OpenCode and Codex see each other and share rooms and tools (Show HN Dec 23, Apache-2.0)",
+      "summary": "The open-source Multi Agent Spaces Protocol runs one local process that automatically joins concurrent Claude Code, OpenCode and Codex sessions into a shared space. Each session can see what the others are working on, talk and hand off work in shared rooms, pass secrets safely, and call MCP tools any host already has. State stays local, with a dashboard and per-agent usage stats, and setup is a single npx command.",
+      "url": "https://github.com/kfhfardin/masp",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Tim-Agent: scan a QR code to take over your computer's coding agents from the phone browser, no app needed (updated Dec 21, MIT)",
+      "summary": "This open-source local hub streams the real terminals of official CLIs such as Claude Code, Codex and Gemini to a phone browser over LAN or Tailscale. Scanning a QR code takes over the live session with a touch-optimized keyboard and multi-modifier picker, phone screenshots and documents can be uploaded straight to CLI agents, and handoff works both ways without dropping the session. Everything runs on your own machine, with no cloud server or API keys.",
+      "url": "https://github.com/tim-today/tim-agent",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "oMLX 0.8.9: Prefill Accelerator V2 lets a small GPU or a second Mac share long-prompt prefill (released Dec 23)",
+      "summary": "oMLX, a local inference server for Apple Silicon, released 0.8.9 with Prefill Accelerator V2. Layer streaming lets a 10 GB NVIDIA GPU or a helper Mac run most of a large model's prefill layers, nearly doubling long-prompt prefill in the maintainer's measurements. Layers stream through GPU memory from the helper's RAM or fast SSD, output is unchanged, and no new setting is needed; NVIDIA helpers must update to 0.1.11.",
+      "url": "https://github.com/jundot/omlx",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

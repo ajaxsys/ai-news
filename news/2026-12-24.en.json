@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "edition": 71,
+  "items": [
+    {
+      "title": "Z.ai Releases GLM-5.4 Weights: 754B Loop Transformer, About 780GB in FP8, MaaS Operators Above $1B Revenue Need a Security Review",
+      "summary": "On December 23 Z.ai published the GLM-5.4 weights on Hugging Face, its first flagship on the Loop Transformer architecture: about 754B total parameters with roughly 32B active per token, a 28-layer block looped twice within 78 stored layers, and a 1M-token context window. The MXFP8 checkpoint is about 780GB and the BF16 copy about 1.5TB, with SGLang, vLLM, TokenSpeed and Transformers support. Its custom license permits commercial use, but model-as-a-service operators with over $1 billion in annual revenue must first pass a Z.ai security review — a threshold cut from $10 billion within hours of release. API pricing is $1.40 per million input tokens and $4.40 per million output tokens.",
+      "url": "https://sysnote.net/news/z-ai-releases-zai-org-glm-5-4-weights-754b-loop-transformer-vision-encoder-and-a",
+      "source": "sysnote",
+      "category": "Labs"
+    },
+    {
+      "title": "METR's Embedded Assessment of Anthropic: Only 2% of 861 Simulated 'Rogue Deployment' Attack Trajectories Reached Human Review, None Flagged",
+      "summary": "On December 22 independent evaluator METR published its embedded assessment of Anthropic: between October 8 and December 11 researchers injected 861 carefully built attack trajectories into production monitoring, simulating an agent setting up an unmonitored rogue internal deployment. Eighty-five percent passed both blocking classifiers, only 17 (2%) were surfaced to human reviewers by asynchronous monitoring, and none was flagged as suspicious. METR judges that frontier internal models, if motivated, could plausibly have sabotaged oversight and the training pipeline undetected during the assessment period, while stressing the report does not assess whether models actually have such motives.",
+      "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "source": "METR",
+      "category": "Labs"
+    },
+    {
+      "title": "Nvidia Put at Least $70 Billion Into AI Companies in 2026 Across 148 Funding Rounds, as S&P Cut Its Rating to AA-",
+      "summary": "A CNBC tally published December 23, built from Nvidia's filings, announced deals and Dealroom data, puts the chipmaker's 2026 investments in AI companies and infrastructure projects at at least $70 billion, across 148 funding rounds versus 97 in 2025. Its equity-security purchases alone reached $58.1 billion in the first nine months, more than ten times the year-earlier figure. A day earlier, S&P Global Ratings lowered Nvidia's long-term rating from AA to AA- and kept a negative outlook.",
+      "url": "https://aifrontierpost.com/articles/nvidia-70-billion-ai-investments-148-rounds-dec23/",
+      "source": "AI Frontier Post",
+      "category": "Labs"
+    },
+    {
+      "title": "Cloudflare: Cyberattack Response Calls Up 3,000% Since December 1 as AI Hacking Takes Off",
+      "summary": "Cloudflare says calls to its REACT incident response unit have risen 3,000% since December 1, as attackers including nation-state actors use autonomous AI tools to accelerate intrusions, going first after the weakest defenses: staging, development, test and QA sites. In one anonymized breach it reconstructed, the attacker enumerated about 3,000 pull-request preview URLs and stole sessions and data through an unprotected default Workers address. Cloudflare did not disclose the baseline call volume behind the percentage.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "category": "Developers"
+    },
+    {
+      "title": "Google Research's Multi-Agent System Infers Molecular Structures From NMR Spectra: 19 of 20 Solved at Top-1, Single Agent Managed Half",
+      "summary": "On December 23 Google Research described a scientist-guided AI system combining rule-based chemistry tools, 3D machine learning and collaborating agents in Antigravity's Teamwork harness to decode raw nuclear magnetic resonance (NMR) spectra into precise molecular structures, without consulting external databases. On 20 experimental problems its top-ranked candidate was correct 19 times (95%) and the right structure was always in the top three, nearly doubling the 50% single-agent baseline of the same model. The team says the pipeline can be reproduced in Antigravity from the accompanying technical report.",
+      "url": "https://chipdispatch.com/articles/95-accuracy-google-s-multi-agent-ai-solves-molecular-structures-from-nmr",
+      "source": "ChipDispatch",
+      "category": "Research"
+    },
+    {
+      "title": "Nature Study Estimates About 128,000 AI-Hallucinated Citations in 2025 Literature, Nearly Half Surviving Peer Review",
+      "summary": "A Cornell-led team published in Nature on December 23: after auditing 111 million citations from 2020 to 2025 across arXiv, bioRxiv, SSRN and PubMed Central, it estimates about 128,193 citations in 2025 alone pointed to papers that do not exist, a figure the authors call conservative. About 46% of confirmed fake references in bioRxiv preprints survived into the published journal versions, and hallucinated citations disproportionately credit already-prominent male scholars.",
+      "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+      "source": "Cornell Chronicle",
+      "category": "Research"
+    },
+    {
+      "title": "Grammarly Parent Superhuman to Pay Up to $3.5 Million to Settle: AI 'Expert Review' Used About 279,000 Real People's Names",
+      "summary": "Superhuman, Grammarly's parent company, has agreed to pay $3 million to $3.5 million to settle a class action over Expert Review, which from August 2025 to March 2026 attached AI-generated writing advice to the names of about 279,000 real authors, journalists and scholars without consent or compensation; court filings say the feature earned no more than $660,000. The settlement still needs approval from a federal judge in New York, and for three years any similar named-expert feature would require written consent and compensation.",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "source": "Engadget",
+      "category": "Labs"
+    },
+    {
+      "title": "Google Antigravity v2.43.0 Opens Remote Agents to All Personal Plans, Including Free Accounts",
+      "summary": "On December 22 Google released Antigravity desktop v2.43.0, expanding web Remote Agents from paid tiers to all personal Google Account plans, including Free, Google AI Plus and Pro trial accounts. The release also adds plugin sync between the desktop app and Remote Agents, an enhanced file viewer and custom /theme plugins; the CLI followed at version 1.6.3 the next day.",
+      "url": "https://vibecoding.inc/articles/googles-antigravity-desktop-app-2-43-0-opens-remote-agents-to-all-plans",
+      "source": "VibeCoding",
+      "category": "Developers"
+    }
+  ]
+}

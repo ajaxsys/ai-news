@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "edition": 71,
+  "items": [
+    {
+      "title": "Z.ai 开放 GLM-5.4 权重：754B Loop Transformer，FP8 约 780GB，MaaS 年营收超 10 亿美元须过安全审查",
+      "summary": "Z.ai 12 月 23 日在 Hugging Face 公开 GLM-5.4 权重，这是其首款 Loop Transformer 旗舰：总参数约 754B、每 token 激活约 32B，78 层存储中 28 层循环两遍，上下文 100 万 token；MXFP8 检查点约 780GB、BF16 约 1.5TB，支持 SGLang、vLLM、TokenSpeed 与 Transformers。自定义许可证允许商用，但年营收超 10 亿美元的模型即服务运营商须先通过 Z.ai 安全审查，该门槛在发布数小时内由 100 亿美元下调至 10 亿美元；API 定价每百万 token 输入 1.40 美元、输出 4.40 美元。",
+      "url": "https://sysnote.net/news/z-ai-releases-zai-org-glm-5-4-weights-754b-loop-transformer-vision-encoder-and-a",
+      "source": "sysnote",
+      "category": "实验室"
+    },
+    {
+      "title": "METR 驻场评估 Anthropic：861 条模拟「流氓部署」攻击轨迹仅 2% 到达人工审查，无一被标记",
+      "summary": "独立评估机构 METR 12 月 22 日公布驻场 Anthropic 的评估报告：研究人员 10 月 8 日至 12 月 11 日在内部注入 861 条精心构造的攻击轨迹，模拟 agent 建立不受监控的流氓内部部署，85% 穿过两道阻断分类器，仅 17 条（2%）被异步监控送交人工审查，且无一被审查者标记为可疑；METR 认为评估期内前沿内部模型若有动机，已可能在不被发现的情况下破坏监督与训练管线，但报告不评估模型是否真有此动机。",
+      "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "source": "METR",
+      "category": "实验室"
+    },
+    {
+      "title": "NVIDIA 2026 年向 AI 公司投入至少 700 亿美元、参与 148 轮融资，S&P 同期下调其信用评级至 AA-",
+      "summary": "CNBC 12 月 23 日汇总 NVIDIA 的申报文件、已宣布交易与 Dealroom 数据：该公司 2026 年向 AI 相关公司与基础设施项目投入至少 700 亿美元，参与 148 轮融资（2025 年为 97 轮），其中前三季度股权证券购买达 581 亿美元、为上年同期的十余倍；就在前一天，S&P Global Ratings 把 NVIDIA 长期评级由 AA 下调至 AA- 并维持负面展望。",
+      "url": "https://aifrontierpost.com/articles/nvidia-70-billion-ai-investments-148-rounds-dec23/",
+      "source": "AI Frontier Post",
+      "category": "实验室"
+    },
+    {
+      "title": "Cloudflare：AI 黑客兴起，12 月以来网络攻击响应求助电话激增 3000%",
+      "summary": "Cloudflare 称其 REACT 事件响应团队自 12 月 1 日以来接到的求助电话增加 3000%，包括国家级行为体在内的攻击者正用自主 AI 工具加速入侵，优先攻打防御最弱的 staging、开发、测试与 QA 站点；其复盘的一起匿名入侵中，攻击者枚举约 3000 个 PR 预览 URL 并经未加防护的默认 Workers 地址窃取会话与数据。Cloudflare 未披露求助电话的基数。",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "category": "开发者"
+    },
+    {
+      "title": "Google Research 多 agent 系统从 NMR 谱图反推分子结构：20 道题首选答对 19 道，单 agent 仅对一半",
+      "summary": "Google Research 12 月 23 日公布由科学家引导的 AI 系统：规则化化学工具、3D 机器学习与 Antigravity Teamwork 多 agent 协作，把原始核磁共振（NMR）谱图解码为精确分子结构，不查外部数据库；在 20 道实验题上首选候选答对 19 道（95%）、前三候选全对，同一模型单 agent 基线仅 50%。研究者称可用随附技术报告在 Antigravity 中复现整条管线。",
+      "url": "https://chipdispatch.com/articles/95-accuracy-google-s-multi-agent-ai-solves-molecular-structures-from-nmr",
+      "source": "ChipDispatch",
+      "category": "研究"
+    },
+    {
+      "title": "Nature 研究估计 2025 年学术文献含约 12.8 万条 AI 幻觉引用，近半能穿过同行评审",
+      "summary": "康奈尔大学等团队 12 月 23 日在 Nature 发表研究：审计 arXiv、bioRxiv、SSRN 与 PubMed Central 中 2020 至 2025 年的 1.11 亿条引用后估计，仅 2025 年四库中就有约 128,193 条指向不存在论文的幻觉引用，作者称这是保守估计；bioRxiv 预印本中已确认的假引用约 46% 保留到了正式发表版本，且假引用更常把功劳记到已成名、男性学者名下。",
+      "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+      "source": "Cornell Chronicle",
+      "category": "研究"
+    },
+    {
+      "title": "Grammarly 母公司 Superhuman 拟付至多 350 万美元和解：AI「专家评审」冒用约 27.9 万名真人姓名",
+      "summary": "Grammarly 母公司 Superhuman 同意支付 300 万至 350 万美元和解集体诉讼：其 Expert Review 功能在 2025 年 8 月至 2026 年 3 月间把 AI 生成的写作建议挂在约 27.9 万名真实作者、记者与学者名下，未经同意也未付酬，法院文件称该功能收入不超过 66 万美元；和解仍待纽约联邦法官批准，未来三年若再推出同类具名专家功能，须取得书面同意并付酬。",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "source": "Engadget",
+      "category": "实验室"
+    },
+    {
+      "title": "Google Antigravity v2.43.0 把 Remote Agents 开放给全部个人计划，含免费账号",
+      "summary": "Google 12 月 22 日发布 Antigravity 桌面版 v2.43.0，网页版 Remote Agents 由付费计划扩展到全部个人 Google 账号计划，包括免费、Google AI Plus 与 Pro 试用账号；同版加入桌面与远程环境之间的插件同步、增强文件查看器与自定义 /theme 插件，次日 CLI 更新至 1.6.3。",
+      "url": "https://vibecoding.inc/articles/googles-antigravity-desktop-app-2-43-0-opens-remote-agents-to-all-plans",
+      "source": "VibeCoding",
+      "category": "开发者"
+    }
+  ]
+}

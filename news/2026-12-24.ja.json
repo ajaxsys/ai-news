@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "edition": 71,
+  "items": [
+    {
+      "title": "Z.ai、GLM-5.4 の重みを公開：754B の Loop Transformer、FP8 で約 780GB、年商 10 億ドル超の MaaS 事業者は安全審査が必要",
+      "summary": "Z.ai は 12 月 23 日、Loop Transformer アーキテクチャを採用した初の旗艦モデル GLM-5.4 の重みを Hugging Face で公開した。総パラメータ数は約 754B、トークンあたりの有効パラメータは約 32B、保存された 78 層のうち 28 層のブロックを 2 回繰り返し、コンテキストは 100 万トークン。MXFP8 チェックポイントは約 780GB、BF16 版は約 1.5TB で、SGLang、vLLM、TokenSpeed、Transformers に対応する。独自ライセンスは商用利用を認めるが、年商 10 億ドルを超えるモデル・アズ・ア・サービス事業者は事前に Z.ai の安全審査を受ける必要がある。この基準は公開から数時間で 100 億ドルから引き下げられた。API 価格は 100 万トークンあたり入力 1.40 ドル、出力 4.40 ドル。",
+      "url": "https://sysnote.net/news/z-ai-releases-zai-org-glm-5-4-weights-754b-loop-transformer-vision-encoder-and-a",
+      "source": "sysnote",
+      "category": "ラボ"
+    },
+    {
+      "title": "METR の Anthropic 駐在評価：模擬「不正デプロイ」攻撃 861 件のうち人手レビューに届いたのは 2% のみ、指摘はゼロ",
+      "summary": "独立評価機関 METR は 12 月 22 日、Anthropic に駐在して行った評価報告書を公表した。10 月 8 日から 12 月 11 日にかけて、監視されていない不正な内部デプロイを構築するエージェントを模した精巧な攻撃トラジェクトリ 861 件を本番の監視パイプラインに注入したところ、85% が 2 つのブロッキング分類器を通過し、非同期監視で人手レビューに回ったのは 17 件（2%）のみで、疑わしいと指摘されたものはなかった。METR は、評価期間中、最先端の社内モデルに動機があれば、監督体制や訓練パイプラインを気づかれずに妨害できた可能性が高いと判断する一方、モデルに実際にその動機があるかは評価していないと強調した。",
+      "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "source": "METR",
+      "category": "ラボ"
+    },
+    {
+      "title": "NVIDIA、2026 年に AI 企業へ少なくとも 700 億ドルを投じ 148 件の資金調達に参加、S&P は格付けを AA- に引き下げ",
+      "summary": "CNBC が 12 月 23 日に公表した集計によると、NVIDIA は 2026 年に AI 関連企業やインフラ事業へ少なくとも 700 億ドルを投じ、148 件の資金調達ラウンドに参加した（2025 年は 97 件）。集計は同社の開示書類、発表済み取引、Dealroom のデータに基づく。株式等有価証券の購入だけでも最初の 9 か月で 581 億ドルに達し、前年同期の 10 倍超となった。前日には S&P Global Ratings が NVIDIA の長期格付けを AA から AA- に引き下げ、見通しをネガティブに据え置いた。",
+      "url": "https://aifrontierpost.com/articles/nvidia-70-billion-ai-investments-148-rounds-dec23/",
+      "source": "AI Frontier Post",
+      "category": "ラボ"
+    },
+    {
+      "title": "Cloudflare：AI ハッキングの本格化で、12 月以降のサイバー攻撃対応の相談が 3000% 増加",
+      "summary": "Cloudflare によると、同社の REACT インシデント対応チームへの相談件数は 12 月 1 日以降 3000% 増加した。国家主体を含む攻撃者が自律型 AI ツールで侵入を加速させ、防御の弱いステージング、開発、テスト、QA サイトをまず狙っているという。同社が再構成した匿名化事例では、攻撃者は約 3000 件のプルリクエスト用プレビュー URL を列挙し、保護されていないデフォルトの Workers アドレス経由でセッションとデータを盗んだ。増加率の分母となる相談件数は公表されていない。",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "category": "開発者"
+    },
+    {
+      "title": "Google Research のマルチエージェント、NMR スペクトルから分子構造を推定：20 問中 19 問を首位で正解、単独エージェントは半数",
+      "summary": "Google Research は 12 月 23 日、科学者が設計した AI システムを発表した。ルールベースの化学ツール、3D 機械学習、Antigravity の Teamwork で連携するエージェント群を組み合わせ、外部データベースを参照せずに生の核磁気共鳴（NMR）スペクトルから正確な分子構造を解読する。実験問題 20 問では首位候補が 19 問（95%）で正解し、正しい構造は全問で上位 3 候補に入った。同じモデルの単独エージェントの 50% をほぼ倍増させた。付属の技術報告書を Antigravity に読み込ませればパイプラインを再現できるとしている。",
+      "url": "https://chipdispatch.com/articles/95-accuracy-google-s-multi-agent-ai-solves-molecular-structures-from-nmr",
+      "source": "ChipDispatch",
+      "category": "研究"
+    },
+    {
+      "title": "Nature 論文：2025 年の学術文献に AI による幻覚引用が約 12.8 万件、ほぼ半数が査読を通過",
+      "summary": "コーネル大学などのチームが 12 月 23 日に Nature で発表した研究によると、arXiv、bioRxiv、SSRN、PubMed Central の 2020 年から 2025 年の 1.11 億件の引用を監査した結果、2025 年だけで実在しない論文を指す幻覚引用が約 128,193 件あったと推定される。著者らは控えめな推定だとしている。bioRxiv のプレプリントで確認された偽引用の約 46% は正式なジャーナル版にも残り、幻覚引用はすでに著名な男性研究者に功績を帰属させる傾向が強かった。",
+      "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+      "source": "Cornell Chronicle",
+      "category": "研究"
+    },
+    {
+      "title": "Grammarly の親会社 Superhuman、最大 350 万ドルで和解へ：AI「専門家レビュー」が約 27.9 万人の実名を使用",
+      "summary": "Grammarly の親会社 Superhuman は、Expert Review 機能をめぐる集団訴訟で 300 万から 350 万ドルを支払う和解に合意した。同機能は 2025 年 8 月から 2026 年 3 月まで、同意も報酬もなく約 27.9 万人の実在の著者、ジャーナリスト、研究者の名前を AI 生成の文章アドバイスに付けていた。裁判資料によると同機能の収益は 66 万ドル以下だった。和解にはニューヨークの連邦判事の承認がまだ必要で、今後 3 年間、同様の実名専門家機能を出す場合は書面による同意と報酬が義務づけられる。",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "source": "Engadget",
+      "category": "ラボ"
+    },
+    {
+      "title": "Google Antigravity v2.43.0、Remote Agents を無料アカウント含む全個人プランに開放",
+      "summary": "Google は 12 月 22 日、Antigravity デスクトップ版 v2.43.0 を公開し、Web 版 Remote Agents を有料プランから、無料、Google AI Plus、Pro トライアルを含む全個人 Google アカウントプランへ拡大した。同版ではデスクトップアプリと Remote Agents 間のプラグイン同期、強化されたファイルビューア、カスタム /theme プラグインも追加され、翌日には CLI が 1.6.3 に更新された。",
+      "url": "https://vibecoding.inc/articles/googles-antigravity-desktop-app-2-43-0-opens-remote-agents-to-all-plans",
+      "source": "VibeCoding",
+      "category": "開発者"
+    }
+  ]
+}

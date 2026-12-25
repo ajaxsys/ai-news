@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "edition": 72,
+  "items": [
+    {
+      "title": "Altman 提议新设美国联邦机构监管最强 AI：设共同能力上限，越线须交安全案例",
+      "summary": "OpenAI CEO Sam Altman 12 月 23 日在 X 提议新设联邦机构，只监管少数开发最先进系统、可能造成灾难性危害的实验室：机构设定共同能力上限，越线须满足安全案例要求并接受检查，最终还要限制 AI 相对人类的智能水平。Altman 同时称 OpenAI 已主动大幅放慢能力提升；该提议尚非法案，无国会发起人、预算与时间表。",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 给 ChatGPT 与 Codex 加上立体声生成：音效、氛围、器乐与台词可分层，暂无 API",
+      "summary": "OpenAI 12 月 23 日上线专用文本转音频模型，付费 ChatGPT（网页与桌面、Work 高推理模式）与 Codex 可按文字描述生成并分层立体声音效、环境音、器乐音乐与合成台词，还能用自然语言调整音量与时机。不支持带歌词歌曲、声音克隆与上传音频编辑，暂不开放 API；每段音频带 Google DeepMind SynthID 水印。",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "source": "OpenAI Help Center",
+      "category": "开发者"
+    },
+    {
+      "title": "Google Gemini Helium for cyber 向全部获批 Fairwind 账户开放：补丁 Pass@1 70.5%，成本约为 Neon 一半",
+      "summary": "Google 12 月 23 日更新 Helium 公告：网络防御版 Gemini Helium for cyber 已向全部获批 Fairwind Program 账户开放，经 Gemini for business API 调用，面向高量安全任务与并行子 agent。Google 自报数据称其在 CWE-bench v2 补丁生成 Pass@1 为 70.5%，接近 Neon for cyber 的 70.7% 而成本约一半；WebExploitBench v1.2 平均漏洞召回 47.2%。cyber 版价格未公布。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?ref=christos.studio",
+      "source": "Google Blog",
+      "category": "开发者"
+    },
+    {
+      "title": "Palo Alto Networks 拟收购 Terra Security：agent 群持续渗透测试并入 Cortex，据报约 5.5 亿美元",
+      "summary": "Palo Alto Networks 12 月 23 日宣布拟收购以色列 agentic 攻击安全初创 Terra Security，把暴露验证、持续渗透测试与红队整合为一套 agent 方案，交割后并入 Cortex 平台，现已可经 Unit 42 使用。官方未披露金额，以色列媒体 Calcalist 报道约 5.5 亿美元；Terra 此前融资 3800 万美元，交易预计 2027 财年第三季度交割。",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "source": "PR Newswire",
+      "category": "开发者"
+    },
+    {
+      "title": "Sakana AI 开放日语 TTS LongTail-TTS 权重：口语语料未见词读对率 92%，非商用许可",
+      "summary": "Sakana AI 12 月 24 日开放日语语音合成模型 LongTail-TTS 权重与评测集 SpeechFreq-Yomi（15150 句）：书面语约 23 万种汉字词中 51.1% 从未出现在 24.7 万小时播客转写里，团队用注音引导合成的 13.9 万小时数据补齐，未见词读对率由 50% 升至 92%，常用汉字基准 95.6%。权重与生成音频仅限非商用，商用须另签合同。",
+      "url": "https://huggingface.co/datasets/SakanaAI/speechfreq-yomi-bench",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "NVIDIA 开放 Dory2.0 4B 权重：共享层循环 1–4 次换精度，AIME25 由 74.8 升至 94.6",
+      "summary": "NVIDIA 12 月 22 日开放 Nemotron-Labs Dory2.0 4B 权重（BF16、NVFP4、GGUF，OpenMDW 1.1，上下文 256K）：同一检查点的共享层块可按请求循环 1 至 4 次，以推理算力换精度，官方自测 AIME25 由 74.8 升至 94.6、SWE-bench Verified 由 47.1 升至 65.5，推荐默认 2 次循环。仅支持英文，vLLM 与 llama.cpp 支持仍在未合并的 PR 中。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "source": "Hugging Face",
+      "category": "开发者"
+    },
+    {
+      "title": "Epoch AI：笔记本可跑的开放模型平均落后前沿 11.2 个月，且差距在扩大",
+      "summary": "Epoch AI 12 月 22 日分析称，400 亿参数以下、能在 48GB MacBook Pro 上运行的开放权重模型，自 2024 年 1 月以来平均用 11.2 个月追平前沿趋势水平，但小模型年均进步约 13.5 个 ECI 点、慢于前沿的 17.2 点，差距由 2024 年初的 6.3 个月扩大到 2026 年 12 月的 16.2 个月；编码类任务只落后 5–7 个月，离线事实回忆落后约 28 个月。按趋势外推，笔记本模型约 2027 年年中达到 Claude Fable 5 水平。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "category": "研究"
+    },
+    {
+      "title": "日经 225 调查：生成 AI 本番运用 149 家，AI agent 只有 18 家",
+      "summary": "日本调查机构 12 月 22 日公布日经 225 企业 AI 活用调查：查阅 1493 份公开资料后确认，149 家（66%）已把生成 AI 投入本番运用，但真正让 AI 连续完成确认、判断与执行的 agent 本番运用只有 18 家，含试验与计划也只有 50 家；18 家中制造业占 9 家。用途以信息检索（38%）与文档作成（32%）为主。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "source": "ITmedia",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "outside": false,
+      "source": "Hacker News",
+      "summary": "Claude Code、Codex、Antigravity、OpenCode、DeepSeek Harnessがディスクに保存した会話履歴を直接読み取り、インストール前の古いセッションも検索して再開できる。再開時に動くのはローカルマシン上の実際のCLIそのもの。デフォルトではローカルにのみバインドし、スマートフォンからはTailscale Serveとパスキーで接続して、画面上のキーでターミナルの確認待ちプロンプトに回答できる。現在はLinuxのみ対応。",
+      "title": "Relais：5つのコーディングエージェントのLinuxセッションを1つのブラウザタブに集約し、Tailscale経由でスマートフォンからターミナルの質問に回答（12月24日にHacker Newsへ投稿）",
+      "url": "https://news.ycombinator.com/item?id=51035792"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "n8n Labsのリサーチプレビューで、Git worktreeのスレッド上でコーディングエージェントを並行実行でき、ボットはトリガーや定期スケジュールで動作して互いに通信できる。モデルはAnthropic、OpenAI、GeminiのサブスクリプションやAPI、あるいはローカルモデルを利用可能。Apple Silicon搭載MacとLinux x86_64に対応し、Windowsは実験的ビルド。ホスト型やチーム版はまだない。",
+      "title": "n8n Werk：独自ハーネスを備えたオープンソースのエージェントワークスペース。並行スレッドと定期実行ボットを1つのデスクトップアプリに（12月21日公開、24日にProduct Hunt掲載、Apache-2.0）",
+      "url": "https://github.com/n8n-io/werk"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "ウェイクワード、オフライン音声認識、llama.cpp上のQwen3.5-0.8Bマルチモーダルモデル、音声合成、タッチスクリーンの表情、モーター制御をすべて1台のRaspberry Pi 5に載せ、クラウドサービスに依存しないオープンソース基盤。リポジトリには状態管理付きインストーラー、systemdサービス、配線ガイド、自動テスト、実機検証スクリプトが含まれ、ハードウェア一式を再現できる。",
+      "title": "周辺分野 · Shatrox：Raspberry Pi 5で完全オフライン動作する音声ロボット。小さなローカルモデルが聞く・見る・話す・動くを担当（今週更新、MIT）",
+      "url": "https://github.com/shatrix/rpi5-rpios-ai-robot"
+    }
+  ]
+}

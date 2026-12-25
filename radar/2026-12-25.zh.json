@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "outside": false,
+      "source": "Hacker News",
+      "summary": "它直接读取 Claude Code、Codex、Antigravity、OpenCode 与 DeepSeek Harness 已落在硬盘上的会话记录，连安装前的旧会话也能搜索续接；恢复时跑的仍是本机真实 CLI。默认只绑本地，手机端经 Tailscale Serve 与 passkey 接入，可用屏幕按键回答终端里的待确认提问；目前仅支持 Linux。",
+      "title": "Relais：五款 coding agent 的 Linux 会话收进一个浏览器标签页，手机经 Tailscale 答复终端提问（12 月 24 日登 Hacker News）",
+      "url": "https://news.ycombinator.com/item?id=51035792"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "n8n Labs 的 research preview 在 Git worktree 线程里并行跑 coding agent，bot 可按触发器或例行日程干活并彼此通信；模型可接 Anthropic、OpenAI、Gemini 的订阅或 API，也可接本地模型。支持 Apple Silicon Mac 与 Linux x86_64，Windows 为实验构建，尚无托管或团队版。",
+      "title": "n8n Werk：开源 agent 工作台自带 harness，并行线程与定时 bot 放进同一桌面应用（12 月 21 日公开、24 日登 Product Hunt，Apache-2.0）",
+      "url": "https://github.com/n8n-io/werk"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "开源平台把唤醒词、离线语音识别、llama.cpp 上的 Qwen3.5-0.8B 多模态模型、语音合成、触摸屏表情与电机控制全放在一台 Raspberry Pi 5 上，不依赖云服务。仓库含状态化安装器、systemd 服务、接线说明、自动化测试与真机验证脚本，可复现整套硬件。",
+      "title": "圈外 · Shatrox：树莓派 5 全离线语音机器人，本地小模型包办听、看、说与移动（本周更新，MIT）",
+      "url": "https://github.com/shatrix/rpi5-rpios-ai-robot"
+    }
+  ]
+}

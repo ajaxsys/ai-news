@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "outside": false,
+      "source": "Hacker News",
+      "summary": "It reads the on-disk conversation histories of Claude Code, Codex, Antigravity, OpenCode and DeepSeek Harness, so even sessions from before installation can be searched and resumed; resuming still runs the real CLI on the local machine. It binds locally by default, and phone access goes through Tailscale Serve with a passkey, using on-screen keys to answer pending terminal prompts. Linux only for now.",
+      "title": "Relais: five coding agents' Linux sessions in one browser tab, with phone answers to terminal prompts over Tailscale (Show HN, Dec 24)",
+      "url": "https://news.ycombinator.com/item?id=51035792"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "This n8n Labs research preview runs coding agents in parallel Git worktree threads, while bots work on triggers or routines and can talk to each other; models can come from Anthropic, OpenAI or Gemini subscriptions or APIs, or run locally. It supports Apple Silicon Macs and Linux x86_64, with an experimental Windows build and no hosted or team version yet.",
+      "title": "n8n Werk: an open-source agent workspace with its own harness, parallel threads and scheduled bots in one desktop app (public Dec 21, Product Hunt Dec 24, Apache-2.0)",
+      "url": "https://github.com/n8n-io/werk"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "The open-source platform puts the wake word, offline speech recognition, a Qwen3.5-0.8B multimodal model on llama.cpp, speech synthesis, a touchscreen face and motor control all on one Raspberry Pi 5, with no cloud services. The repository includes a stateful installer, systemd services, wiring guides, automated tests and on-device verification scripts, so the whole hardware build can be reproduced.",
+      "title": "Outside the core: Shatrox, a fully offline voice robot on a Raspberry Pi 5, with a small local model handling listening, seeing, speaking and moving (updated this week, MIT)",
+      "url": "https://github.com/shatrix/rpi5-rpios-ai-robot"
+    }
+  ]
+}

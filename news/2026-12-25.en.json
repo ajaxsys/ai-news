@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "edition": 72,
+  "items": [
+    {
+      "title": "Sam Altman Proposes a New US Federal Agency for the Most Powerful AI: Common Capability Limits, Safety Cases to Go Beyond",
+      "summary": "OpenAI CEO Sam Altman proposed on X on December 23 a new federal agency focused only on the handful of labs developing the most advanced systems reasonably capable of catastrophic harm: it would set common capability limits, require safety cases and inspections to advance beyond them, and eventually limit how smart AI can be relative to people. Altman also said OpenAI has substantially slowed its own capability gains; the proposal is not a bill and names no congressional sponsor, budget or timeline.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Adds Stereo Sound Generation to ChatGPT and Codex: Layered Effects, Ambience, Instrumental Music and Dialogue, No API Yet",
+      "summary": "On December 23 OpenAI shipped a dedicated text-to-audio model: paid ChatGPT plans on web and desktop (Work mode with higher reasoning) and Codex can generate and layer stereo sound effects, ambience, instrumental music and synthetic dialogue from text prompts, adjusting volume and timing in plain language. Standalone songs with lyrics, voice cloning and editing uploaded audio are not supported, and there is no API yet; every clip carries a Google DeepMind SynthID watermark.",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "source": "OpenAI Help Center",
+      "category": "Developers"
+    },
+    {
+      "title": "Google Opens Gemini Helium for Cyber to All Approved Fairwind Accounts: 70.5% Patch Pass@1 at About Half Neon's Cost",
+      "summary": "Google updated its Helium post on December 23: Gemini Helium for cyber is now available to all approved Fairwind Program accounts through the Gemini for business API, aimed at high-volume security tasks and parallel subagents. In Google's own figures it scores 70.5% Pass@1 on Collinear's CWE-bench v2 patch generation, nearly matching Neon for cyber's 70.7% at about half the cost, with 47.2% average vulnerability recall on WebExploitBench v1.2. No cyber-specific price was published.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?ref=christos.studio",
+      "source": "Google Blog",
+      "category": "Developers"
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security: Agent Swarms for Continuous Pentesting Join Cortex, Reported at About $550 Million",
+      "summary": "Palo Alto Networks announced on December 23 its intent to acquire Israeli agentic offensive-security startup Terra Security, unifying exposure validation, continuous penetration testing and red teaming in one agent-based offering; after closing it will integrate into the Cortex platform and is already available through Unit 42. Terms were not disclosed; Israeli outlet Calcalist reported about $550 million. Terra had raised $38 million, and the deal is expected to close in fiscal Q3 2027.",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "source": "PR Newswire",
+      "category": "Developers"
+    },
+    {
+      "title": "Sakana AI Releases Japanese TTS LongTail-TTS Weights: 92% Correct on Words Absent From Spoken Corpora, Non-Commercial License",
+      "summary": "On December 24 Sakana AI released weights for its Japanese text-to-speech model LongTail-TTS plus the SpeechFreq-Yomi benchmark (15,150 sentences): 51.1% of roughly 230,000 written kanji words never appeared in 247,000 hours of podcast transcripts, so the team bridged the gap with 139,000 hours of ruby-guided synthetic speech, lifting reading accuracy on unseen words from 50% to 92% and reaching 95.6% on a joyo-kanji benchmark. Weights and generated audio are non-commercial only; commercial use needs a separate contract.",
+      "url": "https://huggingface.co/datasets/SakanaAI/speechfreq-yomi-bench",
+      "source": "Hugging Face",
+      "category": "Research"
+    },
+    {
+      "title": "Nvidia Opens Dory2.0 4B Weights: A Shared Layer Block Loops 1–4 Times to Trade Compute for Accuracy, AIME25 From 74.8 to 94.6",
+      "summary": "On December 22 Nvidia released open weights for Nemotron-Labs Dory2.0 4B (BF16, NVFP4 and GGUF under OpenMDW 1.1, 256K context): a shared block of layers runs one to four times per request, trading inference compute for accuracy in a single checkpoint. In Nvidia's own tests AIME25 rises from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5 between one and four loops, with two loops recommended as the default. It supports English only, and vLLM and llama.cpp support still sit in unmerged pull requests.",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "source": "Hugging Face",
+      "category": "Developers"
+    },
+    {
+      "title": "Epoch AI: Laptop-Sized Open Models Trail the Frontier by 11.2 Months on Average, and the Gap Is Widening",
+      "summary": "Epoch AI's December 22 analysis finds open-weight models under 40B parameters that run on a 48GB MacBook Pro have taken an average of 11.2 months since January 2024 to match the frontier trend, but small models improve about 13.5 ECI points a year against the frontier's 17.2, so the gap widened from 6.3 months in early 2024 to 16.2 months in December 2026. Coding tasks lag only 5–7 months, while offline factual recall lags about 28 months; on trend, a laptop model reaches Claude Fable 5 level around mid-2027.",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "category": "Research"
+    },
+    {
+      "title": "Nikkei 225 Survey: 149 Companies Run Generative AI in Production, Only 18 Run AI Agents",
+      "summary": "A Japanese survey published December 22 reviewed 1,493 public documents from Nikkei 225 companies: 149 (66%) confirmedly run generative AI in production, but only 18 run true AI agents that continuously check, judge and execute across a workflow, and only 50 including trials and plans; manufacturers account for 9 of the 18. Leading uses are information search (38%) and document creation (32%).",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "source": "ITmedia",
+      "category": "Labs"
+    }
+  ]
+}

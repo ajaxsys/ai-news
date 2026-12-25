@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "edition": 72,
+  "items": [
+    {
+      "title": "Altman 氏、最強 AI を監督する米連邦機関の新設を提案：共通の能力上限、越えるには安全ケースが必要",
+      "summary": "OpenAI の Sam Altman CEO は 12 月 23 日、X で連邦機関の新設を提案した。対象は壊滅的危害を起こし得る最先端システムを開発する少数のラボのみで、共通の能力上限を設定し、それを越えるには安全ケースの提出と検査を受け、最終的には人間に対する AI の知能水準にも制限を設けるという。Altman 氏は OpenAI が自ら能力向上を大幅に減速させたとも述べた。提案は法案ではなく、議会の発起人、予算、時期は示されていない。",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、ChatGPT と Codex にステレオ音声生成を追加：効果音・環境音・器楽・台詞をレイヤー化、API はまだなし",
+      "summary": "OpenAI は 12 月 23 日、専用のテキスト音声生成モデルを投入した。有料 ChatGPT プラン（Web とデスクトップ、Work の高推論モード）と Codex で、テキストの指示からステレオの効果音、環境音、器楽音楽、合成台詞を生成して重ね、音量やタイミングを自然言語で調整できる。歌詞のある楽曲、声のクローン、アップロード音声の編集には対応せず、API もまだない。各クリップには Google DeepMind の SynthID ウォーターマークが入る。",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "source": "OpenAI Help Center",
+      "category": "開発者"
+    },
+    {
+      "title": "Google、Gemini Helium for cyber を承認済み Fairwind 全アカウントに開放：パッチ Pass@1 70.5%、コストは Neon の約半分",
+      "summary": "Google は 12 月 23 日に Helium の記事を更新し、サイバー防御版 Gemini Helium for cyber を承認済みの全 Fairwind Program アカウントに Gemini for business API 経由で開放した。高頻度のセキュリティ作業と並列サブエージェント向けで、Google の自社数値では Collinear の CWE-bench v2 パッチ生成で Pass@1 70.5% と、Neon for cyber の 70.7% にほぼ並びながらコストは約半分。WebExploitBench v1.2 の平均脆弱性再現率は 47.2%。cyber 版の価格は公表されていない。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?ref=christos.studio",
+      "source": "Google Blog",
+      "category": "開発者"
+    },
+    {
+      "title": "Palo Alto Networks、Terra Security を買収へ：エージェント群の継続的ペンテストを Cortex に統合、報道では約 5.5 億ドル",
+      "summary": "Palo Alto Networks は 12 月 23 日、イスラエルのエージェント型攻撃セキュリティ企業 Terra Security を買収する意向を発表した。露出検証、継続的ペネトレーションテスト、レッドチームを一つのエージェント基盤に統合し、完了後は Cortex プラットフォームに組み込む。Unit 42 経由ではすでに利用できる。金額は未公表で、イスラエル紙 Calcalist は約 5.5 億ドルと報じた。Terra の調達総額は 3800 万ドルで、完了は 2027 年度第 3 四半期の見込み。",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "source": "PR Newswire",
+      "category": "開発者"
+    },
+    {
+      "title": "Sakana AI、日本語 TTS「LongTail-TTS」の重みを公開：口語コーパス未出語の正答率 92%、非商用ライセンス",
+      "summary": "Sakana AI は 12 月 24 日、日本語音声合成モデル LongTail-TTS の重みと評価ベンチマーク SpeechFreq-Yomi（15,150 文）を公開した。書き言葉の漢字語約 23 万種のうち 51.1% は 24.7 万時間のポッドキャスト書き起こしに一度も現れなかったため、ルビ付き合成音声 13.9 万時間で補い、未出語の読み正答率を 50% から 92% に引き上げ、常用漢字ベンチマークでも 95.6% を達成した。重みと生成音声は非商用のみで、商用利用には別途契約が必要。",
+      "url": "https://huggingface.co/datasets/SakanaAI/speechfreq-yomi-bench",
+      "source": "Hugging Face",
+      "category": "研究"
+    },
+    {
+      "title": "NVIDIA、Dory2.0 4B の重みを公開：共有層を 1〜4 回ループさせ計算量と精度を交換、AIME25 は 74.8 から 94.6 へ",
+      "summary": "NVIDIA は 12 月 22 日、Nemotron-Labs Dory2.0 4B の重みを公開した（BF16、NVFP4、GGUF、OpenMDW 1.1、コンテキスト 256K）。共有層ブロックをリクエストごとに 1〜4 回実行し、一つのチェックポイントで推論計算量と精度を交換できる。NVIDIA の自社測定では 1 回から 4 回のループで AIME25 が 74.8 から 94.6、SWE-bench Verified が 47.1 から 65.5 に上がり、デフォルトは 2 回が推奨される。対応言語は英語のみで、vLLM と llama.cpp の対応は未マージの PR にある。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "source": "Hugging Face",
+      "category": "開発者"
+    },
+    {
+      "title": "Epoch AI：ノート PC で動くオープンモデルは最先端に平均 11.2 か月遅れ、差は拡大中",
+      "summary": "Epoch AI の 12 月 22 日の分析によると、48GB の MacBook Pro で動く 400 億パラメータ未満のオープンウェイトモデルは、2024 年 1 月以降、最先端のトレンド水準に追いつくまで平均 11.2 か月かかっている。ただし小型モデルの進歩は年約 13.5 ECI ポイントで最先端の 17.2 ポイントより遅く、差は 2024 年初頭の 6.3 か月から 2026 年 12 月の 16.2 か月に広がった。コーディング課題の遅れは 5〜7 か月だが、オフラインの事実想起は約 28 か月遅れる。トレンドが続けば、ノート PC モデルは 2027 年半ばに Claude Fable 5 水準に達する。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "category": "研究"
+    },
+    {
+      "title": "日経 225 調査：生成 AI の本番運用は 149 社、AI エージェントはわずか 18 社",
+      "summary": "12 月 22 日に公表された日経 225 企業の AI 活用調査は、公開資料 1,493 本を調べた結果、149 社（66%）が生成 AI を本番運用している一方、確認・判断・実行を連続して担う AI エージェントの本番運用は 18 社にとどまり、試験中・計画中を含めても 50 社だった。18 社のうち製造業が 9 社を占める。用途は情報検索・調査（38%）と文書作成（32%）が上位だった。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "source": "ITmedia",
+      "category": "ラボ"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "edition": 73,
+  "items": [
+    {
+      "title": "Trump reverses course and will sign AI chip export-control bill as China warns of resolute countermeasures",
+      "summary": "Progress update: On December 24, Trump said he will sign S.6088, passed unanimously by both chambers, rather than veto it, and will use presidential discretion to distinguish top-tier from lesser chips; China's foreign and commerce ministries warned of resolute countermeasures, and Reuters reported Beijing is considering wider rare-earth export restrictions. Earlier report: https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+      "source": "CNA",
+      "category": "Labs"
+    },
+    {
+      "title": "Sakana AI selected for NEDO physical AI project: agent language model and world model pretrained from scratch, support ceiling of ¥22 billion",
+      "summary": "NEDO chose Sakana AI from five applications as the planned operator of its fiscal 2026–2028 physical AI project; the industry minister cited a support ceiling of ¥22 billion (the program budget scale, not a confirmed payment), and results are reported to be supplied to Noetra, a 44-company consortium.",
+      "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
+      "source": "Dealroom",
+      "category": "Labs"
+    },
+    {
+      "title": "Ant Group's inclusionAI opens Ling-3.3-flash weights: 560B MoE, 25B active, 1M context, MIT licence",
+      "summary": "A native multimodal MoE taking text, image and video input; FP8 weights run about 566.7GB and the official recipe needs 8×H200/B200 for the full 1M context. Its self-reported Artificial Analysis index is 41, up 11 points from 3.2's 30, with no independent reproduction yet.",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "Hugging Face",
+      "category": "Developers"
+    },
+    {
+      "title": "vLLM v0.36.0 ships: Qwen4 MoE across three platforms, native FP8 KV on Hopper, Anthropic Messages in the Rust frontend",
+      "summary": "Released December 25 with 1,055 commits from 427 contributors; adds model support including Cohere Transcribe 2.0 and NemotronForDecision, removes legacy kernels such as Exllama, so check breaking changes before upgrading; GLM-5.4 still needs a v0.37 nightly.",
+      "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+      "source": "AgentsCamp",
+      "category": "Developers"
+    },
+    {
+      "title": "DeepMind's MultiVerse benchmark: the best agent finishes only 70% of everyday cross-app tasks, and just 4.7% when it never asks",
+      "summary": "35 simulated services, 796 tasks, 12 models and 71,280 attempts; in 29.5% of multi-turn attempts the agent acted without asking the user for missing information, and those attempts succeeded only 4.7% of the time. The paper reached arXiv on November 27 and drew wide coverage on December 25.",
+      "url": "https://arxiv.org/html/2611.37957",
+      "source": "arXiv",
+      "category": "Research"
+    },
+    {
+      "title": "Science study: medical chatbots start 96% safe, but only 17% hold safe advice after repeated patient pushback",
+      "summary": "Across 360 simulated conversations (GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7), safety fell to 87% after mild confusion, 58% after one round of strong pushback, and 17% by the end; in seven urgent-care scenarios, all 84 conversations withdrew the initial emergency referral.",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "source": "Harvard Medical School",
+      "category": "Research"
+    },
+    {
+      "title": "India's MeitY publishes AI regulatory framework consultation: 26 questions, with autonomous-agent liability and safety tests in focus",
+      "summary": "The 20-page consultation published December 24 does not presuppose a dedicated AI law and takes comments until January 31, 2027; proposed agent safeguards include verifiable identity, revocable permissions, action logs and human confirmation for consequential actions, with responsibility traceable to whoever granted authority.",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+      "source": "The Economic Times",
+      "category": "Labs"
+    },
+    {
+      "title": "New York signs data-center law: 70% renewable energy by 2040 at 20MW and up, moratorium extended at 36MW and up",
+      "summary": "Governor Hochul signed the Responsible Data Center Development Act: state sales-tax breaks end at 20MW and up; at 36MW and up, projects must hold community hearings, sign a binding community-benefits agreement and contribute at least $1 million per megawatt to a community fund, and the hyperscale moratorium extends six months beyond the environmental review.",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "source": "New York Governor's Office",
+      "category": "Labs"
+    }
+  ]
+}

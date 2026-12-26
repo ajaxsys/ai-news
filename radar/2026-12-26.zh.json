@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "Mobaide：手机指挥所有电脑上的八款 coding agent，无需 SSH、VPN 与端口转发（12 月 25 日登 Hacker News，Apache-2.0）",
+      "summary": "每台 Windows、macOS 或 Linux 电脑主动外连中继，手机或浏览器扫码配对后即可启动、查看并指挥 Claude Code、Codex、Antigravity 等八款 agent，也可使用真实 PTY 终端。每台机器可并行多个会话并隔离 Git worktree，给 GitHub 或 Linear issue 打标签还能自动开工；配对流量经 Noise 协议端到端加密，中继无法读取会话内容。",
+      "url": "https://github.com/syrax90/mobaide",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Inferrax v0.1.0：纯 Rust + Metal 推理引擎，只缓存正在用的 MoE 专家（12 月 23 日发布，MIT）",
+      "summary": "它以只读 mmap 直接读取 MLX SafeTensors 权重，不依赖 Python、MLX 运行时或 llama.cpp，并提供 OpenAI 与 Anthropic 兼容的 HTTP/SSE 服务。有界 SLRU 专家缓存让大 MoE 模型不必把全部专家常驻统一内存；作者在 64 GiB 的 M5 Max 上报告 95B-A7B 模型峰值约 23.19 GiB 且零 swap，面向 32–36 GiB Mac 的效果仍待独立复现。",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Lightkeeper：给 agent 的服务器 MCP 通道按主机限权，不交任意 shell（12 月 25 日登 Hacker News）",
+      "summary": "这款经 SSH 监控与管理 Linux 服务器的工具无需在被管主机安装守护进程，新加的 MCP 接口走独立的受限 socket。操作者可按主机设置只读或读写，并逐项开关可见的监控与命令模块，agent 只能请求已配置的操作、不能执行任意 shell 命令；目前 MCP 需另行运行独立的 lightkeeper-core。",
+      "url": "https://github.com/kalaksi/lightkeeper/",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

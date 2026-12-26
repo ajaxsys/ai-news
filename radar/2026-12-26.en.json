@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "Mobaide: steer eight coding agents on all your computers from your phone, with no SSH, VPN or port forwarding (Show HN, Dec 25, Apache-2.0)",
+      "summary": "Each Windows, macOS or Linux computer dials out to a relay, and after QR pairing a phone or browser can start, watch and steer eight agents including Claude Code, Codex and Antigravity, or use a real PTY terminal. Sessions can run in parallel in isolated Git worktrees, and labeling a GitHub or Linear issue can start work automatically; paired traffic is end-to-end encrypted with the Noise protocol so the relay cannot read it.",
+      "url": "https://github.com/syrax90/mobaide",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Inferrax v0.1.0: a pure Rust and Metal inference engine that caches only the MoE experts in use (released Dec 23, MIT)",
+      "summary": "It reads MLX SafeTensors weights directly through read-only mmap, without Python, the MLX runtime or llama.cpp, and serves OpenAI- and Anthropic-compatible HTTP/SSE APIs. A bounded SLRU expert cache avoids keeping every expert of a large MoE model resident in unified memory; the author reports a 95B-A7B model peaking at about 23.19 GiB with zero swap on a 64 GiB M5 Max, while results on the targeted 32–36 GiB Macs still await independent reproduction.",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Lightkeeper: per-host limits on the MCP channel agents use to reach servers, with no arbitrary shell (Show HN, Dec 25)",
+      "summary": "This SSH-based tool monitors and manages Linux servers without a daemon on the managed hosts, and its new MCP interface uses a separate restricted socket. Operators can set read-only or read-write access per host and toggle individual monitoring and command modules, so agents can only request configured operations rather than run arbitrary shell commands; MCP currently requires the standalone lightkeeper-core.",
+      "url": "https://github.com/kalaksi/lightkeeper/",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

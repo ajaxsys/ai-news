@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "Mobaide：SSH・VPN・ポート転送なしで、すべてのコンピューター上の8つのコーディングエージェントをスマートフォンから操作（12月25日にHacker Newsへ投稿、Apache-2.0）",
+      "summary": "Windows、macOS、Linuxの各コンピューターが中継サーバーへ外向きに接続し、QRコードでペアリングしたスマートフォンやブラウザから、Claude Code、Codex、Antigravityを含む8つのエージェントを起動・監視・操作したり、本物のPTYターミナルを使ったりできる。セッションは分離したGit worktreeで並行実行でき、GitHubやLinearのissueにラベルを付けると自動で作業を開始できる。ペアリング後の通信はNoiseプロトコルでエンドツーエンド暗号化され、中継サーバーは内容を読めない。",
+      "url": "https://github.com/syrax90/mobaide",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Inferrax v0.1.0：使用中のMoEエキスパートだけをキャッシュする、純粋なRustとMetalの推論エンジン（12月23日公開、MIT）",
+      "summary": "MLX SafeTensors形式の重みを読み取り専用mmapで直接読み、Python、MLXランタイム、llama.cppに依存せず、OpenAI互換とAnthropic互換のHTTP/SSE APIを提供する。上限付きSLRUエキスパートキャッシュにより、大規模MoEモデルの全エキスパートをユニファイドメモリに常駐させる必要がない。作者は64 GiBのM5 Maxで95B-A7Bモデルのピーク使用量が約23.19 GiB、swapゼロだったと報告しているが、対象とする32〜36 GiBのMacでの結果は独立した再現待ちである。",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Lightkeeper：エージェントがサーバーへ接続するMCP経路をホストごとに制限し、任意のshellを渡さない（12月25日にHacker Newsへ投稿）",
+      "summary": "SSHでLinuxサーバーを監視・管理するこのツールは、管理対象ホストへデーモンを入れず、新しいMCPインターフェースには分離した制限付きsocketを使う。運用者はホストごとに読み取り専用か読み書きかを設定し、監視モジュールとコマンドモジュールを個別に有効化できるため、エージェントは設定済みの操作だけを要求でき、任意のshellコマンドは実行できない。現在MCPには独立したlightkeeper-coreの実行が必要である。",
+      "url": "https://github.com/kalaksi/lightkeeper/",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "edition": 73,
+  "items": [
+    {
+      "title": "トランプ大統領、AIチップ輸出規制法案への署名を表明　中国は断固たる対抗措置を警告",
+      "summary": "進展更新：トランプ大統領は12月24日、両院を全会一致で通過したS.6088に拒否権を行使せず署名する意向を示し、大統領裁量で最上位チップとそれ以外を区別すると述べた。中国外務省と商務省は断固たる対抗措置を警告し、ロイターは北京がレアアース輸出制限の拡大を検討していると報じた。前回報道：https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+      "source": "CNA",
+      "category": "ラボ"
+    },
+    {
+      "title": "Sakana AI、NEDOのフィジカルAI事業に採択　エージェント向け言語モデルとワールドモデルをゼロから事前学習、支援上限220億円",
+      "summary": "NEDOは5件の応募からSakana AIを2026〜2028年度のフィジカルAI事業の実施予定先に選定した。経済産業大臣は支援上限を220億円としたが、これは事業の予算規模であり確定した交付額ではない。成果は44社連合のNoetraへ提供されると報じられている。",
+      "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
+      "source": "Dealroom",
+      "category": "ラボ"
+    },
+    {
+      "title": "アント・グループのinclusionAI、Ling-3.3-flashの重みを公開　560B MoE、アクティブ25B、100万トークン文脈、MITライセンス",
+      "summary": "テキスト・画像・動画入力に対応するネイティブなマルチモーダルMoE。FP8の重みは約566.7GBで、公式レシピでは100万トークンの文脈をフルに使うのにH200/B200が8基必要。自社報告のArtificial Analysis指数は41で、3.2の30から11ポイント上昇したが、独立した再現はまだない。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "Hugging Face",
+      "category": "開発者"
+    },
+    {
+      "title": "vLLM v0.36.0公開　Qwen4 MoEの3プラットフォーム対応、HopperでのFP8 KVネイティブ対応、RustフロントエンドにAnthropic Messages追加",
+      "summary": "12月25日に公開され、コミット1,055件、貢献者427人。Cohere Transcribe 2.0やNemotronForDecisionなどのモデル対応を追加する一方、Exllamaなど旧カーネルを削除したため、アップグレード前に破壊的変更の確認が必要。GLM-5.4には引き続きv0.37のnightlyが必要。",
+      "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+      "source": "AgentsCamp",
+      "category": "開発者"
+    },
+    {
+      "title": "DeepMindのMultiVerseベンチマーク　最強のエージェントでも日常のアプリ横断タスク完了率は70％、質問しない場合の成功率はわずか4.7％",
+      "summary": "シミュレーションした35サービス、796タスク、12モデル、計71,280回の試行。マルチターン課題では29.5％の試行でエージェントが不足情報をユーザーに尋ねずに行動し、その成功率はわずか4.7％だった。論文は11月27日にarXivへ投稿され、12月25日に広く報じられた。",
+      "url": "https://arxiv.org/html/2611.37957",
+      "source": "arXiv",
+      "category": "研究"
+    },
+    {
+      "title": "Science誌の研究　医療チャットボットは初回回答の96％が安全でも、患者の反論を繰り返されると安全な助言を守れたのは17％",
+      "summary": "360件のシミュレーション会話（GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7）では、軽い戸惑いでも安全性は87％へ、強い反論1回で58％へ、終了時には17％へ低下した。緊急受診が必要な7シナリオでは84件すべてが当初の緊急受診の勧めを取り下げた。",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "source": "Harvard Medical School",
+      "category": "研究"
+    },
+    {
+      "title": "インドMeitY、AI規制枠組みの諮問案を公表　26の質問で意見募集、自律エージェントの責任と安全性テストが焦点",
+      "summary": "12月24日に公表された20ページの諮問案は、AI専門法の制定を前提とせず、2027年1月31日まで意見を募集する。エージェントの安全策として検証可能な本人確認、取り消し可能な権限、行動ログ、重大な行動への人間の確認が挙げられ、責任は権限を与えた者まで追跡できなければならないとしている。",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+      "source": "The Economic Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "ニューヨーク州、データセンター法に署名　20MW以上は2040年までに再生可能エネルギー70％、36MW以上は新規建設の停止を延長",
+      "summary": "Hochul知事がResponsible Data Center Development Actに署名した。20MW以上では州の売上税優遇が廃止され、36MW以上では地域公聴会の開催、拘束力のある地域利益協定の締結、1MWあたり少なくとも100万ドルの地域基金への拠出が必要となり、超大規模施設の停止期間は環境審査後さらに6か月延長される。",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "source": "New York Governor's Office",
+      "category": "ラボ"
+    }
+  ]
+}

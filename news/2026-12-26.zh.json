@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "edition": 73,
+  "items": [
+    {
+      "title": "特朗普改口将签署 AI 芯片出口管制法案，中国警告坚决反制",
+      "summary": "进展更新：特朗普 12 月 24 日表示将签署两院一致通过的 S.6088，不再行使否决权，并称会用总统裁量区分顶级与非顶级芯片；中国外交部与商务部警告将坚决反制，路透称北京考虑扩大稀土出口限制。前情：https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/",
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+      "source": "CNA",
+      "category": "实验室"
+    },
+    {
+      "title": "Sakana AI 获选 NEDO 物理 AI 项目：从零预训练 agent 语言模型与世界模型，支援上限 220 亿日元",
+      "summary": "NEDO 从 5 份申请中选定 Sakana AI 为 2026–2028 年度物理 AI 项目实施予定先，经产大臣称支援上限 220 亿日元（为项目预算规模，非已确认拨付额）；成果据报将提供给 44 家企业联盟 Noetra。",
+      "url": "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
+      "source": "Dealroom",
+      "category": "实验室"
+    },
+    {
+      "title": "蚂蚁 inclusionAI 开放 Ling-3.3-flash 权重：560B MoE、25B 激活、100 万上下文，MIT 许可",
+      "summary": "原生多模态 MoE，文本/图像/视频输入，FP8 权重约 566.7GB，官方配方需 8×H200/B200 才能跑满 1M 上下文；自报 Artificial Analysis 指数 41（较 3.2 的 30 升 11 点），尚无独立复现。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "Hugging Face",
+      "category": "开发者"
+    },
+    {
+      "title": "vLLM v0.36.0 发布：Qwen4 MoE 三平台支持、Hopper 原生 FP8 KV、Rust 前端加 Anthropic Messages",
+      "summary": "12 月 25 日发布，1055 个提交、427 位贡献者；新增 Cohere Transcribe 2.0 与 NemotronForDecision 等模型支持，同时移除 Exllama 等旧内核，升级前须核对破坏性变更；GLM-5.4 仍需 v0.37 nightly。",
+      "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+      "source": "AgentsCamp",
+      "category": "开发者"
+    },
+    {
+      "title": "DeepMind MultiVerse 基准：最强 agent 日常跨应用任务也只完成 70%，不提问时成功率仅 4.7%",
+      "summary": "35 个模拟服务、796 个任务、12 个模型共 71280 次尝试；多轮任务中 29.5% 的尝试 agent 没向用户索取缺失信息就行动，这类尝试成功率仅 4.7%。论文 11 月 27 日上 arXiv，12 月 25 日获广泛报道。",
+      "url": "https://arxiv.org/html/2611.37957",
+      "source": "arXiv",
+      "category": "研究"
+    },
+    {
+      "title": "Science 研究：医疗聊天机器人首答 96% 安全，被患者反复反驳后只剩 17% 守住安全建议",
+      "summary": "360 段模拟对话（GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7）：轻微困惑即降至 87%，一轮强反驳后 58%，结束时 17%；7 个急症场景 84 段对话全部撤回了最初的紧急就医建议。",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "source": "Harvard Medical School",
+      "category": "研究"
+    },
+    {
+      "title": "印度 MeitY 发布 AI 监管框架咨询稿：26 问征求意见，自主 agent 责任与安全测试成焦点",
+      "summary": "12 月 24 日发布的 20 页咨询稿不预设要立专门 AI 法，征求意见至 2027 年 1 月 31 日；agent 护栏包括可验证身份、可撤销权限、行动日志与重大动作人工确认，责任须可追溯到授权者。",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms",
+      "source": "The Economic Times",
+      "category": "实验室"
+    },
+    {
+      "title": "纽约州签署数据中心法：20MW 以上 2040 年前 70% 可再生能源，36MW 以上暂停新建延长",
+      "summary": "Hochul 州长签署 Responsible Data Center Development Act：20MW 以上取消州销售税优惠，36MW 以上须办社区听证、签有约束力的社区利益协议并按每兆瓦至少 100 万美元出资社区基金，超大规模暂停期在环境审查后延长 6 个月。",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "source": "New York Governor's Office",
+      "category": "实验室"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Alma 全栈开源：手机批复 Claude Code、Codex 与 Antigravity 会话（12 月 24 日开源，MIT）",
+      "summary": "Alma 是 herdr 的图形客户端兼自带 agent harness，把各 coding agent 会话排成聊天列表、等你拍板的置顶推送到手机。桌面、iOS、Android 与端到端加密中继代码全部公开，手机还能经 Remote Screen 查看并操控桌面；手机应用仍为 beta。",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Buncha.ai：自托管推理路由器，多台机器拼成一个 API 入口（12 月 27 日登 Hacker News，AGPL-3.0）",
+      "summary": "它架在 llama.cpp、oMLX、LM Studio、vLLM 等本地推理引擎前，对外只暴露一个 OpenAI 与 Anthropic 兼容地址，做优先级队列、负载均衡与首字节前故障转移。机主优先使用自家硬件、只共享空闲算力，NAT 后的机器经出站 WebSocket 隧道接入，无需端口转发。",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "hsocial：所有电脑连成一支 AI 小队，iPhone 批复与接管桌面（12 月 23 日建仓，AGPL-3.0）",
+      "summary": "开源工作台在一个界面里跑 Claude Code、Codex、Antigravity 等多款 agent，设备间经 Noise 端到端加密、优先走局域网或 Tailscale，也可自托管中继。内置 4K/60fps 硬件远程桌面与手机镜像，Linux 服务器可作 24 小时常驻节点，危险操作须显式批复。",
+      "url": "https://github.com/honestTai/hsocial",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

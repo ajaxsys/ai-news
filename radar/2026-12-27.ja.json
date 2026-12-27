@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Alma が全スタックをオープンソース化：スマートフォンで Claude Code、Codex、Antigravity のセッションを承認（12月24日公開、MIT）",
+      "summary": "Alma は herdr の GUI クライアント兼独自のエージェント基盤で、各コーディングエージェントのセッションをチャット一覧に並べ、判断待ちを上部に固定してスマートフォンへ通知します。デスクトップ、iOS、Android、エンドツーエンド暗号化リレーのコードがすべて公開され、Remote Screen でスマートフォンからデスクトップの表示と操作もできます。スマートフォンアプリはまだベータ版です。",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Buncha.ai：セルフホスト推論ルーター、複数マシンを一つの API 入口に集約（12月27日 Hacker News、AGPL-3.0）",
+      "summary": "llama.cpp、oMLX、LM Studio、vLLM などのローカル推論エンジンの前に置き、OpenAI 互換と Anthropic 互換の単一アドレスで優先度キュー、負荷分散、最初のバイト前のフェイルオーバーを行います。所有者は自機を優先利用し、空き容量だけを共有できます。NAT 配下のマシンは外向き WebSocket トンネルで接続し、ポート転送は不要です。",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "hsocial：すべてのコンピューターを一つの AI チームに、iPhone で承認とデスクトップ操作（12月23日リポジトリ作成、AGPL-3.0）",
+      "summary": "オープンソースのワークベンチで Claude Code、Codex、Antigravity など複数エージェントを一つの UI で実行し、デバイス間は Noise でエンドツーエンド暗号化、LAN/Tailscale を優先しセルフホスト中継も使えます。4K/60fps ハードウェアリモートデスクトップとスマートフォンミラーリング、24時間稼働のヘッドレス Linux ノード、危険な操作への明示的承認ゲートを備えます。",
+      "url": "https://github.com/honestTai/hsocial",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

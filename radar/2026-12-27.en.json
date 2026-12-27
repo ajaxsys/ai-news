@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "title": "Alma goes fully open source: approve Claude Code, Codex and Antigravity sessions from your phone (open-sourced Dec 24, MIT)",
+      "summary": "Alma is a GUI client for herdr and its own agent harness, turning coding-agent sessions into a chat list with waiting questions pinned and pushed to your phone. Desktop, iOS, Android and end-to-end encrypted relay code are all public, and Remote Screen lets the phone view and control the desktop; the phone apps are still betas.",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "Buncha.ai: a self-hosted inference router pooling many machines behind one API (Show HN Dec 27, AGPL-3.0)",
+      "summary": "It sits in front of local engines such as llama.cpp, oMLX, LM Studio and vLLM, exposing one OpenAI- and Anthropic-compatible address with priority queues, load balancing and failover before the first byte. Owners keep priority on their own hardware and share only idle capacity; machines behind NAT join via an outbound WebSocket tunnel, no port forwarding needed.",
+      "url": "https://github.com/boristsr/buncha.ai",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "hsocial: turn all your computers into one AI team, approve and take over from iPhone (repo created Dec 23, AGPL-3.0)",
+      "summary": "This open-source workbench runs Claude Code, Codex, Antigravity and more in one UI, with Noise end-to-end encryption between devices, LAN/Tailscale first and optional self-hosted relays. It includes 4K/60fps hardware remote desktop and phone mirroring, a 24/7 headless Linux node, and explicit approval gates for dangerous actions.",
+      "url": "https://github.com/honestTai/hsocial",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

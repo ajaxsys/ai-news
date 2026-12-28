@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Hench：八个具名 bot 住进自家电脑，经 Tailscale 把常开机器当大脑（12 月 27 日登 Hacker News，MIT）",
+      "summary": "免费桌面应用内置八个分工不同的 bot，可用已有 Claude 或 ChatGPT 计划、API 密钥或本地模型，在 Mac 或 Windows 上处理文件、代码、文档与应用操作，发送、购买或彻底删除前先请示。连接第二台电脑时，常开机器作大脑、其余机器出借文件与命令，连接只监听 Tailscale 或 NordVPN Meshnet 地址；项目刚发布，Mac 构建尚未经 Apple 检查。",
+      "url": "https://github.com/carbongotfound/hench",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "roomii：4GB 内存的 RK3528 电视盒子常驻家中，手机派活跑多款 coding agent（12 月 27 日登上 GitHub 趋势）",
+      "summary": "面向 ARM64 Linux 的个人 agent 已在 RK3528 四核、4GB 内存、32GB 存储的电视盒子上实测，可运行 Codex、Claude Code 与 Antigravity 等 CLI，手机交代任务后关掉电脑也能继续执行，模型推理仍由所选模型服务提供。社区版工作台与助理引擎为闭源应用、个人非商业使用免费，设备工具、安装脚本与 MCP SDK 按 MIT 开源。",
+      "url": "https://github.com/NII-AI-Labs/roomii",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "AnywhereMCP：自托管 Rust MCP 网关，给每个 agent 限时限权的令牌与人工批复（12 月 25 日公开，MIT）",
+      "summary": "网关运行在放代码的桌面、开发服务器或 VPS 上，网页或桌面 AI 助手经 MCP 接入时各用独立令牌，默认只读、限时且有并发上限，可执行任务默认拒绝。读文件、写操作等请求可经控制台、命令行、Telegram、WhatsApp Business、签名 webhook 或 ntfy 批复，agent 不能批复自己的请求；笔记与交接存入工作区私有 SQLite，支持跨会话检索。",
+      "url": "https://github.com/farrashaykar/AnywhereMCP",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

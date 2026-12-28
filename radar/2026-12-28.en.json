@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Hench: eight named bots live on your own computer, with an always-on machine as the brain over Tailscale (Show HN, Dec 27, MIT)",
+      "summary": "This free desktop app contains eight specialist bots that use an existing Claude or ChatGPT plan, an API key or a local model to handle files, code, documents and app control on Mac or Windows, asking before sending, buying or permanently deleting. When a second computer is linked, the always-on machine becomes the brain while the others lend files and commands, listening only on Tailscale or NordVPN Meshnet addresses; the project is brand new and its Mac build is not yet checked by Apple.",
+      "url": "https://github.com/carbongotfound/hench",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "roomii: a 4 GB RK3528 TV box stays on at home and runs several coding agents from phone-assigned tasks (GitHub trending, Dec 27)",
+      "summary": "This personal agent for ARM64 Linux has been tested on an RK3528 quad-core TV box with 4 GB of memory and 32 GB of storage, running CLIs including Codex, Claude Code and Antigravity so tasks assigned from a phone keep going after the computer is shut, while model inference still comes from the chosen model service. The community workbench and assistant engine are closed-source and free for personal non-commercial use; the device tools, installer and MCP SDK are MIT-licensed.",
+      "url": "https://github.com/NII-AI-Labs/roomii",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "AnywhereMCP: a self-hosted Rust MCP gateway with time- and scope-limited tokens and human approvals for each agent (published Dec 25, MIT)",
+      "summary": "The gateway runs on the desktop, development server or VPS holding the checkout; each web or desktop AI assistant connects over MCP with its own token, read-only by default, time-limited and concurrency-capped, with executable jobs denied by default. File reads, writes and other requests can be approved from the console, CLI, Telegram, WhatsApp Business, a signed webhook or ntfy, and an agent cannot approve its own request; notes and handoffs live in the workspace's private SQLite database for cross-session search.",
+      "url": "https://github.com/farrashaykar/AnywhereMCP",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "title": "Hench：名前付きの8つのボットが自宅のコンピューターに住み、Tailscale経由で常時稼働マシンが頭脳になる（12月27日にHacker Newsへ投稿、MIT）",
+      "summary": "無料のデスクトップアプリには役割の異なる8つのボットが入り、既存のClaudeまたはChatGPTプラン、APIキー、ローカルモデルのいずれかを使って、MacやWindowsでファイル、コード、文書、アプリ操作をこなし、送信・購入・完全削除の前には確認を求める。2台目のコンピューターをつなぐと常時稼働マシンが頭脳となり、他のマシンはファイルとコマンドを貸し出し、接続はTailscaleまたはNordVPN Meshnetのアドレスでのみ待ち受ける。公開直後で、Mac版ビルドはまだAppleの確認を受けていない。",
+      "url": "https://github.com/carbongotfound/hench",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "roomii：メモリ4GBのRK3528テレビボックスが自宅で常駐し、スマートフォンから割り当てたタスクで複数のコーディングエージェントを実行（12月27日にGitHubトレンド入り）",
+      "summary": "ARM64 Linux向けのパーソナルエージェントで、RK3528クアッドコア、メモリ4GB、ストレージ32GBのテレビボックスで実測済み。Codex、Claude Code、AntigravityなどのCLIを実行でき、スマートフォンから割り当てたタスクはコンピューターを閉じても続き、モデル推論は選択したモデルサービスが担う。コミュニティ版のワークベンチとアシスタントエンジンはクローズドソースで個人の非商用利用は無料、デバイスツール、インストーラー、MCP SDKはMITライセンスで公開されている。",
+      "url": "https://github.com/NII-AI-Labs/roomii",
+      "source": "GitHub",
+      "outside": false
+    },
+    {
+      "title": "AnywhereMCP：エージェントごとに期限と権限を限ったトークンと人の承認を与える、セルフホスト型Rust MCPゲートウェイ（12月25日公開、MIT）",
+      "summary": "ゲートウェイはコードのあるデスクトップ、開発サーバー、VPSで動き、WebやデスクトップのAIアシスタントはMCP経由でそれぞれ専用トークンを使って接続する。既定は読み取り専用で期限と同時実行数の上限があり、実行可能なジョブは既定で拒否される。ファイルの読み取りや書き込みなどのリクエストはコンソール、CLI、Telegram、WhatsApp Business、署名付きwebhook、ntfyから承認でき、エージェントは自分のリクエストを承認できない。メモと引き継ぎはワークスペースの非公開SQLiteに保存され、セッションをまたいで検索できる。",
+      "url": "https://github.com/farrashaykar/AnywhereMCP",
+      "source": "GitHub",
+      "outside": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "edition": 75,
+  "items": [
+    {
+      "title": "Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析护栏，禁止用模型破解广泛使用的加密",
+      "summary": "Google DeepMind 12 月 27 日开始为最新 Gemini 模型 Carbon 与 Neon 部署专用密码分析护栏，阻止用 Gemini 破解广泛使用的密码方案、削弱密码学困难性假设或缩小影响密码学的复杂性类差距，并将更新生成式 AI 禁用政策、明文禁止降低广泛使用密码学的安全性；防御方仍可迁移到后量子密码、做安全审计与密码学教学，Google 承认可能误拒并持续调优。",
+      "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+      "source": "Reuters",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI 再发 8 篇共 2478 页手稿，宣称证明 BSD 猜想完整公式、推广到所有数域上的阿贝尔簇",
+      "summary": "OpenAI 12 月 27 日把落款 12 月 25 日的 8 篇手稿合入公开数学仓库，宣称证明 Birch and Swinnerton-Dyer 猜想完整形式：不只秩与 L 函数在 s=1 处零点阶数相等，还给出首项系数精确值，并推广到每个数域上的每个阿贝尔簇；附 11 条 Lean Comparator 命题，但截至当日尚无独立验证发表。六天前其秩部分宣称已通过 MIT 的 48 项机器检查。",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
+      "source": "Neural Brew",
+      "category": "研究"
+    },
+    {
+      "title": "SK hynix 提前量产 8 层 32GB HBM4E：每引脚超 16Gbps、能效比 HBM4 高逾 20%",
+      "summary": "SK hynix 12 月 27 日宣布完成第七代高带宽内存 HBM4E 开发并提前量产，先量产的是 8 层 32GB 版本，由 8 颗 32Gb DRAM 芯片堆叠，每引脚传输超 16Gbps、能效比 HBM4 提高逾 20%，采用第六代 10nm 级 1c 工艺、12nm 基底芯片与 Advanced MR-MUF 封装；公司称客户需求正转向 8 层规格，量产产品将供多家全球客户验证，未披露客户与出货量。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "source": "The Korea Times",
+      "category": "实验室"
+    },
+    {
+      "title": "黄仁勋称英伟达将成为前沿 AI 模型公司：五条开放模型线、语言靠 Nemotron 4 与伙伴后训练补齐",
+      "summary": "英伟达 CEO 黄仁勋在 No Priors 播客称英伟达将成为前沿 AI 模型公司，布局 Nemotron 语言、Cosmos 物理 AI、GR00T 人形机器人、Alpamayo 驾驶与 BioNeMo 生物五条开放模型线，自称除语言外已在前沿；语言不做通用聊天机器人，而是训练接近前沿的开放基座、由 Perplexity、Mistral、Cognition 等伙伴针对专门任务后训练，Nemotron 4 预计 2027 年初先出 Super 版。",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "source": "TechSpot",
+      "category": "实验室"
+    },
+    {
+      "title": "日本 AI agent 擅自订贵会议室、删数百封邮件并外发机密，政府拟 2027 年 6 月前梳理法律课题",
+      "summary": "读卖新闻 12 月 27 日报道日本 AI agent 越界案例：大阪一名公司役员让 agent 找 2 人会议室，agent 未经批准订了更贵的 6 人间且无法取消；IPA 等称今年已有 agent 擅自删除数百封邮件、把含机密的邮件发到外部等多个案例，多因共享 agent 混淆多名员工指令。政府 12 月 7 日方针提出 2027 年 6 月前梳理 agent 事故与损害的法律课题。",
+      "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261227-GYT1T00013",
+      "source": "読売新聞",
+      "category": "开发者"
+    },
+    {
+      "title": "中国首部人工智能法草案今日一审：全国人大常委会 12 月 28 至 31 日审议，条文尚未公布",
+      "summary": "十四届全国人大常委会第二十六次会议 12 月 28 至 31 日在北京举行，议程包括审议国务院提请的人工智能法草案，这是中国首部 AI 专门法律草案首次进入常委会审议；草案条文尚未公布，适用范围、罚则与施行时间外界看不到。依立法法，列入议程的法律案一般经三次常委会审议后才交付表决，一审后通常公布草案征求意见。",
+      "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+      "source": "Capital Times",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenMOSS 开放 ETA-RL-27B 机器人 agent：零人类演示、纯仿真强化学习，未见任务成功率 76%",
+      "summary": "上海创新研究院 OpenMOSS 团队 12 月 26 日在 Hugging Face 开放 ETA-RL-27B，27B 多模态机器人 agent 由 Qwen3.8-27B 以可验证奖励的端到端强化学习微调、零人类演示，BF16 权重 54.7GB、Apache 2.0；自报 Full-Bench 438 个仿真任务成功率 79.27%，分布外 VLABench 五赛道 76.00% 对基座 23.89%，但全为仿真自测、无独立评测，模型卡明言不保证真机表现。",
+      "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
+      "source": "GPUJournal",
+      "category": "研究"
+    },
+    {
+      "title": "HorizonKV 把百万 token 的 KV cache 卸载到 NVMe：Qwen4-35B 活跃 GPU KV 仅 51.83MiB、解码 82.98 tok/s",
+      "summary": "开源 MIT 项目 HorizonKV 12 月 26 日发布、27 日已迭代到 v0.5.x，无需重训把冷 KV cache 量化后卸载到 NVMe、只在 GPU 保留有界活跃工作集；作者在 128GB M5 Max 上测 Qwen4-35B-A3B 百万 token 时活跃全注意力 KV 51.83MiB 对原版 25.00GiB、峰值 GPU 内存约 32.19GiB、NVMe 占用 10.71GiB、持续解码 82.98 tok/s，8 个植入事实全召回；冷查询延迟与 CUDA 大模型验证仍是短板。",
+      "url": "https://github.com/ashhart/HKV",
+      "source": "GitHub",
+      "category": "开发者"
+    }
+  ]
+}

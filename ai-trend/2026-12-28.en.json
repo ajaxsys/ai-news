@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "Run a fleet of bots with your own subscription — Claude Code, Grok, Agy, Codex and more — across desktop, mobile and remote runtimes.",
+   "stars_week": 18778,
+   "stars_total": 217305,
+   "category": "Multi-Agent",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "stars_week": 8024,
+   "stars_total": 14438,
+   "category": "AI Video",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "ui-ux-pro-max-skill",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "stars_week": 7935,
+   "stars_total": 173888,
+   "category": "Agent Tools",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "reverse-api-engineer",
+   "repo": "kalil0321/reverse-api-engineer",
+   "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "stars_week": 7331,
+   "stars_total": 13962,
+   "category": "Reverse Engineering",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "GNM",
+   "repo": "google/GNM",
+   "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "stars_week": 6797,
+   "stars_total": 10617,
+   "category": "AI Apps",
+   "url": "https://github.com/google/GNM",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "VoiceStudio",
+   "repo": "debpalash/VoiceStudio",
+   "summary": "The open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription and audiobook creation in 646 languages.",
+   "stars_week": 5709,
+   "stars_total": 136584,
+   "category": "AI Voice",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Horizon",
+   "repo": "Thysrael/Horizon",
+   "summary": "Your own AI-powered news radar. Generates daily briefings in English and Chinese.",
+   "stars_week": 4365,
+   "stars_total": 21138,
+   "category": "AI Apps",
+   "url": "https://github.com/Thysrael/Horizon",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "OpenHack",
+   "repo": "openhackai/OpenHack",
+   "summary": "An open-source pentest harness.",
+   "stars_week": 3707,
+   "stars_total": 6241,
+   "category": "Security Audit",
+   "url": "https://github.com/openhackai/OpenHack",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "anarlog",
+   "repo": "fastrepl/anarlog",
+   "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK, and a native Rust/GPUI alternative to Granola.",
+   "stars_week": 3474,
+   "stars_total": 14936,
+   "category": "AI Apps",
+   "url": "https://github.com/fastrepl/anarlog",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "Vibe-Trading",
+   "repo": "HKUDS/Vibe-Trading",
+   "summary": "Your personal trading agent.",
+   "stars_week": 3217,
+   "stars_total": 44318,
+   "category": "Multi-Agent",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "source": "GitHub"
+  }
+ ]
+}

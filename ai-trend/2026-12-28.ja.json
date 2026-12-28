@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "rank": 1,
+   "name": "Orca",
+   "repo": "stablyai/orca",
+   "summary": "自分のサブスクリプションでボットの艦隊を運用するツール。Claude Code、Grok、Agy、Codex などに対応し、デスクトップ・モバイル・リモートランタイムで使える。",
+   "stars_week": 18778,
+   "stars_total": 217305,
+   "category": "マルチエージェント",
+   "url": "https://github.com/stablyai/orca",
+   "source": "GitHub"
+  },
+  {
+   "rank": 2,
+   "name": "cinetic",
+   "repo": "Leonxlnx/cinetic",
+   "summary": "コードから映画のようなローンチフィルムとモーションデザインを生成し、コーディングエージェントが監督する。",
+   "stars_week": 8024,
+   "stars_total": 14438,
+   "category": "AI動画",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "source": "GitHub"
+  },
+  {
+   "rank": 3,
+   "name": "ui-ux-pro-max-skill",
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "summary": "複数プラットフォーム向けのプロフェッショナルな UI/UX 構築にデザインインテリジェンスを提供する AI スキル。",
+   "stars_week": 7935,
+   "stars_total": 173888,
+   "category": "エージェントツール",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "source": "GitHub"
+  },
+  {
+   "rank": 4,
+   "name": "reverse-api-engineer",
+   "repo": "kalil0321/reverse-api-engineer",
+   "summary": "任意のウェブサイトを型付き API クライアントへリバースエンジニアリングするツール。Claude Code、Codex、Cursor、OpenCode に対応する。",
+   "stars_week": 7331,
+   "stars_total": 13962,
+   "category": "リバース解析",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "source": "GitHub"
+  },
+  {
+   "rank": 5,
+   "name": "GNM",
+   "repo": "google/GNM",
+   "summary": "パラメトリックな人体モデルと知覚スタックのオープンなエコシステム。GNM Head から始まる。",
+   "stars_week": 6797,
+   "stars_total": 10617,
+   "category": "AIアプリ",
+   "url": "https://github.com/google/GNM",
+   "source": "GitHub"
+  },
+  {
+   "rank": 6,
+   "name": "VoiceStudio",
+   "repo": "debpalash/VoiceStudio",
+   "summary": "オープンソースで完全ローカルな ElevenLabs 代替ツール。音声クローン、音声デザイン、動画吹き替え、ディクテーション、文字起こし、オーディオブック作成に対応し、646 言語をサポートする。",
+   "stars_week": 5709,
+   "stars_total": 136584,
+   "category": "AI音声",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "source": "GitHub"
+  },
+  {
+   "rank": 7,
+   "name": "Horizon",
+   "repo": "Thysrael/Horizon",
+   "summary": "自分専用の AI ニュースレーダー。英語と中国語のデイリーブリーフィングを生成する。",
+   "stars_week": 4365,
+   "stars_total": 21138,
+   "category": "AIアプリ",
+   "url": "https://github.com/Thysrael/Horizon",
+   "source": "GitHub"
+  },
+  {
+   "rank": 8,
+   "name": "OpenHack",
+   "repo": "openhackai/OpenHack",
+   "summary": "オープンソースのペネトレーションテスト用ハーネス。",
+   "stars_week": 3707,
+   "stars_total": 6241,
+   "category": "セキュリティ監査",
+   "url": "https://github.com/openhackai/OpenHack",
+   "source": "GitHub"
+  },
+  {
+   "rank": 9,
+   "name": "anarlog",
+   "repo": "fastrepl/anarlog",
+   "summary": "プライベートな会議向けのオープンソースでローカルファーストな AI メモ帳。ボット不要、ローカル SQLite、BYOK 対応で、Granola のネイティブ Rust/GPUI 代替ツール。",
+   "stars_week": 3474,
+   "stars_total": 14936,
+   "category": "AIアプリ",
+   "url": "https://github.com/fastrepl/anarlog",
+   "source": "GitHub"
+  },
+  {
+   "rank": 10,
+   "name": "Vibe-Trading",
+   "repo": "HKUDS/Vibe-Trading",
+   "summary": "パーソナルなトレーディングエージェント。",
+   "stars_week": 3217,
+   "stars_total": 44318,
+   "category": "マルチエージェント",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "source": "GitHub"
+  }
+ ]
+}

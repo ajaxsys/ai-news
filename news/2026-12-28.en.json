@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "edition": 75,
+  "items": [
+    {
+      "title": "Google DeepMind Rolls Out Cryptanalysis Safeguards on Gemini Carbon and Neon, Banning Use of the Models to Break Widely Used Encryption",
+      "summary": "On December 27 Google DeepMind began rolling out dedicated cryptanalysis safeguards on its latest Gemini models, Carbon and Neon, to prevent using Gemini to break widely used cryptographic schemes, weaken the hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography. It will also update its Generative AI Prohibited Use Policy to state explicitly that reducing the security of widely used cryptography is prohibited. Defenders can still port code to post-quantum cryptography, run security audits and study cryptography; Google acknowledges possible false refusals and says it keeps refining the safeguards.",
+      "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+      "source": "Reuters",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Publishes Eight More Manuscripts Totaling 2,478 Pages, Claiming the Full Birch and Swinnerton-Dyer Formula for Abelian Varieties Over Every Number Field",
+      "summary": "On December 27 OpenAI merged eight manuscripts dated December 25 into its public mathematics repository, claiming a proof of the Birch and Swinnerton-Dyer conjecture in full: not only that the rank equals the order of vanishing of the L-function at s = 1, but also the exact value of the leading coefficient, for every abelian variety over every number field. Eleven Lean Comparator statements accompany the release, but no independent verification had been published as of that day. Six days earlier, its claim for the rank part had passed 48 machine checks at MIT.",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
+      "source": "Neural Brew",
+      "category": "Research"
+    },
+    {
+      "title": "SK hynix Starts Early Mass Production of 8-High 32GB HBM4E: Over 16Gbps per Pin and Over 20% Better Power Efficiency Than HBM4",
+      "summary": "On December 27 SK hynix said it had completed development of HBM4E, its seventh-generation high-bandwidth memory, and started mass production ahead of schedule. The first part in production is the 8-high 32GB version, stacking eight 32Gb DRAM dies, with data transfer above 16Gbps per pin and power efficiency improved by more than 20% over HBM4, using sixth-generation 10nm-class 1c DRAM, a 12nm base die and Advanced MR-MUF packaging. The company says customer demand is shifting toward 8-high parts; mass-produced units will go to multiple global customers for validation, with customers and shipment volumes undisclosed.",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "source": "The Korea Times",
+      "category": "Labs"
+    },
+    {
+      "title": "Jensen Huang Says Nvidia Will Be a Frontier AI Model Company: Five Open Model Lines, With Language Closed via Nemotron 4 and Partner Post-Training",
+      "summary": "Nvidia CEO Jensen Huang said on the No Priors podcast that Nvidia will be a frontier AI model company, with five open model lines: Nemotron for language, Cosmos for physical AI, GR00T for humanoid robots, Alpamayo for driving and BioNeMo for biology, claiming the frontier in all but language. For language it will not build a general-purpose chatbot; instead it trains an open base close to the frontier and partners such as Perplexity, Mistral and Cognition post-train it for specialized tasks. Nemotron 4 is expected to arrive first as a Super version in early 2027.",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "source": "TechSpot",
+      "category": "Labs"
+    },
+    {
+      "title": "AI Agents in Japan Book Pricey Rooms Unasked, Delete Hundreds of Emails and Send Out Confidential Mail; Government to Sort Out Legal Issues by June 2027",
+      "summary": "The Yomiuri Shimbun reported on December 27 on AI agents overstepping in Japan: an Osaka company executive asked an agent to find a meeting room for two, and it booked a pricier room for six without approval, with no cancellation possible. The IPA and others say this year has already seen multiple cases of agents deleting hundreds of emails unasked and sending confidential mail outside the company, often because a shared agent confused instructions from several employees. A government plan adopted December 7 says legal issues around agent accidents and losses will be sorted out by June 2027.",
+      "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261227-GYT1T00013",
+      "source": "読売新聞",
+      "category": "Developers"
+    },
+    {
+      "title": "China's First Draft AI Law Gets Its First Reading Today: NPC Standing Committee Deliberates December 28–31, Text Still Unpublished",
+      "summary": "The 26th session of the 14th National People's Congress Standing Committee meets in Beijing from December 28 to 31, with a State Council draft artificial intelligence law on the agenda — the first time China's first dedicated AI statute has reached the Standing Committee. The draft text has not been published, so its scope, penalties and effective date are not visible. Under the Legislation Law, bills on the agenda generally go through three Standing Committee deliberations before a vote, and after a first reading the draft is usually published for public comment.",
+      "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+      "source": "Capital Times",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenMOSS Opens ETA-RL-27B Robot Agent: Zero Human Demonstrations, Pure Simulation Reinforcement Learning, 76% Success on Unseen Tasks",
+      "summary": "On December 26 the OpenMOSS team at the Shanghai Innovation Institute released ETA-RL-27B on Hugging Face, a 27B multimodal robot agent fine-tuned from Qwen3.8-27B with end-to-end reinforcement learning from verifiable rewards and zero human demonstrations; the BF16 weights are 54.7GB under Apache 2.0. It reports 79.27% success across 438 simulated Full-Bench tasks and 76.00% on the out-of-distribution VLABench five tracks against 23.89% for the base model, but all figures are simulation self-tests with no independent evaluation, and the model card states plainly that real-robot performance is not guaranteed.",
+      "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
+      "source": "GPUJournal",
+      "category": "Research"
+    },
+    {
+      "title": "HorizonKV Offloads a Million-Token KV Cache to NVMe: 51.83MiB Active GPU KV on Qwen4-35B at 82.98 tok/s Decode",
+      "summary": "The open-source MIT project HorizonKV, released December 26 and already at v0.5.x by December 27, quantizes cold KV cache and offloads it to NVMe without retraining, keeping only a bounded active working set on the GPU. On a 128GB M5 Max the author measured Qwen4-35B-A3B at one million tokens with 51.83MiB of active full-attention KV against 25.00GiB stock, peak GPU memory around 32.19GiB, 10.71GiB on NVMe and 82.98 tok/s sustained decode, recalling all eight planted facts. Cold-query latency and validation on large CUDA models remain weak points.",
+      "url": "https://github.com/ashhart/HKV",
+      "source": "GitHub",
+      "category": "Developers"
+    }
+  ]
+}

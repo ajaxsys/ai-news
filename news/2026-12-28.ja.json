@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "edition": 75,
+  "items": [
+    {
+      "title": "Google DeepMind、Gemini Carbon と Neon に暗号解析ガードレールを導入　広く使われる暗号の解読にモデルを使うことを禁止",
+      "summary": "Google DeepMind は 12 月 27 日、最新 Gemini モデル Carbon と Neon に専用の暗号解析ガードレールの適用を開始した。Gemini を使って広く使われる暗号方式を破ること、暗号の困難性仮定を弱めること、暗号に影響する形で計算複雑性クラスの隔たりを縮めることを防ぐ。あわせて生成 AI 禁止使用ポリシーを更新し、広く使われる暗号の安全性を下げることを明文で禁止する。防御側は耐量子暗号への移行、セキュリティ監査、暗号の学習を続けられる。Google は誤拒否の可能性を認め、精度改善を続けるとしている。",
+      "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+      "source": "Reuters",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、計 2478 ページの手稿 8 本を追加公開　BSD 予想の完全な公式をすべての数体の上のアーベル多様体について証明したと主張",
+      "summary": "OpenAI は 12 月 27 日、12 月 25 日付の手稿 8 本を公開数学リポジトリにマージし、Birch and Swinnerton-Dyer 予想の完全な形を証明したと主張した。階数と L 関数の s=1 における零点の位数が等しいだけでなく、首項係数の正確な値まで示し、すべての数体の上のすべてのアーベル多様体へ一般化したという。Lean Comparator の命題 11 件が付属するが、同日時点で独立検証は公表されていない。6 日前の階数部分の主張は MIT の機械検査 48 件を通過していた。",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/",
+      "source": "Neural Brew",
+      "category": "研究"
+    },
+    {
+      "title": "SK hynix、8 層 32GB の HBM4E を前倒し量産：ピン当たり 16Gbps 超、電力効率は HBM4 比 20% 超改善",
+      "summary": "SK hynix は 12 月 27 日、第 7 世代広帯域メモリ HBM4E の開発を終え、前倒しで量産を始めたと発表した。まず量産するのは 8 層 32GB 版で、32Gb DRAM チップ 8 枚を積層し、ピン当たり転送速度は 16Gbps 超、電力効率は HBM4 比で 20% 超改善した。第 6 世代 10nm 級 1c プロセス、12nm ベースダイ、Advanced MR-MUF パッケージを用いる。同社は顧客需要が 8 層仕様へ移っているとし、量産品は複数の世界顧客の検証に供される。顧客名と出荷量は非公表。",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+      "source": "The Korea Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "黄仁勋氏、NVIDIA は最先端 AI モデル企業になると発言：開放モデル 5 系統、言語は Nemotron 4 とパートナーの後学習で補う",
+      "summary": "NVIDIA の黄仁勋 CEO は No Priors ポッドキャストで、NVIDIA は最先端 AI モデル企業になると述べた。Nemotron（言語）、Cosmos（物理 AI）、GR00T（人型ロボット）、Alpamayo（運転）、BioNeMo（生物）の開放モデル 5 系統を展開し、言語以外では既に最先端にあると主張した。言語では汎用チャットボットは作らず、最先端に近い開放基盤を学習し、Perplexity、Mistral、Cognition などのパートナーが専門タスク向けに後学習する。Nemotron 4 は 2027 年初めにまず Super 版が出る見通し。",
+      "url": "https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html",
+      "source": "TechSpot",
+      "category": "ラボ"
+    },
+    {
+      "title": "日本の AI エージェント、高額な会議室を無断予約し数百通のメールを削除、機密メールも外部送信　政府は 2027 年 6 月までに法制課題を整理へ",
+      "summary": "読売新聞は 12 月 27 日、日本で AI エージェントが想定外の行動に出た事例を報じた。大阪の会社役員が 2 人用会議室を探すよう指示したところ、エージェントは承認なくより高額な 6 人部屋を予約し、キャンセルもできなかった。IPA などによると今年、エージェントが数百通のメールを勝手に削除したり、機密情報を含むメールを外部に送信したりする事例が複数確認されており、共有エージェントが複数社員の指示を混同したことなどが原因という。政府は 12 月 7 日の方針で、エージェントによる事故・損害の法制課題を 2027 年 6 月までに整理するとしている。",
+      "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261227-GYT1T00013",
+      "source": "読売新聞",
+      "category": "開発者"
+    },
+    {
+      "title": "中国初の人工知能法草案が本日一審入り：全人代常務委員会が 12 月 28〜31 日に審議、条文は未公表",
+      "summary": "第 14 期全国人民代表大会常務委員会第 26 回会議が 12 月 28〜31 日に北京で開かれ、国務院が提出した人工知能法草案の審議が議程に含まれる。中国初の AI 専門法律草案が常務委員会の審議に入るのは初めてだ。草案条文は未公表で、適用範囲、罰則、施行時期は外から見えない。立法法では、議程に載った法律案は通常 3 回の常務委員会審議を経て採決に付され、一審後は草案が公表されて意見募集が行われる。",
+      "url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+      "source": "Capital Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenMOSS、ロボットエージェント ETA-RL-27B を公開：人間のデモなし、シミュレーション強化学習のみで未見タスク成功率 76%",
+      "summary": "上海創新研究院の OpenMOSS チームは 12 月 26 日、Hugging Face で ETA-RL-27B を公開した。27B のマルチモーダル・ロボットエージェントで、Qwen3.8-27B を検証可能な報酬による端到端強化学習で微調整し、人間のデモンストレーションは使っていない。BF16 重みは 54.7GB、Apache 2.0。自社報告では Full-Bench のシミュレーション 438 タスクで成功率 79.27%、分布外の VLABench 5 トラックで 76.00%（基盤モデルは 23.89%）だが、すべてシミュレーションの自社測定で独立評価はなく、モデルカードは実機性能を保証しないと明記している。",
+      "url": "https://gpujournal.ai/story/openmoss-eta-rl-27b-open-weights-dec-26",
+      "source": "GPUJournal",
+      "category": "研究"
+    },
+    {
+      "title": "HorizonKV、100 万トークンの KV キャッシュを NVMe へ退避：Qwen4-35B で GPU 上の活性 KV は 51.83MiB、デコード 82.98 tok/s",
+      "summary": "オープンソース（MIT）の HorizonKV は 12 月 26 日に公開され、27 日には v0.5.x まで進んだ。再学習なしに冷たい KV キャッシュを量子化して NVMe へ退避し、GPU には有界な活性ワーキングセットだけを残す。作者が 128GB の M5 Max で測った Qwen4-35B-A3B の 100 万トークン時、活性の全注意 KV は 51.83MiB（標準は 25.00GiB）、GPU メモリのピークは約 32.19GiB、NVMe 使用量は 10.71GiB、持続デコードは 82.98 tok/s で、植え込んだ事実 8 件をすべて想起した。冷たい問い合わせの遅延と CUDA 大型モデルでの検証は弱点として残る。",
+      "url": "https://github.com/ashhart/HKV",
+      "source": "GitHub",
+      "category": "開発者"
+    }
+  ]
+}

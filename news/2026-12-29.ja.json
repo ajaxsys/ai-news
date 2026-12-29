@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "edition": 76,
+  "items": [
+    {
+      "title": "騰訊混元、物理世界エージェント Hypa を発表　Claude Code/Codex のハーネスを再利用してロボットを制御、両腕シミュレーション成功率 64.7%",
+      "summary": "騰訊混元は 12 月 28 日、Hypa と Hy4-Hypa を発表した。5 つのインターフェースで成熟したコーディングエージェントのハーネスをロボットに接続し、モデルにはシミュレーターの特権情報を与えない。Hy4-Hypa は RoboDojo と RoboTwin 2.0 の両腕卓上シミュレーションで平均成功率を 34.0% から 64.7% に上げ、1 タスクあたりコストを 1.28 ドルから 0.52 ドルに下げた。実機検証はこれから。",
+      "url": "https://www.spectrumweb.co/news/tencent-hunyuan-hypa-coding-agents-control-robots",
+      "source": "Spectrum Web",
+      "category": "研究"
+    },
+    {
+      "title": "AWS Bedrock Managed Agents for OpenAI プレビュー　Codex ハーネスを Bedrock でマネージド実行、API キーの代わりに IAM 署名",
+      "summary": "AWS は 12 月 28 日、Bedrock Managed Agents for OpenAI のプレビューを発表した。OpenAI の Codex エージェントループとセッション状態を Bedrock 上のマネージドサービスとして実行し、コマンドとローカルツールは exec server 経由で顧客環境で実行される。API は OpenAI Agents の形を踏襲するが認証は IAM と SigV4。プレビュー期間は追加料金なし、4 リージョンで利用可能。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS",
+      "category": "開発者"
+    },
+    {
+      "title": "Anthropic、Claude Desktop の隠れた端末チェック Umber Finch を削除　アカウント農場と転売を捕まえるテストと説明",
+      "summary": "12 月 28 日リリースの Claude Desktop 20.3155.2 と 19.39161.8 から、暗号化モジュール umber-finch.bin が削除された。解析では 153 件のシステムクエリで 136 フィールドのレポートを作れたとされる。Anthropic のエンジニアは一部アカウント向けの不正対策テストで、チャットは読まず既に停止したと説明したが、対象アカウント数やデータ保持は明かしていない。",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "category": "ラボ"
+    },
+    {
+      "title": "ロイター：OpenAI/Anthropic 等の現・元研究者 7 人、発売を急ぐため安全基準を下げたと宣誓供述",
+      "summary": "ロイターは 12 月 28 日、州司法長官らが公開した宣誓供述で、大手 AI 企業に在籍または今年退職した研究者 7 人が、OpenAI、Anthropic、Meta 等が安全審査を免除し、スパイ対策が不十分で、約束を静かに後退させたと訴えたと報じた。供述は 4 州の差し止め訴訟に添付され、OpenAI と Anthropic は発売の急ぎや内部批判の無視を概ね否定した。",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "source": "Reuters",
+      "category": "ラボ"
+    },
+    {
+      "title": "Kimi K3.2 Flash の直結 API が正式開放　100 万コンテキスト、入力 100 万トークンあたり 0.30 ドル",
+      "summary": "Moonshot は 12 月 28 日、自社開発者プラットフォームで kimi-k3.2-flash のセルフサービス利用を開放し、営業連絡が必要だった状態を終えた。価格は入力 0.30 ドル、出力 1.20 ドル、キャッシュヒット 0.006 ドル（各 100 万トークンあたり）、コンテキスト約 104.9 万。K2 系列は 2026 年末退役予定で、オープンウェイトは未公開。",
+      "url": "https://i10x.ai/news/kimi-k3-2-flash-api-openrouter-cache-pricing-single-host-audit",
+      "source": "i10x",
+      "category": "開発者"
+    },
+    {
+      "title": "Sand.ai、MAGI-2 のウェイトと推論コードを公開　482B 音声・動画モデルは 240GB GPU 8 枚が必要、商用不可",
+      "summary": "Sand.ai は 12 月 28 日、MAGI-2 の基礎ウェイトと PyTorch 推論コードを公開した。総パラメータ 482B、トークンあたり活性約 27B で、動画と音声を一度に生成する。参照推論には約 240GB の GPU 8 枚と 1TB 超のウェイトが必要。コミュニティライセンスは非商用のみで、商用には別途書面ライセンスが要る。",
+      "url": "https://gpujournal.ai/story/sand-ai-magi-2-open-weights-dec-28",
+      "source": "GPUJournal",
+      "category": "開発者"
+    },
+    {
+      "title": "シンガポール、Megaspeed を起訴　NVIDIA H800 サーバー 576 台・約 1.618 億ドルの違法移転容疑",
+      "summary": "シンガポール検察は 12 月 28 日、重大犯罪収益法で Megaspeed を起訴した。Aperia と共謀し、Dell 512 台と ASUS 64 台の H800 サーバー（総額約 1.618 億ドル）を Superphi に移転した疑い。Megaspeed 自体への刑事訴追はシンガポールが初めてで、審理は 2027 年 2 月 22 日に延期された。",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+      "source": "Al Jazeera",
+      "category": "ラボ"
+    },
+    {
+      "title": "inclusionAI、全二重音声・動画ウェイト Duo 1.2 を公開　154GB 基礎パッケージ、8 GPU ストリーミング、ライセンスは米欧英韓を除外",
+      "summary": "Ant Group の inclusionAI は 12 月 28 日、Duo 1.2 の因果基礎・蒸留・FP8 量子化の 3 版ウェイトを公開した。聞きながら見ながらリアルタイムに応答できる。基礎パッケージは約 154GB、ストリーミング構成には NVIDIA GPU 8 枚が必要。コードは Apache 2.0 だがウェイトは MiniMax H3 ライセンスに従い、EU、英国、韓国、米国は許諾地域外。",
+      "url": "https://intelligenz-welt.de/en/articles/duo-1-2-full-duplex-world-model-weights/",
+      "source": "Intelligenz Welt",
+      "category": "研究"
+    }
+  ]
+}

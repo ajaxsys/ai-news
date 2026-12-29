@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-29",
+  "edition": 76,
+  "items": [
+    {
+      "title": "Tencent Hunyuan Unveils Hypa Physical-World Agent: Reusing Claude Code/Codex Harnesses to Control Robots, Dual-Arm Simulation Success Up to 64.7%",
+      "summary": "On December 28 Tencent Hunyuan announced Hypa and Hy4-Hypa, connecting mature coding-agent harnesses to robots through five interfaces without giving the model privileged simulator information. Hy4-Hypa raised average success on the RoboDojo and RoboTwin 2.0 dual-arm tabletop simulations from 34.0% to 64.7% and cut cost per task from $1.28 to $0.52; real-robot validation is still to come.",
+      "url": "https://www.spectrumweb.co/news/tencent-hunyuan-hypa-coding-agents-control-robots",
+      "source": "Spectrum Web",
+      "category": "Research"
+    },
+    {
+      "title": "AWS Bedrock Managed Agents for OpenAI Preview: Running the Codex Harness Managed on Bedrock, IAM Signing Instead of API Keys",
+      "summary": "On December 28 AWS launched the Bedrock Managed Agents for OpenAI preview, running OpenAI's Codex agent loop and session state as a managed service on Bedrock while commands and local tools still execute in the customer's environment via an exec server. The API follows OpenAI's Agents shape but authenticates with IAM and SigV4; there is no extra service fee during preview, available in four regions.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS",
+      "category": "Developers"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Device Check Umber Finch, Calling It a Test to Catch Account Farms and Resellers",
+      "summary": "Claude Desktop versions 20.3155.2 and 19.39161.8 released December 28 no longer contain the encrypted umber-finch.bin module. Teardowns had shown it could run 153 system queries to build a 136-field report; an Anthropic engineer called it an anti-abuse test on some accounts that did not read chats and has been turned off, without disclosing how many accounts were checked or how data is retained.",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "category": "Labs"
+    },
+    {
+      "title": "Reuters: Seven Current or Former OpenAI/Anthropic Researchers Say in Sworn Statements Companies Lowered Safety Standards to Ship",
+      "summary": "Reuters reported December 28 that in sworn declarations released by state attorneys general, seven researchers who work at or left major AI companies this year allege OpenAI, Anthropic, Meta and others waived safety reviews, lacked meaningful anti-espionage safeguards or quietly backtracked on commitments. The declarations accompanied a four-state lawsuit seeking an injunction; OpenAI and Anthropic broadly disputed rushing releases or ignoring valid internal criticism.",
+      "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+      "source": "Reuters",
+      "category": "Labs"
+    },
+    {
+      "title": "Kimi K3.2 Flash Direct API Opens: 1M Context, $0.30 per Million Input Tokens",
+      "summary": "On December 28 Moonshot opened self-serve access to kimi-k3.2-flash on its own developer platform, ending the earlier contact-sales status. Pricing is $0.30 input, $1.20 output and $0.006 cached input per million tokens with about 1.05M context; the K2 series is set to retire by end-2026, and open weights remain unpublished.",
+      "url": "https://i10x.ai/news/kimi-k3-2-flash-api-openrouter-cache-pricing-single-host-audit",
+      "source": "i10x",
+      "category": "Developers"
+    },
+    {
+      "title": "Sand.ai Releases MAGI-2 Weights and Inference Code: 482B Audio-Video Model Needs Eight 240GB GPUs, No Commercial Use",
+      "summary": "On December 28 Sand.ai published MAGI-2 base weights and PyTorch inference code: 482B total parameters, about 27B active per token, generating video and soundtrack in one pass. Reference inference needs eight GPUs with about 240GB each and over 1TB of weights; the community license allows non-commercial use only, with commercial use requiring a separate written license.",
+      "url": "https://gpujournal.ai/story/sand-ai-magi-2-open-weights-dec-28",
+      "source": "GPUJournal",
+      "category": "Developers"
+    },
+    {
+      "title": "Singapore Charges Megaspeed Over Illegal Transfer of 576 Nvidia H800 Servers Worth About $161.8 Million",
+      "summary": "Singapore prosecutors on December 28 charged Megaspeed under serious-crime proceeds law, alleging it conspired with Aperia to transfer 512 Dell and 64 Asus H800 servers to Superphi, worth about $161.8 million in total. Singapore is the first jurisdiction to bring criminal proceedings against Megaspeed itself; the case was adjourned to February 22, 2027.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+      "source": "Al Jazeera",
+      "category": "Labs"
+    },
+    {
+      "title": "inclusionAI Releases Duo 1.2 Full-Duplex Audio-Video Weights: 154GB Base Bundle, 8-GPU Streaming, License Excludes US/EU/UK/Korea",
+      "summary": "Ant Group's inclusionAI on December 28 released Duo 1.2 causal-base, distilled and FP8-quantized weights, able to listen and watch while responding in real time. The base bundle is about 154GB and the streaming profile needs eight Nvidia GPUs; code is Apache 2.0 but weights follow the MiniMax H3 license, with the EU, UK, South Korea and US outside the licensed territory.",
+      "url": "https://intelligenz-welt.de/en/articles/duo-1-2-full-duplex-world-model-weights/",
+      "source": "Intelligenz Welt",
+      "category": "Research"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "AI ファクトリーのためのオープン標準とセットアップツール。Claude Code、Codex、Grok Build、Antigravity CLI、Gemini CLI、OpenCode を一つのターミナルにつなぎ、既存の契約プランで動かしながら各プランの残量を表示する。セットアップはリポジトリにロール、ワークフロー、チェックなどのプレーンテキストファイルを追加するだけで、一つの agent が構築し、テストが結果を判定し、別の agent がレビューしてからマージする。役割の境界は強制ではなく約束事であり、実測済みなのは Claude Code と Codex だと明記されている。",
+      "title": "OpenFactory：複数の coding agent を一つのターミナルに集約し、一方が作り、もう一方がレビューする（12月24日公開、MIT）",
+      "url": "https://github.com/AgentlyLabs/OpenFactory"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "独自の harness を持つオープンソースの coding agent アプリ。既存の Claude、ChatGPT、Grok のプランを使い、Mac 本体またはクラウドマシン上で agent のチームを動かし、どのブラウザからでも遠隔操作できる。各チャットは専用の git worktree で実行される。足りない機能は頼めばアプリ自身が追加し（12月26日の v0.0.21 でサンドボックス化された mods と既定で無効のプラグインが入った）、プロジェクトごとに Super agent が作業を分割し、進捗を見守り、判断が必要なときだけ知らせる。デスクトップ版は現時点では Mac のみ。",
+      "title": "ytimesy：自分に機能を追加できる coding agent アプリ、Mac とクラウドマシンの間をワンタップで移動（12月22日に Hacker News 掲載、MIT）",
+      "url": "https://github.com/y-times-y/ytimesy"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "単一ユーザー向けにセルフホストする coding agent のコントロールプレーン。FastAPI プロセス一つと SQLite ファイル一つで動き、Web UI や Telegram から指示を出し、各スレッドが専用の隔離サンドボックス内でコードを書き、コマンドを実行し、PR を開く。サンドボックスはローカルの Docker か複数のクラウドサービスから選べる。記憶、人格、スキルはコントロールプレーンに集約して各サンドボックスへ注入され、空きサンドボックスは自動で一時停止して次のメッセージで再開し、失われてもセッションのバックアップから再構築できる。サンドボックスを持たない常駐の Home agent が記憶検索、状態報告、作業の振り分けを担う。",
+      "title": "ankacloud：使い捨てサンドボックス群を束ねるセルフホスト型コントロールプレーン、記憶と人格は手元に残る（12月28日に Hacker News 掲載、Apache-2.0）",
+      "url": "https://github.com/tao12345666333/ankacloud"
+    }
+  ]
+}

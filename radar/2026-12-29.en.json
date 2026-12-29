@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open standard and setup tool for AI factories that connects Claude Code, Codex, Grok Build, Antigravity CLI, Gemini CLI and OpenCode in one terminal, running on the plans you already pay for and showing each plan's remaining usage. Setup only adds plain-text role, workflow and check files to your repository, so one agent builds, tests gate the result, and a second agent reviews before anything merges; the project is upfront that role boundaries are conventions rather than enforcement, with Claude Code and Codex as the tested paths.",
+      "title": "OpenFactory: every coding agent in one terminal, one builds and another reviews (open-sourced Dec 24, MIT)",
+      "url": "https://github.com/AgentlyLabs/OpenFactory"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source coding agent app with its own harness that runs a team of agents on your Mac or on its cloud machines using your existing Claude, ChatGPT or Grok plan, controllable from any browser, with each chat in its own git worktree. Ask for a missing feature and the app adds it itself (v0.0.21 on Dec 26 added sandboxed mods and plugins that stay off by default), and every project gets a Super agent that splits the work, watches progress and only pings you for decisions; the desktop app is Mac-only for now.",
+      "title": "ytimesy: a coding agent app that builds its own features, moving chats between Mac and cloud machines with one toggle (on Hacker News Dec 22, MIT)",
+      "url": "https://github.com/y-times-y/ytimesy"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A single-user, self-hosted control plane for coding agents: one FastAPI process and one SQLite file, with work dispatched from a web UI or Telegram and each thread writing code, running shell commands and opening PRs inside its own isolated sandbox, on local Docker or one of several cloud sandbox providers. Memory, persona and skills live centrally on the control plane and are injected into every sandbox; idle sandboxes pause and wake on the next message, lost ones are rebuilt from session backups, and a resident Home agent with no sandbox searches memory, reports status and dispatches work.",
+      "title": "ankacloud: a self-hosted control plane for disposable sandboxes, with memory and persona kept on the control plane (on Hacker News Dec 28, Apache-2.0)",
+      "url": "https://github.com/tao12345666333/ankacloud"
+    }
+  ]
+}

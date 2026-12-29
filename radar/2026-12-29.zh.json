@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源的「AI 工厂」标准与搭建工具，把 Claude Code、Codex、Grok Build、Antigravity CLI、Gemini CLI 与 OpenCode 接进同一终端，用已有订阅运行并显示各计划的用量。搭建时只往仓库里新增角色、工作流与检查等纯文本文件，让一个 agent 负责构建、测试把关、第二个 agent 审阅后再合并；项目坦承角色边界靠约定而非强制执行，Claude Code 与 Codex 是已实测路径。",
+      "title": "OpenFactory：一个终端接齐多款 coding agent，一个写、另一个审（12 月 24 日开源，MIT）",
+      "url": "https://github.com/AgentlyLabs/OpenFactory"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "自带 harness 的开源 coding agent 应用，可用已有的 Claude、ChatGPT 或 Grok 计划，在 Mac 本机或其云端机器上组队干活，任何浏览器都能远程指挥，每个会话各占一个 git worktree。缺什么功能可以直接开口让应用自己加上（12 月 26 日的 v0.0.21 加入沙箱化 mods 与默认关闭的插件），每个项目还有一个 Super agent 拆活、盯进度、需要拍板时才找人；桌面版目前只有 Mac。",
+      "title": "ytimesy：会给自己长功能的 coding agent 应用，Mac 与云端机器之间一键搬会话（12 月 22 日登 Hacker News，MIT）",
+      "url": "https://github.com/y-times-y/ytimesy"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "单用户自托管的 coding agent 控制面：一个 FastAPI 进程加一个 SQLite 文件即可运行，经网页界面或 Telegram 派活，每条会话在各自的隔离沙箱里写代码、跑命令与开 PR，沙箱可选本地 Docker 或多家云沙箱服务。记忆、人格与技能集中存在控制面并注入每个沙箱，空闲沙箱自动暂停、下一条消息唤醒，沙箱丢失也能从会话备份重建；常驻的 Home agent 不占沙箱，负责查记忆、报状态与分派任务。",
+      "title": "ankacloud：自托管控制面管一群一次性沙箱，记忆与人格留在控制面不随沙箱丢弃（12 月 28 日登 Hacker News，Apache-2.0）",
+      "url": "https://github.com/tao12345666333/ankacloud"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "免费开源的 AI 助手，能在 Windows、macOS 与 Linux 上打开应用、点击、输入、浏览网页、处理文件与改设置，直接复用电脑上已装的 Claude Code 等 AI、无需另行配置。手机扫码即可在浏览器里聊天、说话、看屏幕并移动鼠标，经内置的 Cloudflare 隧道远程连接、无需账号，中间没有自家服务器。",
+      "title": "OpenFall：开源桌面助手，手机扫码就能语音指挥电脑干活（12 月 29 日更新，MIT）",
+      "url": "https://github.com/anastoyou/openfall"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "常驻的本地推理调度服务，让同一台 Mac 上的多个应用共用一个推理队列，经带权限的 Unix socket 接入，统一管理 llama.cpp 与 MLX 模型的生命周期、同一时间只跑一个模型运行时。调度会优先处理已加载模型的任务并兼顾优先级与等待时间，作者在 M4 Max 上的合成检索负载中报告吞吐约为先来先到的 1.97 倍、模型加载次数从 84 次降到 40 次；目前不支持流式输出与取消任务。",
+      "title": "GPU Pipeline：给 Apple Silicon 本地模型排一个共享队列，少反复加载模型（12 月 30 日登 Hacker News）",
+      "url": "https://github.com/allengeer/gpupipeline"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "开源的 DIY 桌面机器人项目，提供零件清单、3D 打印件、接线说明与 Rust 软件，电子零件约 340 美元，核心是一块树莓派 5 加方形触摸屏、摄像头、两个电机与音响板。它能语音对话、拍照识物、记住对话与定时事项，并把任务转交给 Grok Bots 等云端 agent 执行，手机经蓝牙接收通知；模型可接 Grok、ChatGPT、Claude 或自家电脑上的 AI。",
+      "title": "圈外 · Clank：自己组装的 AI 桌面机器人，能说话、能看、还能派活给云端 bot（12 月 29 日更新，Apache-2.0）",
+      "url": "https://github.com/jon-lange/clank-bot"
+    }
+  ]
+}

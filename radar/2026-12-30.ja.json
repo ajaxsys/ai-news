@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Windows、macOS、Linux でアプリの起動、クリック、入力、ウェブ閲覧、ファイル処理や設定変更を行える無料のオープンソース AI アシスタントで、パソコンに導入済みの Claude Code などの AI をそのまま利用でき、追加設定は不要です。スマートフォンで QR コードを読み取ればブラウザから会話や音声指示、画面確認、マウス操作ができ、内蔵の Cloudflare トンネル経由でアカウントなしに遠隔接続します。間に自社サーバーは入りません。",
+      "title": "OpenFall：スマートフォンから音声でパソコンを操作できるオープンソースのデスクトップアシスタント（12月29日更新、MIT）",
+      "url": "https://github.com/anastoyou/openfall"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "1台の Mac 上の複数アプリに共有の推論キューを提供する常駐サービスで、権限制限付き Unix socket 経由で接続し、llama.cpp と MLX のモデルライフサイクルを管理しながら同時に動かすモデルランタイムを1つに絞ります。読み込み済みモデルを使うジョブを優先しつつ優先度と待ち時間も考慮し、作者の M4 Max 上の合成検索ワークロードでは先着順の約1.97倍のスループットと、モデル読み込み回数の84回から40回への削減が報告されています。部分トークンのストリーミングとジョブキャンセルは未対応です。",
+      "title": "GPU Pipeline：Apple Silicon のローカルモデルに共有キューを用意し、モデルの再読み込みを減らす（12月30日 Hacker News 掲載）",
+      "url": "https://github.com/allengeer/gpupipeline"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "部品リスト、3D プリント部品、配線ガイドと Rust ソフトウェアを公開するオープンソースの DIY デスクロボットで、電子部品は約340ドル、Raspberry Pi 5 に正方形タッチスクリーン、カメラ、モーター2基とサウンドボードを組み合わせます。音声対話やカメラによる認識、会話とタイマーの記憶に加え、Grok Bots などのクラウドエージェントへ仕事を渡し、スマートフォンへ Bluetooth で通知します。モデルは Grok、ChatGPT、Claude、自宅パソコン上の AI から選べます。",
+      "title": "周辺領域 · Clank：自分で組み立てる AI デスクロボット。話し、見て、クラウド側の bot に仕事を任せる（12月29日更新、Apache-2.0）",
+      "url": "https://github.com/jon-lange/clank-bot"
+    }
+  ]
+}

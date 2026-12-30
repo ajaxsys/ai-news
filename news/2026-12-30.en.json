@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "edition": 77,
+  "items": [
+    {
+      "title": "Meta AI Chief Alexandr Wang Called Humans Stupid in Private and Said AI Will Replace Workers, Then Apologized After the Recording Surfaced",
+      "summary": "The New York Times obtained audio from a private event this summer in which Wang said AI would be better at making money and building businesses and that tech giants would hollow out society and the economy. He apologized on X on December 29, saying he had been asked to explore provocative scenarios, a contrast with Meta's public line about empowering workers.",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "source": "Engadget",
+      "category": "Labs"
+    },
+    {
+      "title": "Trump Refuses to Sign the China AI Chip Export Bill but Will Let It Become Law Unsigned in Early January",
+      "summary": "The Export Controls Modernization Act of 2026, passed 331-0 in the House and unanimously in the Senate, includes chip tracking, congressional review and pressure on allies. Trump reversed course on December 27, calling the bill misguided and dangerous while refusing to veto it, so it is expected to take effect on January 1 or 2.",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+      "source": "The Hindu BusinessLine",
+      "category": "Labs"
+    },
+    {
+      "title": "Sony's PlayStation Privacy Policy Allowed AI Training on Personal Data From September, but Users Were Only Told in Late December With No Clear Opt-Out",
+      "summary": "The new global privacy policy took effect on September 29, 2026 and allows personal information to be used to develop and train AI and machine-learning models, yet users were only notified around December 26. Collection spans messages, gameplay recordings and account activity, and the policy lists no opt-out specific to AI training.",
+      "url": "https://www.thurrott.com/games/345304/sony-is-now-using-playstation-gamers-data-for-ai-training",
+      "source": "Thurrott",
+      "category": "Labs"
+    },
+    {
+      "title": "Ant's inclusionAI Open-Sources LLaDA3.0-Live, a Full-Duplex Voice Model That Listens While Speaking and Delegates Tasks to Agents",
+      "summary": "The 7.9B-parameter Chinese-English speech-to-speech model, with about 1.3B active per token, was open-sourced on December 29 with weights and code under Apache 2.0. The authors report 94.3 on Conversational Dynamics and 53% Pass@1 on task delegation; it needs over 24GB of GPU memory and supports only Chinese and English.",
+      "url": "https://neuricon.dev/news/1992",
+      "source": "Neuricon",
+      "category": "Research"
+    },
+    {
+      "title": "AGIBOT Unveils NORA, a Hyper-Humanoid Robot at 1.74m and 49kg With 103 Degrees of Freedom, Commercial Version Due in 2027",
+      "summary": "NORA's head has 29 degrees of freedom, over 40 groups of artificial facial muscles and more than 30 microexpressions, aimed at entertainment, retail and brand representation. The concept was unveiled in Shanghai on December 29; price, battery life and launch customers were not disclosed, with a commercial version expected in 2027.",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "source": "AGIBOT",
+      "category": "Labs"
+    },
+    {
+      "title": "Musk Says Grok 4.8 Is Only in Beta Inside SpaceX, Tesla and Trusted Partners, With No Public Date",
+      "summary": "Prediction markets had put roughly 90% odds on a December 29 release before Musk replied that it was just an internal beta. The 1.8-trillion-parameter looped model has no public model card, API pricing or independent benchmarks, and the public still only has Grok 4.7.",
+      "url": "https://grokmag.com/news/grok-4-8-private-beta/",
+      "source": "GrokMag",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Codex Cloud Adds Live iPhone and iPad App Previews in the Browser, but Installing Still Needs a Mac",
+      "summary": "ChatGPT Plus, Pro and Business users can from December 28 describe an iOS app in Codex Cloud and preview and iterate beside the chat without setting up Xcode. A preview is not an install: building, signing and installing still require a Mac with Xcode, and Android and Apple Watch previews are not supported.",
+      "url": "https://www.gadgets360.com/ai/news/openai-codex-cloud-build-preview-ai-iphone-apps-without-xcode-setup-12525244?from=app",
+      "source": "Gadgets 360",
+      "category": "Developers"
+    },
+    {
+      "title": "FT: OpenAI Missed Its Fourth-Quarter Internal Targets and Burned $13.5 Billion in Cash in One Quarter",
+      "summary": "The Financial Times reported on December 28, citing people familiar with the matter, that OpenAI's growth slowed after annualised revenue reached about $50 billion in the summer, the fourth quarter fell short of internal targets, and cash burn hit $13.5 billion in the latest quarter against about $600 billion of compute commitments through 2030. The figures are unconfirmed by the company, and an IPO is targeted for the first half of 2027.",
+      "url": "https://dailycapitalwire.com/news/openai-q4-miss-13-5-billion-cash-burn-ai-vendors/",
+      "source": "Daily Capital Wire",
+      "category": "Labs"
+    }
+  ]
+}

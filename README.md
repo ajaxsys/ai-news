@@ -38,6 +38,20 @@ Layout:
   own source on 2026-11-19, so numbers across the switch are not directly
   comparable.) Jailbreak collections and
   paid-access circumvention projects are excluded.
+- `ai-longevity/` — the "AI Longevity Weekly" column: a weekly digest of
+  the past seven days of research where AI meets longevity and aging
+  biology (aging clocks, reprogramming, senescent cells, geroprotector
+  targets, foundation models). Primary sources only — journal articles,
+  bioRxiv/medRxiv/arXiv preprints, PubMed, original institutional
+  releases; aggregators and second-hand reporting are never used. Same
+  layout pattern: `ai-longevity/index.html` (standalone shell),
+  `ai-longevity/manifest.json`, and `ai-longevity/<date>.<lang>.json` in
+  three languages with shape
+  `{"date","window","items":[{"rank","title","summary","category","evidence","stage","ai_role","published","url","source"}]}`.
+  Every item labels its evidence level (human clinical / human cohort /
+  animal / cells / computational), publication stage (peer-reviewed /
+  preprint / institutional release) and the AI's actual role. Weeks with
+  fewer than three qualifying items are skipped rather than padded.
 
 The homepage shell fetches `manifest.json` first, then loads only the
 selected date + language file. This repo is intended to be public (GitHub

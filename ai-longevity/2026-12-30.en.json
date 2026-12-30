@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-30",
+ "window": "2026-12-17/2026-12-30",
+ "items": [
+  {
+   "rank": 1,
+   "title": "Frailty-related plasma proteomic signatures predict long-term mortality in 52,000+ UK Biobank participants",
+   "summary": "Using LASSO machine learning (100 repeats of 10-fold cross-validation) on plasma proteomes from more than 52,000 UK Biobank participants, the authors built two frailty signatures (289 and 374 proteins). In Scottish/Welsh geographic validation cohorts, each one-unit rise carried all-cause mortality hazard ratios of 3.62 and 2.72, with full-model C-indices of 0.741–0.856. The study is observational with single-timepoint proteomics, so it cannot support causal claims, and the signatures are not yet clinical tools.",
+   "category": "Clinical & Cohorts",
+   "evidence": "Human Cohort",
+   "stage": "Peer-reviewed",
+   "ai_role": "ML signature building and risk prediction",
+   "published": "2026-12-18",
+   "url": "https://www.nature.com/articles/s41514-026-00592-2",
+   "source": "npj Aging"
+  },
+  {
+   "rank": 2,
+   "title": "Senescence SASP protein signatures predict dementia risk, with a potentially causal signal for TBCA",
+   "summary": "In midlife and late-life ARIC participants, the authors built three weighted SASP (senescence-associated secretory phenotype) protein scores with Lasso Cox models and validated them in an independent ARIC sample and the MESA cohort: each standard-deviation rise carried dementia hazard ratios of 1.20–1.33 in midlife and 1.39–1.50 in late life. Mendelian randomisation singled out only TBCA as potentially causally protective; that signal has no experimental validation yet, and the scores are not clinical diagnostics.",
+   "category": "Target & Drug Discovery",
+   "evidence": "Human Cohort",
+   "stage": "Peer-reviewed",
+   "ai_role": "Protein-panel screening and target prioritisation",
+   "published": "2026-12-21",
+   "url": "https://www.nature.com/articles/s41514-026-00510-6",
+   "source": "npj Aging"
+  },
+  {
+   "rank": 3,
+   "title": "Multimodal brain-age gap reveals geographical disparities in healthy aging",
+   "summary": "Training a support-vector-regression ensemble on structural MRI grey-matter volume and resting-state functional connectivity from 1,185 cognitively normal adults, the authors found healthy controls in five Latin American countries (n=327) had a brain-age gap 2.15 years higher than US controls (n=197; 95% CI 1.19–3.11). External validation was uneven (R=0.79 in HCP but only 0.37 in a young UCLA cohort), and the cross-sectional design cannot fully exclude site and scanner effects.",
+   "category": "Aging Clocks",
+   "evidence": "Human Cohort",
+   "stage": "Peer-reviewed",
+   "ai_role": "Brain-age clock modelling",
+   "published": "2026-12-19",
+   "url": "https://www.nature.com/articles/s41467-026-81131-1",
+   "source": "Nature Communications"
+  },
+  {
+   "rank": 4,
+   "title": "AgePace: one MRI scan estimates both brain age and the pace of brain aging",
+   "summary": "AgePace uses a single network that learns both single-scan brain age and the pace of brain aging from longitudinal MRI differences, training on healthy and cognitively impaired people alike. On ADNI and OASIS-3 its pace separated stable healthy controls from MCI-to-Alzheimer's converters with AUROC 0.884, versus 0.751 for the best published pair model re-implemented on the same pairs. This is a preprint without peer review, code is not yet released, and the pace estimate rests on assumptions such as roughly steady aging over a few years.",
+   "category": "Aging Clocks",
+   "evidence": "Human Cohort",
+   "stage": "Preprint",
+   "ai_role": "Brain-age and aging-pace modelling",
+   "published": "2026-12-19",
+   "url": "https://arxiv.org/abs/2612.32095",
+   "source": "arXiv"
+  },
+  {
+   "rank": 5,
+   "title": "SenSeeQ: cell-type-specific machine learning maps senescence signatures",
+   "summary": "SenSeeQ combines biologically informed senescence scoring with support-vector-machine feature selection to derive a separate senescence signature for each cell type in single-cell and single-nucleus RNA data. Applied to human lung and brain datasets, predictive features overlapped little across cell types, and the method pinpointed which cell types carry the senescence burden in lung disease and Alzheimer's disease. This is a computational analysis: senescence is inferred from transcriptomes without protein-marker or functional confirmation, and the preprint is not peer reviewed.",
+   "category": "Data & Platforms",
+   "evidence": "Computational",
+   "stage": "Preprint",
+   "ai_role": "Senescent-cell identification and feature selection",
+   "published": "2026-12-21",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1",
+   "source": "bioRxiv"
+  },
+  {
+   "rank": 6,
+   "title": "Glial transcriptomic clocks audited: in late life they barely track chronological age",
+   "summary": "Applying published single-nucleus transcriptomic clocks for astrocytes, microglia, oligodendrocytes and OPCs without retraining to two late-life cohorts (ROSMAP, SEA-AD) and an adult cohort, the authors found clock-predicted age correlated near zero with chronological age among older donors without Alzheimer's pathology (Spearman rho 0.00–0.09), though it reached 0.63–0.70 across adulthood; age-adjusted scores rose 0.64–1.00 years per Braak stage. Cross-sectional post-mortem tissue cannot separate aging from expression changes shared with Alzheimer's disease, and the preprint is not peer reviewed.",
+   "category": "Aging Clocks",
+   "evidence": "Human Cohort",
+   "stage": "Preprint",
+   "ai_role": "Cross-cohort auditing of aging clocks",
+   "published": "2026-12-21",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774903v1",
+   "source": "bioRxiv"
+  },
+  {
+   "rank": 7,
+   "title": "Weight-space programming for cross-species aging clocks in scGPT and Geneformer",
+   "summary": "When a human age classifier is adapted to another species, which human predictions should it retain? The authors edit scGPT and Geneformer in weight space and evaluate on 58,236 cells and nuclei from 26 units across fly, mouse and worm: restricting Geneformer to shared genes dropped human balanced accuracy from 90.70% to 53.37%, while alignment under a zero-loss constraint gained 1.149–11.845 points. The gains depend heavily on edit-eligibility constraints; this is a methods analysis with no new biological claim, and the preprint is not peer reviewed.",
+   "category": "Foundation Models",
+   "evidence": "Computational",
+   "stage": "Preprint",
+   "ai_role": "Cross-species adaptation of single-cell foundation models",
+   "published": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41682",
+   "source": "arXiv"
+  }
+ ]
+}

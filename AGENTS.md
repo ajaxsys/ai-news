@@ -9,6 +9,7 @@
 - `news/<date>.<lang>.json` — 每日每语言一个文件（`zh` / `en` / `ja`），单语言扁平格式
 - `radar/` — 「玩法雷达」专栏（见下节）：`radar/index.html` 独立外壳 + `radar/manifest.json` + `radar/<date>.<lang>.json` 三语数据
 - `ai-trend/` — 「AI 开源周榜」专栏（见下节）：`ai-trend/index.html` 独立外壳 + `ai-trend/manifest.json` + `ai-trend/<date>.<lang>.json` 三语数据
+- `ai-longevity/` — 「AI 长寿周报」专栏（见下节）：`ai-longevity/index.html` 独立外壳 + `ai-longevity/manifest.json` + `ai-longevity/<date>.<lang>.json` 三语数据
 - `AGENTS.md` — 本文件
 - `README.md` — 仓库说明
 
@@ -48,6 +49,17 @@
 - 收录范围：AI 相关仓库——Agent 工具与框架、本地模型与推理、AI 应用、语音与多模态、安全与审计、本地算力等。**排除**：越狱/破甲提示词类、绕过付费获取模型类、洗稿/作弊类，以及与 AI 无关的仓库（即使涨星更高也不收）。
 - 更新规则：由每周任务（周一约 10:00 JST）同步——新增当期三语文件并更新 manifest，同时把主页外壳 feature4 卡的日期更新为当期日期。历史文件不删。
 - **公开版铁律**：与 radar 相同——只写公开事实（是什么、数据、出处），绝不出现个人适配分析与私人基础设施细节。日语文案用规范日语词，不许中日混杂。
+- 外壳行为与主页一致：最近 3 期直接展示、其余收进下拉菜单；语言为点击展开下拉切换（zh / en / ja），选择存 localStorage（站点共享键，与主页一致）；数据失败时回退 jsDelivr。
+
+## AI 长寿周报专栏（ai-longevity/，2026-12-30 开设）
+
+- 定位：每周一期，搜集过去 7 天 AI 与长寿/衰老生物学交叉的最新研究进展。中文名「AI 长寿周报」、英文名「AI Longevity Weekly」、日文名「AI×長寿研究 週間レポート」（规范日语，绝不中日混杂）。背景与目的写在专栏页的「关于这个专栏」一节（三语）。
+- 收录铁律：AI 必须是实质方法（测量/筛选/设计/预测/建模），不是文中提一句；主题限于衰老机制、生物年龄/衰老时钟、细胞重编程与再生、衰老细胞、geroprotector 靶点与药物发现、健康寿命干预、单细胞/蛋白/基因组基础模型在衰老上的应用。年龄相关疾病只在与衰老机制/时钟/干预直接相关时收。排除：泛健康养生、保健品营销、与衰老无关的一般医疗 AI、只有公司通稿无数据者（公司发布须有可核查数据并标注）。
+- 来源铁律（最重要）：只认一手来源——期刊原文（Nature Aging/Nature/Cell/Science/Lancet Digital Health/npj Aging 等）、bioRxiv/medRxiv/arXiv 预印本原文、PubMed、大学/机构原始发布。绝不采用 SEO 聚合站/内容农场（如 immortal.info 一类重复编造「AI 鸡尾酒逆转衰老」的站点）；二手新闻转述不得作为唯一依据。每条必须打开原文核实标题、发表日期、关键数字与结论，`url` 给原文链接，绝不编造。日期以原文发表/提交日为准，不以聚合站转述日或机构宣传日为准。
+- 证据标注（防炒作）：每条标注 `evidence`（证据等级，按文件语言取值：中文 `人体临床`/`人体队列`/`动物`/`细胞`/`计算`；英文 `Human Clinical`/`Human Cohort`/`Animal`/`Cells`/`Computational`；日文 `ヒト臨床`/`ヒトコホート`/`動物`/`細胞`/`計算`）、`stage`（发表类型：`同行评审`/`预印本`/`机构发布`；`Peer-reviewed`/`Preprint`/`Institutional Release`；`査読済み`/`プレプリント`/`機関発表`）、`ai_role`（AI 在哪一步，如衰老时钟建模、靶点筛选、分子设计、风险预测，三语对应）。页脚口径：预印本未经同行评审、动物/细胞结果不等于人体有效、不构成医疗建议。
+- 数据格式：`ai-longevity/<date>.<lang>.json` 顶层 `{"date","window","items"}`，`window` 为覆盖区间（如 `"2026-12-17/2026-12-30"`）；每条含 `rank`（重要性序）、`title`、`summary`（2~3 句：做了什么、关键结果数字、限制/未证之处）、`category`、`evidence`、`stage`、`ai_role`、`published`（原文发表日）、`url`（原文链接）、`source`（期刊/平台名）。`category` 固定集（按文件语言取值）：`衰老时钟`/`Aging Clocks`/`生物学的年齢推定`、`靶点与药物发现`/`Target & Drug Discovery`/`標的・創薬探索`、`重编程与再生`/`Reprogramming & Regeneration`/`リプログラミング・再生`、`基础模型`/`Foundation Models`/`基盤モデル`、`临床与队列`/`Clinical & Cohorts`/`臨床・コホート`、`数据与平台`/`Data & Platforms`/`データ・プラットフォーム`。`ai-longevity/manifest.json` 为唯一可信日期列表（latest、updated_at 用真实 JST 时间、dates 新到旧）。期号日期 = 出刊日（周三）。
+- 更新规则：由每周任务（周三约 10:51 JST）同步，覆盖过去 7 天；够格条目不足 3 条则跳过该周、不凑数。首期（2026-12-30）因圣诞周研究发布稀疏，覆盖近两周（2026-12-17~2026-12-30）并在 window 与专栏说明中明示，此后每周覆盖过去 7 天。去重：与往期各日期文件比对 url/DOI，不重复收录同一研究（预印本转正式发表且有实质新数据时可作进展更新并注明前情）。历史文件不删。
+- **公开版铁律**：与 radar 相同——只写公开事实（是什么、数据、出处、证据标注），绝不出现个人适配分析与私人基础设施细节。三语文件内部绝不混杂语言，来源标注按版本语言写。
 - 外壳行为与主页一致：最近 3 期直接展示、其余收进下拉菜单；语言为点击展开下拉切换（zh / en / ja），选择存 localStorage（站点共享键，与主页一致）；数据失败时回退 jsDelivr。
 
 ## 外壳（index.html）

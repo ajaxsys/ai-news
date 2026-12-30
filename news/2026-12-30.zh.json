@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "edition": 77,
+  "items": [
+    {
+      "title": "Meta AI chief Alexandr Wang 私下称人类愚蠢、AI 将取代工人，录音曝光后道歉",
+      "summary": "纽约时报获得今年夏天私人活动录音，Wang 称 AI 更会赚钱和建企业，科技巨头会掏空社会经济；他 12 月 29 日在 X 道歉，称当时被要求探讨挑衅性情景，与 Meta 公开的赋能工人说法形成反差。",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "source": "Engadget",
+      "category": "实验室"
+    },
+    {
+      "title": "特朗普拒绝签署对华 AI 芯片出口管制法案，但让其在 1 月初无签名生效",
+      "summary": "众议院 331 比 0、参议院一致通过的 Export Controls Modernization Act of 2026 含芯片追踪、国会审查与盟友施压条款；特朗普 12 月 27 日改口称法案误导危险却不否决，预计 1 月 1 日或 2 日生效。",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+      "source": "The Hindu BusinessLine",
+      "category": "实验室"
+    },
+    {
+      "title": "索尼 PlayStation 隐私政策 9 月已允许用个人数据训练 AI，12 月下旬才通知且无明确退出",
+      "summary": "新全球隐私政策 2026 年 9 月 29 日生效，允许用个人信息开发训练 AI 与机器学习模型，用户 12 月 26 日前后才收到通知；收集范围含消息、游戏录像与账户活动，政策未给出 AI 训练专属退出方式。",
+      "url": "https://www.thurrott.com/games/345304/sony-is-now-using-playstation-gamers-data-for-ai-training",
+      "source": "Thurrott",
+      "category": "实验室"
+    },
+    {
+      "title": "蚂蚁 inclusionAI 开源 LLaDA3.0-Live 全双工语音模型：边听边说并把任务委派给 agent",
+      "summary": "7.9B 总参、约 1.3B 激活的中英语音到语音模型 12 月 29 日开源，权重与代码 Apache 2.0；作者自报 Conversational Dynamics 94.3、任务委派 Pass@1 53%，需逾 24GB 显存，仅支持中英。",
+      "url": "https://neuricon.dev/news/1992",
+      "source": "Neuricon",
+      "category": "研究"
+    },
+    {
+      "title": "智元 AGIBOT 发布 NORA 超仿真人形机器人：174 厘米 49 公斤、103 自由度，2027 年商用版",
+      "summary": "NORA 头部 29 自由度、40 余组人工面部肌肉与 30 余种微表情，定位娱乐零售与品牌代言，12 月 29 日在上海发布概念机；价格、续航与首批客户未公布，商用版预计 2027 年。",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "source": "AGIBOT",
+      "category": "实验室"
+    },
+    {
+      "title": "马斯克称 Grok 4.8 仅在 SpaceX、特斯拉与可信伙伴内测，无公开日期",
+      "summary": "预测市场曾给 12 月 29 日发布约 90% 概率，马斯克回复称只是内部 beta；该 1.8 万亿参数 looped 模型无公开 model card、API 定价或独立基准，公众仍只能用 Grok 4.7。",
+      "url": "https://grokmag.com/news/grok-4-8-private-beta/",
+      "source": "GrokMag",
+      "category": "实验室"
+    },
+    {
+      "title": "OpenAI Codex Cloud 上线 iPhone/iPad 应用实时预览：浏览器里试玩，正式安装仍需 Mac",
+      "summary": "ChatGPT Plus、Pro、Business 用户 12 月 28 日起可在 Codex Cloud 描述 iOS 应用并在对话旁预览迭代，无需配置 Xcode；预览不等于安装，构建签名安装仍需 Mac 与 Xcode，暂不支持 Android 与 Apple Watch。",
+      "url": "https://www.gadgets360.com/ai/news/openai-codex-cloud-build-preview-ai-iphone-apps-without-xcode-setup-12525244?from=app",
+      "source": "Gadgets 360",
+      "category": "开发者"
+    },
+    {
+      "title": "FT：OpenAI 第四季度未达内部目标，单季现金消耗 135 亿美元",
+      "summary": "金融时报 12 月 28 日援引知情人士称 OpenAI 年化收入夏季达约 500 亿美元后增速放缓，四季度低于内部目标，最新季度烧钱 135 亿美元，而 2030 年前算力承诺约 6000 亿美元；数字未经公司确认，IPO 目标 2027 年上半年。",
+      "url": "https://dailycapitalwire.com/news/openai-q4-miss-13-5-billion-cash-burn-ai-vendors/",
+      "source": "Daily Capital Wire",
+      "category": "实验室"
+    }
+  ]
+}

@@ -12,7 +12,9 @@
    "ai_role": "从血液蛋白质算出虚弱分数",
    "published": "2026-12-18",
    "url": "https://www.nature.com/articles/s41514-026-00592-2",
-   "source": "npj Aging"
+   "source": "npj Aging",
+   "credibility": 4,
+   "credibility_reason": "同行评审、5.2 万人真实数据、换地区人群验证过；扣分在观察性研究，只能证明相关、不能证明因果。"
   },
   {
    "rank": 2,
@@ -24,7 +26,9 @@
    "ai_role": "从血液蛋白质组合预警痴呆风险",
    "published": "2026-12-21",
    "url": "https://www.nature.com/articles/s41514-026-00510-6",
-   "source": "npj Aging"
+   "source": "npj Aging",
+   "credibility": 4,
+   "credibility_reason": "同行评审、两个独立人群都验证过；扣分在 TBCA 的保护作用只是统计推断，还没有实验确认。"
   },
   {
    "rank": 3,
@@ -36,7 +40,9 @@
    "ai_role": "看脑部扫描估算大脑年龄",
    "published": "2026-12-19",
    "url": "https://www.nature.com/articles/s41467-026-81131-1",
-   "source": "Nature Communications"
+   "source": "Nature Communications",
+   "credibility": 3,
+   "credibility_reason": "同行评审、真人扫描数据；扣分在样本约 1,185 人、横断面比较，且不同医院扫描仪的差异无法完全排除。"
   },
   {
    "rank": 4,
@@ -48,7 +54,9 @@
    "ai_role": "一次扫描估算大脑年龄和老化速度",
    "published": "2026-12-19",
    "url": "https://arxiv.org/abs/2612.32095",
-   "source": "arXiv"
+   "source": "arXiv",
+   "credibility": 2,
+   "credibility_reason": "预印本未经同行评审，代码还没公开，结论依赖「几年内匀速衰老」等假设；加分在用了两组真实数据验证。"
   },
   {
    "rank": 5,
@@ -60,7 +68,9 @@
    "ai_role": "按细胞类型识别衰老细胞",
    "published": "2026-12-21",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1",
-   "source": "bioRxiv"
+   "source": "bioRxiv",
+   "credibility": 2,
+   "credibility_reason": "预印本且纯电脑分析，没有实验确认这些细胞真的衰老了；加分在用了人的肺和脑真实数据。"
   },
   {
    "rank": 6,
@@ -72,7 +82,9 @@
    "ai_role": "检验大脑衰老时钟在晚年准不准",
    "published": "2026-12-21",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774903v1",
-   "source": "bioRxiv"
+   "source": "bioRxiv",
+   "credibility": 3,
+   "credibility_reason": "预印本未经同行评审，但用两个晚年队列重复得到同一结论，且是「泼冷水」的阴性结果，不易炒作；扣分在捐献者大脑的横断面数据。"
   },
   {
    "rank": 7,
@@ -84,7 +96,9 @@
    "ai_role": "让细胞模型跨物种认年龄",
    "published": "2026-12-25",
    "url": "https://arxiv.org/abs/2612.41682",
-   "source": "arXiv"
+   "source": "arXiv",
+   "credibility": 2,
+   "credibility_reason": "预印本、纯方法改进，没有新的生物学发现，效果还依赖特定的参数约束；加分在三种动物 5.8 万个细胞上都验证过。"
   }
  ]
 }

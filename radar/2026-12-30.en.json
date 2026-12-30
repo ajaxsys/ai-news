@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A free, open-source AI assistant that opens apps, clicks, types, browses, handles files and changes settings on Windows, macOS and Linux, reusing an AI already installed on the computer such as Claude Code with no extra setup. Scan a QR code to chat, speak, see the screen and move the mouse from a phone browser, connecting remotely through a built-in Cloudflare tunnel with no account and no server in between.",
+      "title": "OpenFall: open-source desktop assistant you can command by voice from your phone (updated Dec 29, MIT)",
+      "url": "https://github.com/anastoyou/openfall"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A resident local inference scheduler that gives multiple apps on one Mac a shared queue over a permission-restricted Unix socket, managing llama.cpp and MLX model lifecycles with one model runtime at a time. It favours jobs using the already-loaded model while weighing priority and wait time; in the author's synthetic retrieval workloads on an M4 Max it reported about 1.97x the throughput of first-in-first-out and cut model loads from 84 to 40. Streaming partial tokens and job cancellation are not yet supported.",
+      "title": "GPU Pipeline: a shared queue for local models on Apple Silicon, so models reload less often (Show HN, Dec 30)",
+      "url": "https://github.com/allengeer/gpupipeline"
+    },
+    {
+      "outside": true,
+      "source": "GitHub",
+      "summary": "An open-source DIY desk robot with a parts list, 3D prints, wiring guide and Rust software; the electronics cost about $340, built around a Raspberry Pi 5 with a square touchscreen, camera, two motors and a sound board. It holds voice conversations, sees through its camera, remembers chats and timers, and hands jobs to cloud agents such as Grok Bots, with phone notifications over Bluetooth; the model can be Grok, ChatGPT, Claude or an AI on your own computer.",
+      "title": "Outside the core · Clank: a build-it-yourself AI desk robot that talks, sees and delegates to cloud bots (updated Dec 29, Apache-2.0)",
+      "url": "https://github.com/jon-lange/clank-bot"
+    }
+  ]
+}

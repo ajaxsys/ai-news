@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "edition": 77,
+  "items": [
+    {
+      "title": "Meta の AI 責任者 Alexandr Wang、私的な場で人間を愚かと呼び AI が労働者を置き換えると発言　録音公開後に謝罪",
+      "summary": "ニューヨーク・タイムズは今年夏の私的イベントの録音を入手した。Wang は AI の方が金儲けや事業構築に優れ、巨大テック企業が社会と経済を空洞化させると述べていた。12 月 29 日に X で謝罪し、挑発的なシナリオを探るよう求められていたと説明した。労働者を力づけるという Meta の公の主張とは対照的だ。",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "source": "Engadget",
+      "category": "ラボ"
+    },
+    {
+      "title": "トランプ大統領、中国向け AI チップ輸出規制法案への署名を拒否　ただし 1 月初めに署名なしで成立させる",
+      "summary": "下院で 331 対 0、上院で全会一致で可決された Export Controls Modernization Act of 2026 には、チップ追跡、議会審査、同盟国への圧力条項が含まれる。トランプ氏は 12 月 27 日に方針を転換し、法案を誤った危険なものと呼びながら拒否権は使わないと述べたため、1 月 1 日か 2 日に発効する見通しだ。",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
+      "source": "The Hindu BusinessLine",
+      "category": "ラボ"
+    },
+    {
+      "title": "ソニー PlayStation のプライバシーポリシー、9 月から個人データの AI 学習利用を許可　通知は 12 月下旬で明確なオプトアウトなし",
+      "summary": "新しいグローバルプライバシーポリシーは 2026 年 9 月 29 日に発効し、個人情報を AI や機械学習モデルの開発・学習に使うことを許可しているが、ユーザーへの通知は 12 月 26 日前後だった。収集範囲にはメッセージ、ゲームプレイ録画、アカウント活動が含まれ、AI 学習専用のオプトアウトは示されていない。",
+      "url": "https://www.thurrott.com/games/345304/sony-is-now-using-playstation-gamers-data-for-ai-training",
+      "source": "Thurrott",
+      "category": "ラボ"
+    },
+    {
+      "title": "アント inclusionAI、全二重音声モデル LLaDA3.0-Live をオープンソース公開　話しながら聞き、タスクをエージェントへ委任",
+      "summary": "総パラメータ 7.9B、トークン当たり約 1.3B が活性化する中英音声対音声モデルが 12 月 29 日にオープンソース公開され、重みとコードは Apache 2.0。作者報告では Conversational Dynamics 94.3、タスク委任 Pass@1 53%。24GB 超の GPU メモリが必要で、対応言語は中国語と英語のみ。",
+      "url": "https://neuricon.dev/news/1992",
+      "source": "Neuricon",
+      "category": "研究"
+    },
+    {
+      "title": "智元 AGIBOT、超写実ヒューマノイド NORA を発表　174cm・49kg・103 自由度、商用版は 2027 年",
+      "summary": "NORA の頭部には 29 自由度、40 組超の人工顔面筋、30 種超の微表情があり、エンターテインメント、小売、ブランド代行を狙う。コンセプト機は 12 月 29 日に上海で公開された。価格、電池持続時間、初期顧客は未公表で、商用版は 2027 年の見通し。",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "source": "AGIBOT",
+      "category": "ラボ"
+    },
+    {
+      "title": "マスク氏、Grok 4.8 は SpaceX、テスラ、信頼できるパートナー内でのベータのみと説明　一般公開日なし",
+      "summary": "予測市場は 12 月 29 日の公開に約 90% の確率を付けていたが、マスク氏は内部ベータに過ぎないと返信した。1.8 兆パラメータの looped モデルには公開モデルカード、API 価格、独立ベンチマークがなく、一般利用者は依然 Grok 4.7 のみ使える。",
+      "url": "https://grokmag.com/news/grok-4-8-private-beta/",
+      "source": "GrokMag",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI Codex Cloud、iPhone/iPad アプリのライブプレビューをブラウザに追加　正式インストールには依然 Mac が必要",
+      "summary": "ChatGPT Plus、Pro、Business のユーザーは 12 月 28 日から Codex Cloud で iOS アプリを説明し、Xcode を設定せずにチャットの横でプレビューと反復ができる。プレビューはインストールではなく、ビルド、署名、インストールには依然 Mac と Xcode が必要で、Android と Apple Watch のプレビューには対応しない。",
+      "url": "https://www.gadgets360.com/ai/news/openai-codex-cloud-build-preview-ai-iphone-apps-without-xcode-setup-12525244?from=app",
+      "source": "Gadgets 360",
+      "category": "開発者"
+    },
+    {
+      "title": "FT：OpenAI、第 4 四半期に内部目標未達　1 四半期で 135 億ドルの現金消費",
+      "summary": "フィナンシャル・タイムズは 12 月 28 日、事情に詳しい人々の話として、OpenAI の成長は夏に年換算売上高が約 500 億ドルに達した後に鈍化し、第 4 四半期は内部目標を下回り、直近四半期の現金消費は 135 億ドル、2030 年までの計算資源コミットメントは約 6000 億ドルだと報じた。数字は会社未確認で、IPO は 2027 年上半期が目標とされる。",
+      "url": "https://dailycapitalwire.com/news/openai-q4-miss-13-5-billion-cash-burn-ai-vendors/",
+      "source": "Daily Capital Wire",
+      "category": "ラボ"
+    }
+  ]
+}

@@ -12,7 +12,9 @@
    "ai_role": "Computing a frailty score from blood proteins",
    "published": "2026-12-18",
    "url": "https://www.nature.com/articles/s41514-026-00592-2",
-   "source": "npj Aging"
+   "source": "npj Aging",
+   "credibility": 4,
+   "credibility_reason": "Peer-reviewed, real data from 52,000+ people, validated in a separate regional population; marked down because it is observational — correlation, not causation."
   },
   {
    "rank": 2,
@@ -24,7 +26,9 @@
    "ai_role": "Warning of dementia risk from blood protein patterns",
    "published": "2026-12-21",
    "url": "https://www.nature.com/articles/s41514-026-00510-6",
-   "source": "npj Aging"
+   "source": "npj Aging",
+   "credibility": 4,
+   "credibility_reason": "Peer-reviewed and validated in two independent populations; marked down because TBCA's protective role is a statistical inference without experimental confirmation."
   },
   {
    "rank": 3,
@@ -36,7 +40,9 @@
    "ai_role": "Estimating brain age from MRI scans",
    "published": "2026-12-19",
    "url": "https://www.nature.com/articles/s41467-026-81131-1",
-   "source": "Nature Communications"
+   "source": "Nature Communications",
+   "credibility": 3,
+   "credibility_reason": "Peer-reviewed with real human scans; marked down for the modest sample (~1,185 people), cross-sectional design, and scanner differences that cannot be fully ruled out."
   },
   {
    "rank": 4,
@@ -48,7 +54,9 @@
    "ai_role": "Estimating brain age and aging pace from one scan",
    "published": "2026-12-19",
    "url": "https://arxiv.org/abs/2612.32095",
-   "source": "arXiv"
+   "source": "arXiv",
+   "credibility": 2,
+   "credibility_reason": "A preprint without peer review, code not yet public, and conclusions resting on assumptions such as steady aging over a few years; credited for validation on two real datasets."
   },
   {
    "rank": 5,
@@ -60,7 +68,9 @@
    "ai_role": "Identifying senescent cells by cell type",
    "published": "2026-12-21",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1",
-   "source": "bioRxiv"
+   "source": "bioRxiv",
+   "credibility": 2,
+   "credibility_reason": "A preprint and purely computational analysis, with no experiments confirming these cells are truly senescent; credited for using real human lung and brain data."
   },
   {
    "rank": 6,
@@ -72,7 +82,9 @@
    "ai_role": "Auditing whether brain aging clocks work in old age",
    "published": "2026-12-21",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774903v1",
-   "source": "bioRxiv"
+   "source": "bioRxiv",
+   "credibility": 3,
+   "credibility_reason": "A preprint, but the same conclusion repeats across two late-life cohorts and it is a sobering negative result, hard to hype; marked down for cross-sectional donor-brain data."
   },
   {
    "rank": 7,
@@ -84,7 +96,9 @@
    "ai_role": "Adapting cell models to read age across species",
    "published": "2026-12-25",
    "url": "https://arxiv.org/abs/2612.41682",
-   "source": "arXiv"
+   "source": "arXiv",
+   "credibility": 2,
+   "credibility_reason": "A preprint and a pure methods improvement with no new biological finding, and gains depend on specific parameter constraints; credited for testing across 58,000 cells from three species."
   }
  ]
 }

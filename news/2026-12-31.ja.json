@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "edition": 78,
+  "items": [
+    {
+      "title": "Google、Gemini 4 Hydrogen と Carbon のコードがクリスマス期間に盗まれたと確認　FBI が捜査",
+      "summary": "攻撃者は 12 月 24 日から 25 日にかけ、従業員認証情報の脆弱性を悪用して独立したクラウドテスト環境に侵入し、2 つの Gemini モデルのコードを複製した。Google はモデルの改ざんや顧客データへのアクセスは確認していないとし、被害範囲は未確認で、フィナンシャル・タイムズによれば FBI が捜査している。",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/30/WGDTUTXHVBHXDH5A5XRZNQ3I3Y/",
+      "source": "Chosun Biz",
+      "category": "ラボ"
+    },
+    {
+      "title": "アリババ、Qwen-Image-3.5 と Qwen-Audio-4 を同日発表　100 回超の編集でも保真、音声は 2 つのランキングで首位",
+      "summary": "Qwen-Image-3.5 は 100 回を超える編集でも未変更領域がピクセル単位で一致するとし、最大 10 枚の参照画像と透明背景に対応、1K 出力は 1 枚 0.012 ドルで重みは非公開。Qwen-Audio-4 は全二重 Live、138 言語 TTS、153 言語 ASR を含み、Live は 1 分 0.18 元からで、後段学習の一部に自社製真武 810 を使った。",
+      "url": "https://www.aitrove.ai/blog/alibaba-qwen-image-3-5-qwen-audio-4-launch-pricing-2026",
+      "source": "AI Trove",
+      "category": "ラボ"
+    },
+    {
+      "title": "シャオミ、汎用ロボット基盤モデル Xiaomi-Robotics-2 を発表　未知環境で 200 超のタスク、工場で 20 時間連続稼働",
+      "summary": "シャオミによれば、1 組の重みで 200 を超えるオープンタスクをゼロショットで完了し、48 タスクで平均進捗 78.1%、成功率 54.2% を記録、自動車工場では 2 台のロボットが 20 時間で 3294 個の箱を折りたたんだ。オープンソース化と API 提供は予定段階で、重みは未公開。",
+      "url": "https://blocknewsasia.com/article/c01530b7257621b209976230-xiaomi-releases-xiaomi-robotics-2-embodied-model-after-20-hour-factory",
+      "source": "Block News Asia",
+      "category": "ラボ"
+    },
+    {
+      "title": "ByteDance、SeedWorld 1.0 Preview を公開　プログラム可能なワールドモデルは招待制の企業パートナー限定",
+      "summary": "SeedWorld は空間配置、物体の動き、視点、イベントロジックを独立した制御に分け、キーボードとマウス、自然言語、軌跡のドラッグでリアルタイムに操れる。ByteDance は 5 つの公開ベンチマークで従来最高を超えたとするが、公開 API、重み、価格はない。",
+      "url": "https://aifrontierpost.com/articles/bytedance-seedworld-1-0-preview-programmable-world-model-dec29/",
+      "source": "AI Frontier Post",
+      "category": "ラボ"
+    },
+    {
+      "title": "ModelBest、MiniCPM-o 5.5 の重みを公開　35B-A3B の全二重オムニモーダルモデルを Apache-2.0 で",
+      "summary": "OpenBMB と ModelBest は 12 月 29 日に MiniCPM-o 5.5 の重みとコードを公開した。総パラメータ 35B、活性化約 3B で、聞きながら見て、話し、推論し、ツールを呼べる。BF16 は約 72GB、GGUF/GPTQ/AWQ 量子化版もあり、スコアは開発側の自己申告。",
+      "url": "https://explainx.ai/blog/minicpm-o-5-5-open-weights-full-duplex-omni-agent-35b-a3b-apache-december-2026",
+      "source": "explainx.ai",
+      "category": "開発者"
+    },
+    {
+      "title": "XPeng の何小鵬氏、人型ロボットは 3〜4 年で自動車の利益を超えると発言　IRON は 2027 年 1 月に量産開始",
+      "summary": "何小鵬氏は TechCrunch に、人型ロボットが XPeng の第 3 の成長エンジンになり、自動車技術の 75% を再利用でき、まず企業顧客を狙い、2027 年第 1 四半期に 30〜40 言語のオフライン対応を計画していると語った。ロボットのハードウェアは車より難しく、納入は量産直後には進まない。",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "category": "ラボ"
+    },
+    {
+      "title": "Artificial Analysis：12 月の 3 研究所のモデルが知能と速度のパレートフロンティアをほぼ独占",
+      "summary": "Artificial Analysis によれば、知能対タスク所要時間のフロンティアはほぼすべて Anthropic、OpenAI、Google の 12 月発表モデルで占められている。遅くて賢い側では Opus 5.6 が指数 65 で 1 タスク約 27 分、速い側では GPT-6 Luna が約 29 秒で終える。",
+      "url": "https://cryptobriefing.com/anthropic-openai-google-ai-frontier-december/",
+      "source": "Crypto Briefing",
+      "category": "研究"
+    },
+    {
+      "title": "Cursor 公式 plugins リポジトリが GitHub 日次ランキング首位　500 超の連携でエージェントが外部システムに直接接続",
+      "summary": "cursor/plugins は plugin.json マニフェストでプラグイン仕様を統一し、Gmail、GitHub、Salesforce、Slack など 500 を超える連携を収録する。12 月 30 日に約 2631 スター増え、累計は 3 万 1000 を超えた。",
+      "url": "https://reveneau.com/ainews/cursor-plugins-500-integrations-30186-stars",
+      "source": "Reveneau",
+      "category": "開発者"
+    }
+  ]
+}

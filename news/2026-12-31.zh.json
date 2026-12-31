@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "edition": 78,
+  "items": [
+    {
+      "title": "Google 确认 Gemini 4 Hydrogen 与 Carbon 代码圣诞期间被盗，FBI 介入调查",
+      "summary": "攻击者 12 月 24 至 25 日利用员工凭证漏洞进入独立云测试环境，复制两款 Gemini 模型代码；Google 称未发现模型篡改或客户数据被访问，被盗范围仍未确认，金融时报称 FBI 正在调查。",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/30/WGDTUTXHVBHXDH5A5XRZNQ3I3Y/",
+      "source": "Chosun Biz",
+      "category": "实验室"
+    },
+    {
+      "title": "阿里同日发布 Qwen-Image-3.5 与 Qwen-Audio-4：百轮编辑保真、语音双榜第一",
+      "summary": "Qwen-Image-3.5 称 100 轮以上编辑未改区域像素级一致、支持 10 张参考图与透明背景，1K 输出每张 0.012 美元且不开放权重；Qwen-Audio-4 含全双工 Live、138 语言 TTS 与 153 语言 ASR，Live 每分钟 0.18 元起，部分后训练用自研真武 810。",
+      "url": "https://www.aitrove.ai/blog/alibaba-qwen-image-3-5-qwen-audio-4-launch-pricing-2026",
+      "source": "AI Trove",
+      "category": "实验室"
+    },
+    {
+      "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型：未见场景 200 余任务、工厂连跑 20 小时",
+      "summary": "小米称一套权重零样本完成 200 余开放任务，48 任务平均进度 78.1%、成功率 54.2%，两台机器人在汽车工厂 20 小时折叠 3294 个周转箱；计划近期开源并提供 API，权重尚未放出。",
+      "url": "https://blocknewsasia.com/article/c01530b7257621b209976230-xiaomi-releases-xiaomi-robotics-2-embodied-model-after-20-hour-factory",
+      "source": "Block News Asia",
+      "category": "实验室"
+    },
+    {
+      "title": "字节 SeedWorld 1.0 Preview 上线：可编程世界模型仅邀企业伙伴",
+      "summary": "SeedWorld 把空间布局、物体运动、视角与事件逻辑拆成独立控制，可用键鼠、自然语言或拖拽轨迹实时操控；字节称五项公开基准均超此前最佳，但无公开 API、权重与价格。",
+      "url": "https://aifrontierpost.com/articles/bytedance-seedworld-1-0-preview-programmable-world-model-dec29/",
+      "source": "AI Frontier Post",
+      "category": "实验室"
+    },
+    {
+      "title": "面壁 MiniCPM-o 5.5 开源权重：35B-A3B 全双工全模态 Apache-2.0",
+      "summary": "OpenBMB 与面壁智能 12 月 29 日放出 MiniCPM-o 5.5 权重与代码，35B 总参约 3B 激活，边听边看边说边推理并调用工具；BF16 约 72GB，另有 GGUF/GPTQ/AWQ 量化版，分数为团队自报。",
+      "url": "https://explainx.ai/blog/minicpm-o-5-5-open-weights-full-duplex-omni-agent-35b-a3b-apache-december-2026",
+      "source": "explainx.ai",
+      "category": "开发者"
+    },
+    {
+      "title": "何小鹏称小鹏人形机器人三四年内利润将超汽车，IRON 2027 年 1 月量产",
+      "summary": "何小鹏接受 TechCrunch 采访称人形机器人将成第三增长极，75% 汽车技术可复用，先做企业客户并计划 2027 年一季度支持 30 至 40 种离线语言；机器人硬件比汽车复杂，交付不会紧随量产。",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "category": "实验室"
+    },
+    {
+      "title": "Artificial Analysis：12 月三家实验室几乎包揽智能-速度帕累托前沿",
+      "summary": "Artificial Analysis 称智能对单任务耗时前沿几乎全为 Anthropic、OpenAI 与 Google 12 月发布的模型；慢而强一端 Opus 5.6 指数 65 约 27 分钟一任务，快一端 GPT-6 Luna 约 29 秒。",
+      "url": "https://cryptobriefing.com/anthropic-openai-google-ai-frontier-december/",
+      "source": "Crypto Briefing",
+      "category": "研究"
+    },
+    {
+      "title": "Cursor 官方 plugins 仓库登 GitHub 日榜：500 余集成让 agent 直连外部系统",
+      "summary": "cursor/plugins 以 plugin.json 清单统一插件规范，目录含 Gmail、GitHub、Salesforce、Slack 等 500 余集成，12 月 30 日单日增星约 2631、总星逾 3.1 万。",
+      "url": "https://reveneau.com/ainews/cursor-plugins-500-integrations-30186-stars",
+      "source": "Reveneau",
+      "category": "开发者"
+    }
+  ]
+}

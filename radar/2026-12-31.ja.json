@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "macOS、Windows、Linux（Wayland）向けのネイティブなリモートデスクトップホストで、サイズは約 0.5 MB。アカウントも第三者の中継サーバーも不要で、Tailscale や LAN 経由でピアツーピア接続し、リンクを開くか QR コードを読み取るだけで任意のブラウザから画面確認と操作ができます。最大 120 fps のハードウェア HEVC に対応し、ディスプレイのない Mac でも仮想ディスプレイを作成でき、遠隔ロック解除、クリップボード、ファイルのドラッグ＆ドロップにも対応。agent 向けの CLI とスキルファイルも用意され、v2.5.1 では Maxxing モードでの HDR10 自動交渉が追加されました。",
+      "title": "TailRemote v2.5.1：0.5 MB のリモートデスクトップホスト、Tailscale 経由でブラウザから操作（12月26日公開、AGPL-3.0）",
+      "url": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "オープンソースのデスクトップ agent 基盤で、作業を二層に分けます。前面の MiniCPM-o 5.5 が聞く・見る・話すを継続し、いつでも割り込んで指示を変更できる一方、背面のモデルが調べものや複数ステップの作業を担い、ACP 経由で手元の Codex や Claude Code などの CLI agent を指揮します。変更は個別の Git worktree に隔離することも可能です。12月30日の更新では、音声で Mac を操作する LivePilot と、Apple Silicon の Mac への MiniCPM-o 5.5 Q4_K_M のワンクリックローカル導入（統合メモリ 32 GB 推奨、ダウンロード約 23 GiB）が追加されました。",
+      "title": "CPM-o Desktop：前面では全二重の音声対話を続け、背面で Codex や Claude Code に作業を委任（12月30日更新、Apache-2.0）",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "Debian のマシンを一つの agent として提示する実験的プロジェクトです。他の agent は A2A で作業を委任したり、A2C で許可されたツールを呼び出したりでき、どの操作を開放するかはデバイスの所有者が決めます。外部の呼び出し元ごとに登録、ワークスペース、タスクへのアクセス権が分かれ、署名付きポリシーが利用可能な操作を制限します。モデルなしでも直接ツールは動作し、推論が必要な場合はリモートの提供元やローカルビルドを接続します。まだ実験段階で、ローカルで起動したプログラムは同一のサービスアカウントを共有するため、信頼できるコードだけを実行すべきです。",
+      "title": "Useless OS：Debian のコンピューター一台を丸ごと agent にし、他の agent から作業を委任できる（12月30日に Hacker News 掲載、非商用ライセンス）",
+      "url": "https://github.com/rpgeeganage/useless_os"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A native remote desktop host for macOS, Windows and Linux (Wayland) of about 0.5 MB, with no account and no third-party relay: media travels peer to peer over Tailscale or a LAN, and any browser can view and control the machine by opening a link or scanning a QR code, at up to 120 fps hardware HEVC. It can create virtual displays on headless Macs, supports remote unlock, clipboard and drag-and-drop files, and ships a CLI and skill file for agents; v2.5.1 adds automatic HDR10 negotiation in Maxxing mode.",
+      "title": "TailRemote v2.5.1: a 0.5 MB remote desktop host you open in a browser over Tailscale (released Dec 26, AGPL-3.0)",
+      "url": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source desktop agent harness split in two layers: MiniCPM-o 5.5 in front keeps listening, watching and speaking, so you can interrupt or change instructions at any time, while a background model handles lookups and multi-step work and directs local CLI agents such as Codex and Claude Code over ACP, with changes optionally isolated in a separate Git worktree. The Dec 30 update adds LivePilot voice control of a Mac and one-click local setup of MiniCPM-o 5.5 Q4_K_M on Apple Silicon Macs (32 GB of unified memory recommended, about a 23 GiB download).",
+      "title": "CPM-o Desktop: full-duplex voice in front, Codex and Claude Code working behind it (updated Dec 30, Apache-2.0)",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An experimental project that presents a Debian machine as an agent: other agents can delegate tasks to it over A2A or call its permitted tools over A2C, and the device owner decides which actions are allowed. Each external caller gets its own enrolment, workspace and task access, a signed policy limits the available actions, and direct tools work without a model, with reasoning added through a remote provider or a local build. It is still experimental, and locally launched programs share one service account, so only trusted code should run.",
+      "title": "Useless OS: turn a whole Debian computer into an agent other agents can delegate to (Show HN, Dec 30, non-commercial licence)",
+      "url": "https://github.com/rpgeeganage/useless_os"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "为 macOS、Windows 与 Linux（Wayland）准备的原生远程桌面主机，体积约 0.5 MB，无需账号与第三方中继：经 Tailscale 或局域网点对点传输，任意浏览器打开链接或扫码即可查看与操作，最高 120 fps 硬件 HEVC。无显示器的 Mac 也能生成虚拟屏，还支持远程解锁、剪贴板与文件拖放，并提供命令行与技能文件供 agent 调用；v2.5.1 新增 Maxxing 模式下自动协商 HDR10。",
+      "title": "TailRemote v2.5.1：0.5 MB 的远程桌面主机，经 Tailscale 在浏览器里接管电脑（12 月 26 日发布，AGPL-3.0）",
+      "url": "https://github.com/LewisOrton/tailremote"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源桌面 agent 框架，把工作分成两层：前台的 MiniCPM-o 5.5 持续听、看、说，可以随时插话改指令；后台模型负责查资料、多步操作，并经 ACP 指挥本机的 Codex、Claude Code 等命令行 agent，改动可隔离在单独的 Git worktree 里。12 月 30 日新增 LivePilot 语音操作 Mac，以及在 Apple Silicon Mac 上一键本地部署 MiniCPM-o 5.5 Q4_K_M（建议 32 GB 统一内存，下载约 23 GiB）。",
+      "title": "CPM-o Desktop：前台全双工语音不中断，后台派活给 Codex 与 Claude Code（12 月 30 日更新，Apache-2.0）",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "实验性项目，把一台 Debian 机器呈现为一个 agent：其他 agent 可经 A2A 向它委派任务，或经 A2C 调用它被允许的工具，设备主人决定开放哪些动作。每个外部调用方有独立的登记、工作区与任务访问权，签名策略限制可用动作；无模型时直接工具也能运行，需要推理时再接远程服务商或本地构建。项目尚在实验阶段，本地程序共享同一服务账号，只应运行可信代码。",
+      "title": "Useless OS：把一台 Debian 电脑整个变成 agent，别的 agent 可向它派活（12 月 30 日登 Hacker News，非商业许可）",
+      "url": "https://github.com/rpgeeganage/useless_os"
+    }
+  ]
+}

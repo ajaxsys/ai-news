@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "edition": 78,
+  "items": [
+    {
+      "title": "Google Confirms Gemini 4 Hydrogen and Carbon Code Was Stolen Over Christmas, FBI Investigating",
+      "summary": "An attacker exploited an employee-credential flaw on December 24-25 to enter a standalone cloud testing environment and copy code from two Gemini models. Google says it found no model tampering or customer-data access, the scope remains unconfirmed, and the Financial Times reports the FBI is investigating.",
+      "url": "https://biz.chosun.com/en/en-it/2026/12/30/WGDTUTXHVBHXDH5A5XRZNQ3I3Y/",
+      "source": "Chosun Biz",
+      "category": "Labs"
+    },
+    {
+      "title": "Alibaba Ships Qwen-Image-3.5 and Qwen-Audio-4 the Same Day: 100-Round Edit Fidelity and Two Voice Boards Topped",
+      "summary": "Qwen-Image-3.5 claims pixel-identical untouched regions through 100+ edits, up to 10 reference images and transparency, at $0.012 per 1K image with no open weights. Qwen-Audio-4 brings full-duplex Live, 138-language TTS and 153-language ASR, Live from 0.18 yuan per minute, with part of post-training on Alibaba's Zhenwu 810 chip.",
+      "url": "https://www.aitrove.ai/blog/alibaba-qwen-image-3-5-qwen-audio-4-launch-pricing-2026",
+      "source": "AI Trove",
+      "category": "Labs"
+    },
+    {
+      "title": "Xiaomi Unveils Xiaomi-Robotics-2 Robot Foundation Model: 200+ Tasks in Unseen Scenes and a 20-Hour Factory Run",
+      "summary": "Xiaomi says one weight set completed 200+ open tasks zero-shot, with 78.1% average progress and 54.2% success across 48 tasks, while two robots folded 3,294 bins over 20 hours at its EV factory. Open-sourcing and an API are planned; weights are not out yet.",
+      "url": "https://blocknewsasia.com/article/c01530b7257621b209976230-xiaomi-releases-xiaomi-robotics-2-embodied-model-after-20-hour-factory",
+      "source": "Block News Asia",
+      "category": "Labs"
+    },
+    {
+      "title": "ByteDance Launches SeedWorld 1.0 Preview: a Programmable World Model for Invited Enterprise Partners Only",
+      "summary": "SeedWorld splits spatial layout, object motion, camera viewpoint and event logic into separate controls steerable by keyboard and mouse, natural language or dragged paths. ByteDance says it beat prior bests on five public benchmarks, but there is no public API, weights or price.",
+      "url": "https://aifrontierpost.com/articles/bytedance-seedworld-1-0-preview-programmable-world-model-dec29/",
+      "source": "AI Frontier Post",
+      "category": "Labs"
+    },
+    {
+      "title": "ModelBest Open-Sources MiniCPM-o 5.5 Weights: a 35B-A3B Full-Duplex Omni Model Under Apache-2.0",
+      "summary": "OpenBMB and ModelBest released MiniCPM-o 5.5 weights and code on December 29: 35B total parameters with about 3B active, listening, watching, speaking, reasoning and calling tools at once. BF16 is about 72GB with GGUF/GPTQ/AWQ builds; scores are vendor-reported.",
+      "url": "https://explainx.ai/blog/minicpm-o-5-5-open-weights-full-duplex-omni-agent-35b-a3b-apache-december-2026",
+      "source": "explainx.ai",
+      "category": "Developers"
+    },
+    {
+      "title": "XPeng CEO Says Humanoid Robots Will Out-Earn Cars Within Three to Four Years, IRON Mass Production Starts January 2027",
+      "summary": "He Xiaopeng told TechCrunch humanoid robots will become XPeng's third growth driver, reusing 75% of its car technology, targeting business customers first with 30-40 offline languages planned for Q1 2027. Robot hardware is harder than cars, so deliveries will not follow mass production quickly.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "category": "Labs"
+    },
+    {
+      "title": "Artificial Analysis: Three Labs' December Models Nearly Sweep the Intelligence-Speed Pareto Frontier",
+      "summary": "Artificial Analysis says the intelligence-versus-time-per-task frontier is nearly all December releases from Anthropic, OpenAI and Google. At the slow, smart end Opus 5.6 scores 65 at about 27 minutes per task; at the fast end GPT-6 Luna finishes in about 29 seconds.",
+      "url": "https://cryptobriefing.com/anthropic-openai-google-ai-frontier-december/",
+      "source": "Crypto Briefing",
+      "category": "Research"
+    },
+    {
+      "title": "Cursor's Official plugins Repo Tops GitHub's Daily Chart: 500+ Integrations Let Agents Reach External Systems Directly",
+      "summary": "cursor/plugins unifies the plugin spec around plugin.json manifests, with a catalog of 500+ integrations including Gmail, GitHub, Salesforce and Slack. It gained about 2,631 stars on December 30, passing 31,000 total.",
+      "url": "https://reveneau.com/ainews/cursor-plugins-500-integrations-30186-stars",
+      "source": "Reveneau",
+      "category": "Developers"
+    }
+  ]
+}

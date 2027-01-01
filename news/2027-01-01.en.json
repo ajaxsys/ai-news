@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "edition": 79,
+  "items": [
+    {
+      "title": "Musk Names the Next Model Grok 5 and Opens a Beta to Select Outside Users, No Public Date",
+      "summary": "Musk said on X on December 31 that the new model beats every publicly released frontier model on some real Tesla and SpaceX engineering benchmarks, hence the name Grok 5, and that a beta is open to select users for feedback. No scores, price, API or public date were given, and xAI has not confirmed its relation to the earlier Grok 4.8.",
+      "url": "https://technewslist.com/en/article/musk-grok-5-beta-select-users-2026-12-31-night",
+      "source": "Tech News List",
+      "category": "Labs"
+    },
+    {
+      "title": "Anthropic Says It Foiled Intrusion Attempts Around the Time of Google's Code Theft, Will Step Up Security in January",
+      "summary": "Reuters, citing a person familiar with the matter, says Anthropic detected and foiled intrusion attempts similar to the incident Google disclosed, with no sign that source code, customer or employee data, models or weights were affected. Amodei then said luck played a part, that top technical staff have been moved to security over recent months with more coming in January, and backed legislation tying R&D compute to security milestones.",
+      "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631",
+      "source": "Channel News Asia",
+      "category": "Labs"
+    },
+    {
+      "title": "South Korea Approves a Frontier AI Plan Worth at Least 9 Trillion Won, Private-Led Company to Launch in July 2027",
+      "summary": "A South Korean ministerial meeting on December 30 approved the frontier AI plan: the government puts in 4.645 trillion won in 2027 and private consortia must match or exceed it, for at least 9.29 trillion won combined. Bidders must show how they will secure and run 10,000 Nvidia Vera Rubin GPUs and develop models of at least 2 trillion parameters from 2027; the government will lend 2,000 Vera Rubin GPUs first, applications close at the end of March, and the company launch is set for July.",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+      "source": "The Korea Times",
+      "category": "Labs"
+    },
+    {
+      "title": "China Telecom Open-Sources Xing4.1-Flash: a 285B MoE Trained Entirely on 8,192 Ascend 910C Chips",
+      "summary": "China Telecom's XingChen AGI Lab open-sourced Xing4.1-Flash on December 30: 285B total parameters with 17B active per token, a native 1-million-token context, under Apache-2.0. The company says it was trained on 8,192 Huawei Ascend 910C chips with MindSpore and designed around Ascend's characteristics; Artificial Analysis scores it 33 on its Intelligence Index, and there is no public API.",
+      "url": "https://www.ithome.com/1/050/221.htm",
+      "source": "IT之家",
+      "category": "Developers"
+    },
+    {
+      "title": "New York's RAISE Act Takes Effect January 1: Frontier Developers Must Register, Publish Safety Frameworks and Report Incidents Within 72 Hours",
+      "summary": "New York's RAISE Act took effect on January 1, 2027, covering developers of frontier models trained with more than 10^26 operations. Large developers with over $500 million in revenue must register with a new office in the Department of Financial Services and publish a safety framework; all frontier developers must report critical safety incidents within 72 hours. Penalties run up to $1 million to $3 million, with no private right of action.",
+      "url": "https://aivio.news/news/new-york-raise-act-takes-effect-frontier-ai-developers/",
+      "source": "AIVIO News",
+      "category": "Labs"
+    },
+    {
+      "title": "Telegram's TinyASR Switches to Apache-2.0: Roughly 35MB Language Packs Can Now Ship in Closed-Source Apps",
+      "summary": "Telegram's on-device speech recognizer TinyASR moved its code, quantized models and float32 checkpoints from GPL-3.0 to Apache-2.0 on December 29, so closed-source paid apps can bundle it too. Its 38 language packs of about 30-38 MiB cover 75 languages and script variants and run locally on phones, desktops and in browsers; it topped Hugging Face's trending list, though the old crates.io release metadata still says GPL.",
+      "url": "https://radixical.com/telegram-tinyasr-apache-license",
+      "source": "Radixical",
+      "category": "Developers"
+    },
+    {
+      "title": "1X Starts Delivering the NEO Home Humanoid: First Units Only to Team Friends and Family, Remote Operation Dropped",
+      "summary": "1X's December 29 year-end letter confirms NEO deliveries have begun, but the first units go only to pre-order holders among team friends and family in the San Francisco Bay Area; developers follow in 2027 and ordinary households have no date. The company also removed Expert Mode, its human remote operation, from the core product, leaving a compact world model on the onboard Nvidia Thor to act autonomously. Price is $20,000 or $499 a month.",
+      "url": "http://aifrontierpost.com/articles/1x-neo-first-deliveries-friends-family-expert-mode-dropped-dec29/",
+      "source": "AI Frontier Post",
+      "category": "Labs"
+    },
+    {
+      "title": "CMU's Latent Space Programming: an LLM Writes Code to Edit a Generative Model's Internal States, Physics Score Up From 39.8% to 64.9%",
+      "summary": "Carnegie Mellon researchers proposed Latent Space Programming, a training-free method where a frontier LLM writes code that edits a frozen generative model's internal states during generation. The team reports open-weight MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified image-to-video and reaching 72.2% on video-to-video, but the baselines used different methods, compute is undisclosed, and no paper or code is out yet.",
+      "url": "https://metaailabs.com/cmus-latent-space-programming-lifts-minimax-h3-to-64-9-on-physics-iq/",
+      "source": "Meta AI Labs",
+      "category": "Research"
+    }
+  ]
+}

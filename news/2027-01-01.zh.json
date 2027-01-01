@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "edition": 79,
+  "items": [
+    {
+      "title": "马斯克把下一代模型定名 Grok 5 并向部分外部用户开放 beta，无公开日期",
+      "summary": "马斯克 12 月 31 日在 X 称新模型在特斯拉与 SpaceX 部分真实工程基准上超过所有已公开发布的前沿模型，因此定名 Grok 5，已向部分用户开放 beta 收集反馈；无分数、价格、API 与公开发布日期，xAI 未确认它与此前 Grok 4.8 的关系。",
+      "url": "https://technewslist.com/en/article/musk-grok-5-beta-select-users-2026-12-31-night",
+      "source": "Tech News List",
+      "category": "实验室"
+    },
+    {
+      "title": "Anthropic 称挡下与 Google 代码被盗同期的入侵尝试，1 月再加码安全",
+      "summary": "路透引知情人士称 Anthropic 检测并挫败了与 Google 公开事件类似的入侵尝试，无迹象显示源码、客户与员工数据、模型或权重受影响；Amodei 随后称躲过攻击有运气成分，过去数月已把顶尖技术人员调往安全、1 月继续加码，并支持把研发算力与安全里程碑挂钩的立法。",
+      "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631",
+      "source": "Channel News Asia",
+      "category": "实验室"
+    },
+    {
+      "title": "韩国批准官民合计至少 9 万亿韩元前沿 AI 计划，2027 年 7 月成立民间主导公司",
+      "summary": "韩国 12 月 30 日部长会议批准前沿 AI 推进计划：政府 2027 年投入 4.645 万亿韩元、民间财团须等额或超额匹配，合计至少 9.29 万亿韩元；投标方须提出获取并运营 1 万块英伟达 Vera Rubin GPU 的方案并从 2027 年开发至少 2 万亿参数模型，政府先借出 2000 块 Vera Rubin，申请至 3 月底、7 月宣布公司成立。",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+      "source": "The Korea Times",
+      "category": "实验室"
+    },
+    {
+      "title": "中国电信开源 Xing4.1-Flash：285B MoE 全程用 8192 张昇腾 910C 训练",
+      "summary": "中国电信星辰 AGI 实验室 12 月 30 日开源 Xing4.1-Flash，285B 总参、每 token 激活 17B，原生 100 万 token 上下文，Apache-2.0；官方称用 8192 张华为昇腾 910C 与 MindSpore 训练并按昇腾特性设计架构，Artificial Analysis 智能指数 33，无公开 API。",
+      "url": "https://www.ithome.com/1/050/221.htm",
+      "source": "IT之家",
+      "category": "开发者"
+    },
+    {
+      "title": "纽约 RAISE 法 1 月 1 日生效：前沿开发者须登记、公开安全框架、72 小时报事故",
+      "summary": "纽约 RAISE 法 2027 年 1 月 1 日生效，覆盖训练算力超 10^26 次运算的前沿模型开发者：年营收超 5 亿美元的大型开发者须向金融服务厅新设办公室登记并公开安全框架，全体前沿开发者须在 72 小时内报告重大安全事故，违规罚款最高 100 万至 300 万美元，无私人诉权。",
+      "url": "https://aivio.news/news/new-york-raise-act-takes-effect-frontier-ai-developers/",
+      "source": "AIVIO News",
+      "category": "实验室"
+    },
+    {
+      "title": "Telegram TinyASR 改 Apache-2.0：约 35MB 语言包可进闭源应用",
+      "summary": "Telegram 的端侧语音识别 TinyASR 12 月 29 日把代码、量化模型与 float32 检查点从 GPL-3.0 改为 Apache-2.0，闭源付费应用也可打包分发；38 个约 30 至 38MiB 语言包覆盖 75 种语言与文字变体，可在手机、桌面与浏览器本地运行，曾登 Hugging Face 趋势榜首，crates.io 旧版元数据仍标 GPL。",
+      "url": "https://radixical.com/telegram-tinyasr-apache-license",
+      "source": "Radixical",
+      "category": "开发者"
+    },
+    {
+      "title": "1X 开始交付家用人形机器人 NEO：首批只给团队亲友，并砍掉真人远程操控",
+      "summary": "1X 12 月 29 日年终信确认 NEO 已开始交付，但首批仅限旧金山湾区团队亲友中的预订者，开发者 2027 年跟进、普通家庭无日期；公司同时把真人远程操控的 Expert Mode 移出核心产品，改由机载英伟达 Thor 上的紧凑世界模型自主执行，售价 2 万美元或月付 499 美元。",
+      "url": "http://aifrontierpost.com/articles/1x-neo-first-deliveries-friends-family-expert-mode-dropped-dec29/",
+      "source": "AI Frontier Post",
+      "category": "实验室"
+    },
+    {
+      "title": "CMU Latent Space Programming：让大模型写代码改生成模型内部状态，物理分 39.8% 升至 64.9%",
+      "summary": "卡内基梅隆大学提出免训练的 Latent Space Programming，由前沿大模型写代码在生成过程中修改冻结生成模型的内部状态；团队自报开源权重 MiniMax-H3 在 Physics-IQ Verified 图生视频从 39.8% 升至 64.9%、视频生视频达 72.2%，但对照方法不同、算力未披露，论文与代码尚未公开。",
+      "url": "https://metaailabs.com/cmus-latent-space-programming-lifts-minimax-h3-to-64-9-on-physics-iq/",
+      "source": "Meta AI Labs",
+      "category": "研究"
+    }
+  ]
+}

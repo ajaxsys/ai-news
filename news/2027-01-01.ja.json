@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "edition": 79,
+  "items": [
+    {
+      "title": "マスク氏、次期モデルを Grok 5 と命名し一部の外部ユーザーにベータ開放　公開日は未定",
+      "summary": "マスク氏は 12 月 31 日、X で新モデルが Tesla と SpaceX の一部の実務エンジニアリングベンチマークで公開済みの全フロンティアモデルを上回るとし、Grok 5 と命名して一部のユーザーにベータを開放したと発表した。スコア、価格、API、公開日は示されず、従来の Grok 4.8 との関係も xAI は確認していない。",
+      "url": "https://technewslist.com/en/article/musk-grok-5-beta-select-users-2026-12-31-night",
+      "source": "Tech News List",
+      "category": "ラボ"
+    },
+    {
+      "title": "Anthropic、Google のコード盗難と同時期の侵入試行を阻止したと発表　1 月にセキュリティを強化",
+      "summary": "ロイターは関係者の話として、Anthropic が Google の公表した事件に似た侵入試行を検知して阻止し、ソースコード、顧客・従業員データ、モデル、重みに影響した形跡はないと報じた。Amodei 氏はその後、運の要素もあったとし、ここ数か月で優秀な技術者をセキュリティへ移し 1 月にさらに強化すると述べ、研究開発の計算資源を安全基準と結びつける法制を支持した。",
+      "url": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631",
+      "source": "Channel News Asia",
+      "category": "ラボ"
+    },
+    {
+      "title": "韓国、官民合計 9 兆ウォン超のフロンティア AI 計画を承認　2027 年 7 月に民間主導会社を設立",
+      "summary": "韓国は 12 月 30 日の閣僚会議でフロンティア AI 推進計画を承認した。政府が 2027 年に 4.645 兆ウォンを投じ、民間コンソーシアムが同額以上を負担して合計 9.29 兆ウォン以上となる。応募側は NVIDIA Vera Rubin GPU 1 万基の確保・運用計画と、2027 年から 2 兆パラメータ以上のモデル開発を示す必要があり、政府はまず Vera Rubin 2000 基を貸し出す。申請は 3 月末まで、会社設立の発表は 7 月の予定。",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+      "source": "The Korea Times",
+      "category": "ラボ"
+    },
+    {
+      "title": "中国電信、Xing4.1-Flash を公開　285B MoE を Ascend 910C 8192 枚で学習",
+      "summary": "中国電信の星辰 AGI ラボは 12 月 30 日に Xing4.1-Flash を公開した。総パラメータ 285B、トークンあたり活性化 17B、ネイティブ 100 万トークンコンテキストで、ライセンスは Apache-2.0。同社によれば Huawei Ascend 910C を 8192 枚と MindSpore で学習し、Ascend の特性に合わせて設計した。Artificial Analysis の知能指数は 33 で、公開 API はない。",
+      "url": "https://www.ithome.com/1/050/221.htm",
+      "source": "IT之家",
+      "category": "開発者"
+    },
+    {
+      "title": "ニューヨーク州 RAISE 法が 1 月 1 日施行　フロンティア開発者は登録、安全枠組み公開、72 時間以内の事故報告が義務",
+      "summary": "ニューヨーク州の RAISE 法は 2027 年 1 月 1 日に施行され、10^26 回を超える演算で学習したフロンティアモデルの開発者が対象となった。売上 5 億ドル超の大規模開発者は金融サービス局の新設部署に登録し安全枠組みを公開しなければならず、全フロンティア開発者は重大な安全事故を 72 時間以内に報告する義務がある。罰金は最大 100 万から 300 万ドルで、私人訴権はない。",
+      "url": "https://aivio.news/news/new-york-raise-act-takes-effect-frontier-ai-developers/",
+      "source": "AIVIO News",
+      "category": "ラボ"
+    },
+    {
+      "title": "Telegram の TinyASR、Apache-2.0 に変更　約 35MB の言語パックをクローズドソースアプリにも組み込み可能",
+      "summary": "Telegram の端末内音声認識 TinyASR は 12 月 29 日、コード、量子化モデル、float32 チェックポイントを GPL-3.0 から Apache-2.0 に変更し、クローズドソースの有料アプリにも組み込めるようになった。約 30〜38MiB の言語パック 38 個で 75 言語と文字体系をカバーし、スマホ、デスクトップ、ブラウザでローカル実行できる。Hugging Face のトレンド首位にもなったが、crates.io の旧版メタデータはまだ GPL のままである。",
+      "url": "https://radixical.com/telegram-tinyasr-apache-license",
+      "source": "Radixical",
+      "category": "開発者"
+    },
+    {
+      "title": "1X、家庭用人型ロボット NEO の納入開始　初回はチームの親族・友人のみ、遠隔操作は廃止",
+      "summary": "1X は 12 月 29 日の年末レターで NEO の納入開始を確認したが、初回はサンフランシスコ・ベイエリアのチームの親族・友人の予約者のみで、開発者は 2027 年、一般家庭向けの日程は未定。同社は人による遠隔操作 Expert Mode を中核製品から外し、搭載 NVIDIA Thor 上のコンパクトなワールドモデルによる自律実行に切り替えた。価格は 2 万ドル、または月額 499 ドル。",
+      "url": "http://aifrontierpost.com/articles/1x-neo-first-deliveries-friends-family-expert-mode-dropped-dec29/",
+      "source": "AI Frontier Post",
+      "category": "ラボ"
+    },
+    {
+      "title": "CMU の Latent Space Programming：大規模モデルがコードを書いて生成モデルの内部状態を編集、物理スコアが 39.8% から 64.9% へ",
+      "summary": "カーネギーメロン大学は、学習不要の Latent Space Programming を提案した。フロンティア大規模モデルがコードを書き、生成中に凍結した生成モデルの内部状態を編集する手法である。チームの自己申告では、オープンウェイトの MiniMax-H3 が Physics-IQ Verified の画像から動画で 39.8% から 64.9% へ、動画から動画で 72.2% に達したが、比較手法が異なり計算量は未開示で、論文とコードも未公開である。",
+      "url": "https://metaailabs.com/cmus-latent-space-programming-lifts-minimax-h3-to-64-9-on-physics-iq/",
+      "source": "Meta AI Labs",
+      "category": "研究"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "outside": false,
+      "source": "Arcee AI",
+      "summary": "A native desktop app from Arcee that runs several coding agents in parallel in isolated Git worktrees, working independently or delegating to and coordinating with each other. Models can be switched within a session or assigned per subagent, using existing ChatGPT and Grok subscriptions, Arcee's inference service, or compatible self-hosted models. Questions and approval requests from all projects land in one Inbox, and a paired phone can answer them away from the desk while agents keep running on the computer; beta builds are available for macOS and Linux.",
+      "title": "Taskling: parallel coding agents with approval requests gathered on your phone (beta released Dec 31)",
+      "url": "https://www.arcee.ai/blog/taskling"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source Rust CLI and MCP server giving coding agents one command set for real iPhones, Android phones, simulators and optional cloud phones. On iOS 27+ it reads the native accessibility tree and sends HID input over USB, Wi-Fi or Tailscale with no Xcode; Android works over USB and wireless debugging. Local mode needs no account or model API key, and v0.7.7 ships 28 commands and 16 MCP tools over stdio or loopback Streamable HTTP.",
+      "title": "phone-cli v0.7.7: let agents drive a real phone, reaching an iPhone over Tailscale (released Jan 1, MIT)",
+      "url": "https://github.com/lusor-ai/phone-cli"
+    },
+    {
+      "outside": false,
+      "source": "obryant.dev",
+      "summary": "A working homelab setup: single-node k3s on a physical home server hosts Forgejo and the cluster's own configuration, while agents work in an Incus container signed in to a second, read-only Forgejo account, so they can fork and open pull requests but cannot merge and therefore cannot deploy; merges to main deploy apps and cluster changes through Forgejo CI and ArgoCD. The cluster, dev container and personal devices sit on a Tailscale network off the public internet, the author mostly drives agents from an Android tablet via the t3 daemon in the container, and volumes are backed up to object storage.",
+      "title": "My little software factory: home k3s plus a read-only account, so agents can open PRs but never deploy (Dec 28)",
+      "url": "https://obryant.dev/p/little-software-factory"
+    }
+  ]
+}

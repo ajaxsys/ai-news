@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "outside": false,
+      "source": "Arcee AI",
+      "summary": "Arcee のネイティブデスクトップアプリで、隔離された Git worktree の中で複数の coding agent を並行実行し、独立した分担や相互の委任・連携ができます。同一セッション内でモデルを切り替えたり、サブ agent ごとに異なるモデルを割り当てたりでき、既存の ChatGPT や Grok の契約、Arcee の推論サービス、自前でホストする互換モデルに対応します。全プロジェクトの質問と承認依頼は一つの Inbox に集まり、ペアリングしたスマートフォンから離席中でも回答でき、agent は手元のコンピューターで動き続けます。現在 macOS と Linux 向けベータが提供されています。",
+      "title": "Taskling：複数の coding agent を並行実行し、承認依頼をスマートフォンに集約（12月31日にベータ公開）",
+      "url": "https://www.arcee.ai/blog/taskling"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "オープンソースの Rust 製 CLI 兼 MCP サーバーで、coding agent に実機 iPhone、Android スマートフォン、シミュレーター、任意のクラウドスマートフォンを操作する統一コマンドを提供します。iOS 27+ では USB、Wi-Fi、Tailscale 経由でネイティブのアクセシビリティツリーを読み取り HID 入力を送れ、Xcode は不要です。Android は USB とワイヤレスデバッグに対応します。ローカルモードではアカウントもモデル API キーも不要で、v0.7.7 は 28 コマンドと 16 の MCP ツールを stdio またはループバック Streamable HTTP で提供します。",
+      "title": "phone-cli v0.7.7：agent に実機スマートフォンを操作させ、Tailscale 経由で iPhone に接続（1月1日公開、MIT）",
+      "url": "https://github.com/lusor-ai/phone-cli"
+    },
+    {
+      "outside": false,
+      "source": "obryant.dev",
+      "summary": "実際に稼働しているホームラボの構成です。自宅の物理サーバー上の単一ノード k3s が Forgejo とクラスター自身の設定をホストし、agent は Incus コンテナ内で二つ目の読み取り専用 Forgejo アカウントを使って作業するため、fork と Pull Request の提出はできてもマージはできず、したがってデプロイもできません。main へのマージで Forgejo CI と ArgoCD がアプリとクラスター変更をデプロイします。クラスター、開発コンテナ、個人デバイスはすべて Tailscale ネットワーク内にあり公開インターネットには出ず、作者は主に Android タブレットからコンテナ内の t3 daemon 経由で agent を操作し、ボリュームはオブジェクトストレージにバックアップされます。",
+      "title": "My little software factory：自宅 k3s と読み取り専用アカウントで、agent は PR 提出のみ・デプロイ不可（12月28日）",
+      "url": "https://obryant.dev/p/little-software-factory"
+    }
+  ]
+}

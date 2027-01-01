@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "outside": false,
+      "source": "Arcee AI",
+      "summary": "Arcee 发布的原生桌面应用，在隔离的 Git worktree 里并行运行多个 coding agent，可独立分工或互相委派、共享发现；同一会话可切换模型，也可给不同子 agent 指定不同模型，支持既有 ChatGPT 与 Grok 订阅、Arcee 推理服务和自托管兼容模型。所有项目的问题与批复请求汇总到一个 Inbox，手机配对后可在离开桌面时回答与批复，agent 仍在本机运行；目前提供 macOS 与 Linux beta。",
+      "title": "Taskling：多个 coding agent 并行干活，手机收拢批复请求（12 月 31 日发布 beta）",
+      "url": "https://www.arcee.ai/blog/taskling"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源 Rust 命令行工具与 MCP 服务器，给 coding agent 一套统一命令操作真 iPhone、Android 手机、模拟器与可选云手机。iOS 27+ 可经 USB、Wi-Fi 或 Tailscale 读取原生无障碍树并发送 HID 输入，无需 Xcode；Android 支持 USB 与无线调试。本地模式无需账号与模型 API 密钥，v0.7.7 提供 28 条命令与 16 个 MCP 工具，可经 stdio 或回环 Streamable HTTP 接入 agent。",
+      "title": "phone-cli v0.7.7：反过来让 agent 操作真手机，经 Tailscale 连 iPhone（1 月 1 日发布，MIT）",
+      "url": "https://github.com/lusor-ai/phone-cli"
+    },
+    {
+      "outside": false,
+      "source": "obryant.dev",
+      "summary": "一套已实际运行的家庭实验室做法：物理家庭服务器上单节点 k3s 托管 Forgejo 与集群自身配置，agent 在 Incus 容器里用第二个只读 Forgejo 账号工作，只能 fork 并提交 Pull Request，不能合并，因而不能部署；合并到 main 后由 Forgejo CI 与 ArgoCD 部署应用与集群变更。集群、开发容器与个人设备全在 Tailscale 网络内、不暴露公网，作者主要用 Android 平板经容器内的 t3 daemon 指挥 agent，卷备份到对象存储。",
+      "title": "My little software factory：家里 k3s 加只读账号，agent 只能提 PR 不能部署（12 月 28 日）",
+      "url": "https://obryant.dev/p/little-software-factory"
+    }
+  ]
+}

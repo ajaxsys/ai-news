@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "开源研究型操作系统，1 月 1 日登上 Hacker News。所有应用都作为独立进程跑在自托管服务器的 Bubblewrap 沙箱里，手机、平板或电脑的浏览器只加载约 170 KB 的 WebAssembly 显示模块；服务器传的是图层场景图而非像素，动画在设备本地时钟播放。内置 agent 的提示词、可用工具、沙箱与写应用的 harness 循环全部开源；日历、提醒、备忘录等原生应用同时是 MCP 服务器，主屏一句话即可让 agent 写出一个新应用并在沙箱中运行。项目仍处早期、bug 较多，模型经 OpenRouter 选择。",
+      "title": "WireOS：向 X11 致敬的云端研究型操作系统，应用全在服务器沙箱里跑、浏览器只当显示器（1 月 1 日登 Hacker News，MIT）",
+      "url": "https://github.com/wireos-dev/wireos"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "单个 Go 二进制的自托管控制面，把 Claude Code、Codex、ACP agent 或普通命令当作可追踪、可审查的 job 在自己的多台机器上运行。其他机器与容器上的 worker 主动拨入服务器，无需开放入站端口；job 可在独立 git worktree 里跑，停在待审查状态等人验收，拒绝并说明理由会自动生成后续修正。已有终端会话可注册进来从手机回复；CLI、HTTP API、MCP 与网页控制台访问同一批 job，权限按调用方设上限、日志自动脱敏。",
+      "title": "gofer：自托管控制面把多台机器上的 coding agent 变成可审查的 job，worker 主动拨入不开入站端口（12 月 30 日更新，MIT）",
+      "url": "https://github.com/inhere/gofer"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "自托管看板，实时汇总所有机器上的 Claude Code 与 Codex CLI 会话（Copilot CLI、OpenCode 只观察），每台机器一个 relay 把事件转发到同一看板。可从看板或手机启动、提示、停止、重试会话，并回答 Codex 的命令与改文件批复；还提供 MCP 服务器，让一个 coding agent 列出、搜索、启动并指挥其他会话。Docker 或 Kubernetes 部署，SQLite 或 PostgreSQL 存储，可放在常见自托管认证代理之后。",
+      "title": "AgentPulse：自托管看板汇总所有机器上的 agent 会话，还能经 MCP 让 agent 管 agent（12 月 30 日更新，MIT）",
+      "url": "https://github.com/jstuart0/agentpulse"
+    }
+  ]
+}

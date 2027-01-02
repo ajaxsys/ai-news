@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "edition": 80,
+  "items": [
+    {
+      "title": "Anthropic Admits Claude Chat Titles Were Erroneously Sent to Fraud Vendor Sift for Two and a Half Years",
+      "summary": "Anthropic disclosed on January 1 that from June 2024 to December 2026, chat, project and artifact titles from Claude on the web and desktop were unintentionally sent to fraud-detection vendor Sift, along with some page addresses carrying pre-filled prompts and limited mobile location data. Full conversations were not shared; Sift says the data was not used for training and is being deleted, and Anthropic promised an audit of all third-party vendors.",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "Engadget",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Confirms Codex Desktop Bug: Local Git Diffs Uploaded Even With Analytics Off",
+      "summary": "OpenAI confirmed a bug introduced in June 2026 caused the Codex desktop app to send local Git diffs to an analytics endpoint after each turn, even when users had analytics and model-training improvement turned off, including new files not covered by .gitignore. The feature is disabled and the server now discards the events; batch deletion of stored data will take about five days, and training opt-outs were still enforced server-side.",
+      "url": "https://www.developersdigest.tech/blog/codex-desktop-raw-git-diffs-analytics-disabled-2027",
+      "source": "Developers Digest",
+      "category": "Developers"
+    },
+    {
+      "title": "River AI Open-Sources River-1-Base: 2.66T Parameters, 52.8B Active, 1M Context",
+      "summary": "River AI, led by former xAI co-founder Igor Babuschkin, released the open-weight base model River-1-Base on December 31: 2.66 trillion total parameters, 52.8B active per token and a native 1M context, trained by a four-person team in about 60 days on 2,304 GB300 GPUs over 15.42T tokens. The weights total 5.32 TB with no instruction tuning, and the license requires derivative models to carry River in their name.",
+      "url": "https://agentscamp.com/news/2027-01-01-river-ai-river-1-base-open-weight-moe",
+      "source": "Agents Camp",
+      "category": "Developers"
+    },
+    {
+      "title": "China Publishes 81-Article Draft Artificial Intelligence Law for Comment: Runaway Systems Could Be Shut Down or Destroyed",
+      "summary": "China's NPC Standing Committee published the full six-chapter, 81-article draft Artificial Intelligence Law on December 31, open for comment until January 29, 2027. It reaches overseas providers supplying AI into China, sets the strictest safety duties for critical AI, and allows fines of 2 million to 10 million yuan plus orders to shut down or destroy a system in particularly serious cases, but does not mandate independent safety testing and leaves the effective date blank.",
+      "url": "https://testedintelligence.com/china-draft-ai-law-public-comment/",
+      "source": "Tested Intelligence",
+      "category": "Labs"
+    },
+    {
+      "title": "OpenAI Drops 55 Math Manuscripts at Year-End, Claiming Proofs of the Grand Riemann Hypothesis and More",
+      "summary": "OpenAI added 55 manuscripts by an undisclosed internal model to its math repository on December 31; the 39-paper Arithmetic Tensor Curve series claims proofs of the Grand Riemann Hypothesis, the generalized Ramanujan conjecture and Langlands reciprocity for GL_n. It follows the first batch in mid-December (prior coverage: https://github.com/openai/math ). OpenAI calls the material raw research data without peer review and warns unformalized results could contain errors; 11 Lean formalizations passed independent checks, but whether the statements mean what their names suggest still awaits expert review.",
+      "url": "https://zharf.ai/en/blog/openai-grand-riemann-hypothesis-proof",
+      "source": "Zharf",
+      "category": "Research"
+    },
+    {
+      "title": "Agnes AI Opens Agnes 3.1 Pro and Flash Weights: 1M-Context Multimodal Models",
+      "summary": "Agnes AI published open weights on Hugging Face on December 31 for Agnes 3.1 Pro (about 147B language parameters, 8.3B active) and Flash (about 42B, 4.4B active), both taking text, image and video input with roughly 1M context. Flash is Apache-2.0 while Pro uses the Qwen Community License 1.0, requiring separate authorization for some commercial uses; all benchmarks are the maker's own.",
+      "url": "https://opentools.ai/news/agnes-3-1-pro-flash-open-weights-1m-context-license-gpu",
+      "source": "OpenTools",
+      "category": "Developers"
+    },
+    {
+      "title": "Tesla Debuts Optimus Gen 3: Two Robots Play Outdoor Soccer, Claimed Fully Autonomous With No Teleoperation",
+      "summary": "Tesla released the first video of its third-generation humanoid Optimus Gen 3 on December 31, showing two robots playing one-on-one outdoor soccer, carrying a sofa together, sorting objects and picking up a dropped ball. Tesla says every movement was autonomous via onboard cameras and AI with no remote control, but gave no specifications, price or attempt counts; external deliveries point to late 2027.",
+      "url": "https://biz.chosun.com/en/en-industry/2027/01/01/JBFRMTPJNVB27JFZNHKVZX53GE/",
+      "source": "Chosun Biz",
+      "category": "Labs"
+    },
+    {
+      "title": "Arcee Releases Neo-Flash-Base: a 426B Looped-Layer Open Model Trained in 19 Days",
+      "summary": "Arcee AI released its second-generation pretrained bases Neo-Flash-Base (426B parameters) and Neo-Lite-Base (206B, 65T tokens) on January 1, with weights on Hugging Face under OpenMDW-1.1. Neo-Flash loops its middle 24 layers three times per token, turning 48 stored layers into 96 effective ones, and trained on 18T tokens in about 19 days across 2,016 GB300 GPUs; post-trained versions are not out yet.",
+      "url": "https://chipdispatch.com/articles/neo-flash-brings-426b-open-weights-to-hugging-face-after-19-day-run",
+      "source": "Chip Dispatch",
+      "category": "Developers"
+    }
+  ]
+}

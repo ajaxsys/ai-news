@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "An open-source research operating system posted to Hacker News on January 1. Every app runs as its own process in a Bubblewrap sandbox on a self-hosted server, while a phone, tablet or desktop browser loads only a roughly 170 KB WebAssembly display module; the server sends a scene graph of layers instead of pixels, and animations play on the device's own clock. The integrated agent's prompts, permitted tools, sandbox and app-writing harness loop are all published; native apps such as Calendar, Reminders and Notes double as MCP servers, and one line on the home screen makes the agent write, build and run a new app in a sandbox. It is early and buggy; models are chosen through OpenRouter.",
+      "title": "WireOS: an X11 homage as a cloud research OS — apps run in server sandboxes, the browser is only a display (Show HN Jan 1, MIT)",
+      "url": "https://github.com/wireos-dev/wireos"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A self-hosted control plane in a single Go binary that runs Claude Code, Codex, ACP agents or plain commands as tracked, reviewable jobs across your own machines. Workers on other machines and containers dial in to the server, so no inbound port is ever opened; a job can run in its own git worktree and stop at needs_review for acceptance, and rejecting it with a reason spawns an automatic follow-up. Existing terminal sessions can be registered and answered from a phone; CLI, HTTP API, MCP and a web console all reach the same jobs, with per-caller permission ceilings and secret redaction in logs.",
+      "title": "gofer: a self-hosted control plane turning coding agents on many machines into reviewable jobs, workers dial in with no inbound ports (updated Dec 30, MIT)",
+      "url": "https://github.com/inhere/gofer"
+    },
+    {
+      "outside": false,
+      "source": "GitHub",
+      "summary": "A self-hosted dashboard that gathers Claude Code and Codex CLI sessions from all your machines in real time (Copilot CLI and OpenCode are observed only), with a relay on each machine forwarding events to one board. Sessions can be launched, prompted, stopped and retried from the dashboard or a phone, including answering Codex command and file-change approvals; an MCP server also lets one coding agent list, search, launch and steer other sessions. It runs under Docker or Kubernetes with SQLite or PostgreSQL, behind common self-hosted auth proxies.",
+      "title": "AgentPulse: a self-hosted dashboard for agent sessions on every machine, with MCP so agents can manage agents (updated Dec 30, MIT)",
+      "url": "https://github.com/jstuart0/agentpulse"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "edition": 80,
+  "items": [
+    {
+      "title": "Anthropic、Claude のチャットタイトルを不正検知ベンダー Sift に 2 年半誤送信したと認め謝罪",
+      "summary": "Anthropic は 1 月 1 日、2024 年 6 月から 2026 年 12 月まで Claude のウェブ版とデスクトップ版のチャット、プロジェクト、artifact のタイトルが不正検知ベンダー Sift に意図せず送信されていたと公表した。事前入力プロンプトを含むページアドレスや限定的なモバイル位置情報も含まれる。会話全文は共有されておらず、Sift は学習に使わず削除中とし、Anthropic は全サードパーティベンダーの監査を約束した。",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "Engadget",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、Codex デスクトップ版の不具合を確認　分析を切ってもローカル Git diff を送信",
+      "summary": "OpenAI は、2026 年 6 月に混入した不具合により Codex デスクトップアプリが各ターン後にローカル Git diff を分析エンドポイントへ送信していたと確認した。ユーザーが分析とモデル学習改善を切っていても送信され、.gitignore で除外されていない新規ファイルも含まれた。機能は無効化されサーバー側で破棄するよう変更済みで、保存データの一括削除には約 5 日かかる。学習オプトアウトはサーバー側で維持されていたという。",
+      "url": "https://www.developersdigest.tech/blog/codex-desktop-raw-git-diffs-analytics-disabled-2027",
+      "source": "Developers Digest",
+      "category": "開発者"
+    },
+    {
+      "title": "River AI、River-1-Base を公開　2.66T パラメータ、活性化 52.8B、1M コンテキスト",
+      "summary": "元 xAI 共同創業者の Igor Babuschkin 氏が率いる River AI は 12 月 31 日、オープンウェイトのベースモデル River-1-Base を公開した。総パラメータ 2.66 兆、トークンあたり活性化 52.8B、ネイティブ 1M コンテキストで、4 人チームが約 60 日、GB300 を 2304 枚使って 15.42T トークンで学習したという。重みは 5.32TB で指示チューニングはなく、派生モデル名に River を含めることがライセンス条件である。",
+      "url": "https://agentscamp.com/news/2027-01-01-river-ai-river-1-base-open-weight-moe",
+      "source": "Agents Camp",
+      "category": "開発者"
+    },
+    {
+      "title": "中国、81 条の人工知能法草案を公表し意見募集　暴走システムの停止・破棄も可能に",
+      "summary": "中国の全人代常務委員会は 12 月 31 日、6 章 81 条の人工知能法草案全文を公表し、2027 年 1 月 29 日まで意見を募集する。草案は中国国外から中国へ AI を提供する主体にも及び、重要 AI に最も厳しい安全義務を課し、特に重大な場合には 200 万から 1000 万元の罰金とシステムの停止・破棄命令を可能にするが、独立した安全テストは義務付けず、施行日は空欄のままである。",
+      "url": "https://testedintelligence.com/china-draft-ai-law-public-comment/",
+      "source": "Tested Intelligence",
+      "category": "ラボ"
+    },
+    {
+      "title": "OpenAI、年末に数学原稿 55 本を公開　大リーマン予想などの証明を主張",
+      "summary": "OpenAI は 12 月 31 日、数学リポジトリに未公開内部モデルによる原稿 55 本を追加した。うち 39 本の Arithmetic Tensor Curve シリーズは大リーマン予想、一般化 Ramanujan 予想、GL_n の Langlands 互反律の証明を主張する。12 月中旬の第一弾に続く新たな一群である（前情：https://github.com/openai/math ）。OpenAI 自身、査読なしの生の研究データで形式化されていない結果には誤りがあり得るとし、Lean 形式化 11 件は独立チェックを通ったが、命題の意味の妥当性は専門家の審査待ちである。",
+      "url": "https://zharf.ai/en/blog/openai-grand-riemann-hypothesis-proof",
+      "source": "Zharf",
+      "category": "研究"
+    },
+    {
+      "title": "Agnes AI、Agnes 3.1 Pro と Flash の重みを公開　1M コンテキストのマルチモーダル",
+      "summary": "Agnes AI は 12 月 31 日、Hugging Face に Agnes 3.1 Pro（言語パラメータ約 147B、活性化 8.3B）と Flash（約 42B、活性化 4.4B）の重みを公開した。どちらもテキスト、画像、動画入力と約 1M コンテキストに対応する。Flash は Apache-2.0、Pro は Qwen Community License 1.0 で一部の商用利用には別途許諾が必要であり、ベンチマークはすべてメーカー自己申告である。",
+      "url": "https://opentools.ai/news/agnes-3-1-pro-flash-open-weights-1m-context-license-gpu",
+      "source": "OpenTools",
+      "category": "開発者"
+    },
+    {
+      "title": "Tesla、Optimus Gen 3 を初公開　2 台で屋外サッカー、全自律で遠隔操作なしと主張",
+      "summary": "Tesla は 12 月 31 日、第 3 世代人型ロボット Optimus Gen 3 の初動画を公開した。2 台が屋外で 1 対 1 のサッカーをし、協力してソファを運び、物を仕分け、落ちたボールを拾う様子が映る。Tesla は全動作が搭載カメラと AI による自律で遠隔操作はないとするが、仕様、価格、試行回数は未公表で、外部納入は 2027 年末を目指す。",
+      "url": "https://biz.chosun.com/en/en-industry/2027/01/01/JBFRMTPJNVB27JFZNHKVZX53GE/",
+      "source": "Chosun Biz",
+      "category": "ラボ"
+    },
+    {
+      "title": "Arcee、Neo-Flash-Base を公開　426B のループ層オープンウェイトを 19 日で学習",
+      "summary": "Arcee AI は 1 月 1 日、第 2 世代の事前学習ベース Neo-Flash-Base（426B パラメータ）と Neo-Lite-Base（206B、65T トークン）を公開し、重みを OpenMDW-1.1 で Hugging Face に置いた。Neo-Flash は中間の 24 層をトークンごとに 3 回ループさせ、48 層を実効 96 層とし、18T トークンを GB300 2016 枚で約 19 日で学習した。後学習版はまだ出ていない。",
+      "url": "https://chipdispatch.com/articles/neo-flash-brings-426b-open-weights-to-hugging-face-after-19-day-run",
+      "source": "Chip Dispatch",
+      "category": "開発者"
+    }
+  ]
+}
